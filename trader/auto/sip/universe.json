@@ -1,3608 +1,3608 @@
 {
- "created": "2026-11-25T04:33:53Z",
+ "created": "2026-12-02T16:59:12Z",
  "count": 600,
- "scanned": 5925,
+ "scanned": 5914,
  "failed": 0,
  "symbols": [
   {
    "symbol": "NVDA",
-   "price": 155.38,
-   "avg_volume": 382058256,
-   "dollar_volume": 59364211817
-  },
-  {
-   "symbol": "ANT",
-   "price": 81.91,
-   "avg_volume": 311641596,
-   "dollar_volume": 25525004920
+   "price": 151.78,
+   "avg_volume": 104150441,
+   "dollar_volume": 15807953934
   },
   {
    "symbol": "MU",
-   "price": 629.79,
-   "avg_volume": 38650391,
-   "dollar_volume": 24341629747
+   "price": 729.2,
+   "avg_volume": 18634491,
+   "dollar_volume": 13588270837
   },
   {
-   "symbol": "AMD",
-   "price": 413.27,
-   "avg_volume": 45929868,
-   "dollar_volume": 18981436548
-  },
-  {
-   "symbol": "AAPL",
-   "price": 354.07,
-   "avg_volume": 40235897,
-   "dollar_volume": 14246324050
-  },
-  {
-   "symbol": "INSM",
-   "price": 170.15,
-   "avg_volume": 78939191,
-   "dollar_volume": 13431503348
-  },
-  {
-   "symbol": "SPCX",
-   "price": 125.81,
-   "avg_volume": 103186106,
-   "dollar_volume": 12981843995
-  },
-  {
-   "symbol": "MSFT",
-   "price": 496.13,
-   "avg_volume": 22448885,
-   "dollar_volume": 11137565315
-  },
-  {
-   "symbol": "TSLA",
-   "price": 384.68,
-   "avg_volume": 28208872,
-   "dollar_volume": 10851388880
-  },
-  {
-   "symbol": "GOOGL",
-   "price": 279.05,
-   "avg_volume": 33470372,
-   "dollar_volume": 9339907306
-  },
-  {
-   "symbol": "AVGO",
-   "price": 301.08,
-   "avg_volume": 30133180,
-   "dollar_volume": 9072497834
+   "symbol": "ANT",
+   "price": 108.04,
+   "avg_volume": 74193253,
+   "dollar_volume": 8015839054
   },
   {
    "symbol": "AMZN",
-   "price": 252.29,
-   "avg_volume": 33796817,
-   "dollar_volume": 8526598960
+   "price": 262.87,
+   "avg_volume": 29730346,
+   "dollar_volume": 7815216053
   },
   {
    "symbol": "SNDK",
-   "price": 77.95,
-   "avg_volume": 96114209,
-   "dollar_volume": 7492102591
+   "price": 87.86,
+   "avg_volume": 62807093,
+   "dollar_volume": 5517917155
   },
   {
-   "symbol": "INTC",
-   "price": 54.8,
-   "avg_volume": 131883108,
-   "dollar_volume": 7227194318
+   "symbol": "AMD",
+   "price": 458.07,
+   "avg_volume": 10813166,
+   "dollar_volume": 4953186949
   },
   {
-   "symbol": "META",
-   "price": 589.82,
-   "avg_volume": 12129127,
-   "dollar_volume": 7154001687
-  },
-  {
-   "symbol": "GOOG",
-   "price": 276.58,
-   "avg_volume": 23411727,
-   "dollar_volume": 6475215453
-  },
-  {
-   "symbol": "TSM",
-   "price": 349.2,
-   "avg_volume": 17166369,
-   "dollar_volume": 5994496054
-  },
-  {
-   "symbol": "DELL",
-   "price": 295.28,
-   "avg_volume": 19758390,
-   "dollar_volume": 5834257399
-  },
-  {
-   "symbol": "LLY",
-   "price": 1407.59,
-   "avg_volume": 3041459,
-   "dollar_volume": 4281127273
-  },
-  {
-   "symbol": "ADI",
-   "price": 312.95,
-   "avg_volume": 12871045,
-   "dollar_volume": 4027993532
-  },
-  {
-   "symbol": "CRWD",
-   "price": 210.86,
-   "avg_volume": 17594541,
-   "dollar_volume": 3709984915
+   "symbol": "TSLA",
+   "price": 423.3,
+   "avg_volume": 10944731,
+   "dollar_volume": 4632849908
   },
   {
    "symbol": "MRVL",
-   "price": 131.57,
-   "avg_volume": 27921229,
-   "dollar_volume": 3673596099
+   "price": 150.55,
+   "avg_volume": 25172222,
+   "dollar_volume": 3789678022
   },
   {
-   "symbol": "TXN",
-   "price": 258.44,
-   "avg_volume": 13671672,
-   "dollar_volume": 3533306911
+   "symbol": "SPCX",
+   "price": 138.15,
+   "avg_volume": 24706910,
+   "dollar_volume": 3413259616
   },
   {
-   "symbol": "PLTR",
-   "price": 161.18,
-   "avg_volume": 20560024,
-   "dollar_volume": 3313864668
+   "symbol": "MSFT",
+   "price": 472.02,
+   "avg_volume": 6820616,
+   "dollar_volume": 3219467164
   },
   {
-   "symbol": "WMT",
-   "price": 132.31,
-   "avg_volume": 23256041,
-   "dollar_volume": 3077006784
+   "symbol": "GOOGL",
+   "price": 293.42,
+   "avg_volume": 10825712,
+   "dollar_volume": 3176480415
   },
   {
-   "symbol": "UNH",
-   "price": 341.88,
-   "avg_volume": 8602271,
-   "dollar_volume": 2940944409
+   "symbol": "AAPL",
+   "price": 351.06,
+   "avg_volume": 8506715,
+   "dollar_volume": 2986409901
   },
   {
-   "symbol": "COST",
-   "price": 1091.71,
-   "avg_volume": 2537579,
-   "dollar_volume": 2770300370
+   "symbol": "META",
+   "price": 644.57,
+   "avg_volume": 4343396,
+   "dollar_volume": 2799622759
   },
   {
-   "symbol": "LRCX",
-   "price": 196.16,
-   "avg_volume": 13943128,
-   "dollar_volume": 2735083988
+   "symbol": "INTC",
+   "price": 60.16,
+   "avg_volume": 45374947,
+   "dollar_volume": 2729756811
   },
   {
-   "symbol": "AMAT",
-   "price": 323.76,
-   "avg_volume": 8088132,
-   "dollar_volume": 2618613616
-  },
-  {
-   "symbol": "GEV",
-   "price": 720.65,
-   "avg_volume": 3631994,
-   "dollar_volume": 2617396476
-  },
-  {
-   "symbol": "V",
-   "price": 416.78,
-   "avg_volume": 6250492,
-   "dollar_volume": 2605080055
-  },
-  {
-   "symbol": "CRWV",
-   "price": 42.6,
-   "avg_volume": 60980516,
-   "dollar_volume": 2598074884
-  },
-  {
-   "symbol": "LITE",
-   "price": 487.12,
-   "avg_volume": 5150659,
-   "dollar_volume": 2508989012
-  },
-  {
-   "symbol": "NBIS",
-   "price": 87.31,
-   "avg_volume": 28309870,
-   "dollar_volume": 2471734749
-  },
-  {
-   "symbol": "GS",
-   "price": 806.02,
-   "avg_volume": 3024109,
-   "dollar_volume": 2437492336
-  },
-  {
-   "symbol": "SKHY",
-   "price": 111.98,
-   "avg_volume": 21301110,
-   "dollar_volume": 2385298297
-  },
-  {
-   "symbol": "BRK.B",
-   "price": 577.21,
-   "avg_volume": 4035611,
-   "dollar_volume": 2329395025
-  },
-  {
-   "symbol": "ORCL",
-   "price": 109.5,
-   "avg_volume": 20956402,
-   "dollar_volume": 2294726019
-  },
-  {
-   "symbol": "JPM",
-   "price": 317.1,
-   "avg_volume": 7142340,
-   "dollar_volume": 2264836014
-  },
-  {
-   "symbol": "QCOM",
-   "price": 164.96,
-   "avg_volume": 13614624,
-   "dollar_volume": 2245868375
-  },
-  {
-   "symbol": "ASML",
-   "price": 1336.06,
-   "avg_volume": 1621537,
-   "dollar_volume": 2166470724
-  },
-  {
-   "symbol": "MRNA",
-   "price": 227.38,
-   "avg_volume": 9374982,
-   "dollar_volume": 2131683407
+   "symbol": "AVGO",
+   "price": 338.76,
+   "avg_volume": 6715503,
+   "dollar_volume": 2274943796
   },
   {
    "symbol": "BE",
-   "price": 156.41,
-   "avg_volume": 13573955,
-   "dollar_volume": 2123102301
+   "price": 223.99,
+   "avg_volume": 9430658,
+   "dollar_volume": 2112325932
   },
   {
-   "symbol": "NFLX",
-   "price": 58.87,
-   "avg_volume": 35954579,
-   "dollar_volume": 2116646065
+   "symbol": "GOOG",
+   "price": 290.0,
+   "avg_volume": 7241098,
+   "dollar_volume": 2099918420
   },
   {
-   "symbol": "PANW",
-   "price": 352.99,
-   "avg_volume": 5982076,
-   "dollar_volume": 2111613007
+   "symbol": "LLY",
+   "price": 1414.1,
+   "avg_volume": 1183969,
+   "dollar_volume": 1674244643
   },
   {
-   "symbol": "KLAC",
-   "price": 133.65,
-   "avg_volume": 15749846,
-   "dollar_volume": 2104966917
+   "symbol": "TSM",
+   "price": 370.31,
+   "avg_volume": 3860920,
+   "dollar_volume": 1429741146
   },
   {
-   "symbol": "KO",
-   "price": 97.62,
-   "avg_volume": 21375185,
-   "dollar_volume": 2086645559
+   "symbol": "LITE",
+   "price": 575.36,
+   "avg_volume": 2375913,
+   "dollar_volume": 1367005303
   },
   {
-   "symbol": "MRK",
-   "price": 141.57,
-   "avg_volume": 14506448,
-   "dollar_volume": 2053677843
+   "symbol": "CRWV",
+   "price": 51.8,
+   "avg_volume": 25288261,
+   "dollar_volume": 1310058361
   },
   {
-   "symbol": "WDC",
-   "price": 273.95,
-   "avg_volume": 7249793,
-   "dollar_volume": 1986080792
+   "symbol": "PLTR",
+   "price": 182.76,
+   "avg_volume": 7008548,
+   "dollar_volume": 1280882232
   },
   {
-   "symbol": "CSCO",
-   "price": 93.99,
-   "avg_volume": 20595301,
-   "dollar_volume": 1935752340
+   "symbol": "SKHY",
+   "price": 132.5,
+   "avg_volume": 9336344,
+   "dollar_volume": 1237018898
   },
   {
-   "symbol": "HPE",
-   "price": 40.19,
-   "avg_volume": 46575861,
-   "dollar_volume": 1871883853
+   "symbol": "MRNA",
+   "price": 255.05,
+   "avg_volume": 4679288,
+   "dollar_volume": 1193452404
   },
   {
-   "symbol": "MDT",
-   "price": 96.13,
-   "avg_volume": 19449355,
-   "dollar_volume": 1869666496
-  },
-  {
-   "symbol": "JNJ",
-   "price": 276.46,
-   "avg_volume": 6739951,
-   "dollar_volume": 1863326853
-  },
-  {
-   "symbol": "CAT",
-   "price": 540.63,
-   "avg_volume": 3439018,
-   "dollar_volume": 1859236301
-  },
-  {
-   "symbol": "XOM",
-   "price": 158.23,
-   "avg_volume": 11620507,
-   "dollar_volume": 1838712822
-  },
-  {
-   "symbol": "MSTR",
-   "price": 77.55,
-   "avg_volume": 23533645,
-   "dollar_volume": 1825034169
-  },
-  {
-   "symbol": "BAC",
-   "price": 48.56,
-   "avg_volume": 36880572,
-   "dollar_volume": 1790920576
-  },
-  {
-   "symbol": "ABBV",
-   "price": 300.28,
-   "avg_volume": 5922016,
-   "dollar_volume": 1778262964
-  },
-  {
-   "symbol": "MA",
-   "price": 647.44,
-   "avg_volume": 2639389,
-   "dollar_volume": 1708846014
-  },
-  {
-   "symbol": "STX",
-   "price": 482.48,
-   "avg_volume": 3481851,
-   "dollar_volume": 1679923470
-  },
-  {
-   "symbol": "GILD",
-   "price": 178.29,
-   "avg_volume": 9248301,
-   "dollar_volume": 1648879585
-  },
-  {
-   "symbol": "CRM",
-   "price": 193.26,
-   "avg_volume": 8335651,
-   "dollar_volume": 1610947912
-  },
-  {
-   "symbol": "APP",
-   "price": 381.11,
-   "avg_volume": 4206224,
-   "dollar_volume": 1603034028
-  },
-  {
-   "symbol": "ZS",
-   "price": 231.62,
-   "avg_volume": 6823821,
-   "dollar_volume": 1580533420
-  },
-  {
-   "symbol": "MS",
-   "price": 168.79,
-   "avg_volume": 9309367,
-   "dollar_volume": 1571328055
-  },
-  {
-   "symbol": "MPWR",
-   "price": 1190.16,
-   "avg_volume": 1316671,
-   "dollar_volume": 1567049157
-  },
-  {
-   "symbol": "HD",
-   "price": 353.69,
-   "avg_volume": 4370869,
-   "dollar_volume": 1545932656
-  },
-  {
-   "symbol": "CVX",
-   "price": 208.73,
-   "avg_volume": 7126320,
-   "dollar_volume": 1487476773
-  },
-  {
-   "symbol": "AMGN",
-   "price": 473.94,
-   "avg_volume": 3134133,
-   "dollar_volume": 1485375323
-  },
-  {
-   "symbol": "PG",
-   "price": 172.47,
-   "avg_volume": 8601571,
-   "dollar_volume": 1483512950
-  },
-  {
-   "symbol": "GE",
-   "price": 318.03,
-   "avg_volume": 4495690,
-   "dollar_volume": 1429764290
-  },
-  {
-   "symbol": "DIS",
-   "price": 122.51,
-   "avg_volume": 11516247,
-   "dollar_volume": 1410855419
-  },
-  {
-   "symbol": "NXPI",
-   "price": 239.4,
-   "avg_volume": 5804936,
-   "dollar_volume": 1389701678
-  },
-  {
-   "symbol": "TTWO",
-   "price": 220.41,
-   "avg_volume": 6200725,
-   "dollar_volume": 1366701797
-  },
-  {
-   "symbol": "PEP",
-   "price": 142.68,
-   "avg_volume": 9575228,
-   "dollar_volume": 1366193531
-  },
-  {
-   "symbol": "COHR",
-   "price": 196.24,
-   "avg_volume": 6950935,
-   "dollar_volume": 1364051484
-  },
-  {
-   "symbol": "DE",
-   "price": 613.76,
-   "avg_volume": 2174192,
-   "dollar_volume": 1334432081
-  },
-  {
-   "symbol": "ALAB",
-   "price": 191.3,
-   "avg_volume": 6622831,
-   "dollar_volume": 1266947570
-  },
-  {
-   "symbol": "LIN",
-   "price": 516.83,
-   "avg_volume": 2450017,
-   "dollar_volume": 1266242286
-  },
-  {
-   "symbol": "ANET",
-   "price": 168.56,
-   "avg_volume": 7399843,
-   "dollar_volume": 1247317536
-  },
-  {
-   "symbol": "PM",
-   "price": 183.95,
-   "avg_volume": 6576154,
-   "dollar_volume": 1209683528
-  },
-  {
-   "symbol": "APH",
-   "price": 73.47,
-   "avg_volume": 16439478,
-   "dollar_volume": 1207808448
-  },
-  {
-   "symbol": "TMO",
-   "price": 695.62,
-   "avg_volume": 1718859,
-   "dollar_volume": 1195672697
-  },
-  {
-   "symbol": "MCD",
-   "price": 280.7,
-   "avg_volume": 4255836,
-   "dollar_volume": 1194613165
-  },
-  {
-   "symbol": "NOW",
-   "price": 91.74,
-   "avg_volume": 12584409,
-   "dollar_volume": 1154493681
-  },
-  {
-   "symbol": "KYMR",
-   "price": 173.92,
-   "avg_volume": 6518871,
-   "dollar_volume": 1133762044
-  },
-  {
-   "symbol": "MCHP",
-   "price": 56.36,
-   "avg_volume": 19595820,
-   "dollar_volume": 1104420415
-  },
-  {
-   "symbol": "NKE",
-   "price": 35.75,
-   "avg_volume": 30730436,
-   "dollar_volume": 1098613087
-  },
-  {
-   "symbol": "C",
-   "price": 113.85,
-   "avg_volume": 9634920,
-   "dollar_volume": 1096935642
-  },
-  {
-   "symbol": "ISRG",
-   "price": 434.46,
-   "avg_volume": 2511558,
-   "dollar_volume": 1091171488
-  },
-  {
-   "symbol": "VRT",
-   "price": 173.82,
-   "avg_volume": 6049839,
-   "dollar_volume": 1051583014
-  },
-  {
-   "symbol": "UBER",
-   "price": 64.7,
-   "avg_volume": 16194493,
-   "dollar_volume": 1047783697
-  },
-  {
-   "symbol": "IREN",
-   "price": 12.95,
-   "avg_volume": 79855831,
-   "dollar_volume": 1034133011
-  },
-  {
-   "symbol": "TJX",
-   "price": 143.86,
-   "avg_volume": 7154089,
-   "dollar_volume": 1029187243
-  },
-  {
-   "symbol": "BKNG",
-   "price": 146.64,
-   "avg_volume": 6917406,
-   "dollar_volume": 1014368415
-  },
-  {
-   "symbol": "INTU",
-   "price": 279.42,
-   "avg_volume": 3620729,
-   "dollar_volume": 1011704097
-  },
-  {
-   "symbol": "TMUS",
-   "price": 167.3,
-   "avg_volume": 6040687,
-   "dollar_volume": 1010606935
-  },
-  {
-   "symbol": "ETN",
-   "price": 319.27,
-   "avg_volume": 3151966,
-   "dollar_volume": 1006328184
-  },
-  {
-   "symbol": "ON",
-   "price": 61.49,
-   "avg_volume": 16174580,
-   "dollar_volume": 994574924
-  },
-  {
-   "symbol": "DLTR",
-   "price": 154.65,
-   "avg_volume": 6395698,
-   "dollar_volume": 989094695
-  },
-  {
-   "symbol": "BABA",
-   "price": 84.86,
-   "avg_volume": 11472057,
-   "dollar_volume": 973518757
-  },
-  {
-   "symbol": "T",
-   "price": 22.88,
-   "avg_volume": 42530207,
-   "dollar_volume": 973091136
-  },
-  {
-   "symbol": "BURL",
-   "price": 244.34,
-   "avg_volume": 3968186,
-   "dollar_volume": 969586567
-  },
-  {
-   "symbol": "SNOW",
-   "price": 271.09,
-   "avg_volume": 3574926,
-   "dollar_volume": 969126689
-  },
-  {
-   "symbol": "HOOD",
-   "price": 65.65,
-   "avg_volume": 14544711,
-   "dollar_volume": 954860277
-  },
-  {
-   "symbol": "PWR",
-   "price": 589.64,
-   "avg_volume": 1577604,
-   "dollar_volume": 930218422
-  },
-  {
-   "symbol": "GLW",
-   "price": 101.87,
-   "avg_volume": 9089965,
-   "dollar_volume": 925994734
-  },
-  {
-   "symbol": "FCX",
-   "price": 47.73,
-   "avg_volume": 19278741,
-   "dollar_volume": 920174307
-  },
-  {
-   "symbol": "BA",
-   "price": 163.59,
-   "avg_volume": 5619762,
-   "dollar_volume": 919336865
-  },
-  {
-   "symbol": "WFC",
-   "price": 81.19,
-   "avg_volume": 11223188,
-   "dollar_volume": 911210633
-  },
-  {
-   "symbol": "TER",
-   "price": 213.22,
-   "avg_volume": 4267009,
-   "dollar_volume": 909811658
-  },
-  {
-   "symbol": "ARM",
-   "price": 161.56,
-   "avg_volume": 5606991,
-   "dollar_volume": 905865465
-  },
-  {
-   "symbol": "REGN",
-   "price": 987.09,
-   "avg_volume": 913990,
-   "dollar_volume": 902190389
-  },
-  {
-   "symbol": "SBUX",
-   "price": 106.38,
-   "avg_volume": 8472359,
-   "dollar_volume": 901289550
-  },
-  {
-   "symbol": "RTX",
-   "price": 195.33,
-   "avg_volume": 4590869,
-   "dollar_volume": 896734441
-  },
-  {
-   "symbol": "EOG",
-   "price": 146.59,
-   "avg_volume": 6054601,
-   "dollar_volume": 887543960
-  },
-  {
-   "symbol": "DKS",
-   "price": 153.17,
-   "avg_volume": 5759236,
-   "dollar_volume": 882142178
-  },
-  {
-   "symbol": "PFE",
-   "price": 28.46,
-   "avg_volume": 30911075,
-   "dollar_volume": 879729194
-  },
-  {
-   "symbol": "SMCI",
-   "price": 22.62,
-   "avg_volume": 38827001,
-   "dollar_volume": 878266762
-  },
-  {
-   "symbol": "TGT",
-   "price": 176.06,
-   "avg_volume": 4980960,
-   "dollar_volume": 876947817
-  },
-  {
-   "symbol": "RCL",
-   "price": 318.27,
-   "avg_volume": 2753391,
-   "dollar_volume": 876321753
-  },
-  {
-   "symbol": "ADBE",
-   "price": 232.08,
-   "avg_volume": 3758573,
-   "dollar_volume": 872289621
-  },
-  {
-   "symbol": "CBRS",
-   "price": 88.78,
-   "avg_volume": 9823418,
-   "dollar_volume": 872123050
+   "symbol": "ORCL",
+   "price": 106.91,
+   "avg_volume": 10937143,
+   "dollar_volume": 1169289958
   },
   {
    "symbol": "CRDO",
-   "price": 106.46,
-   "avg_volume": 8170180,
-   "dollar_volume": 869797362
-  },
-  {
-   "symbol": "CEG",
-   "price": 244.84,
-   "avg_volume": 3522018,
-   "dollar_volume": 862330887
-  },
-  {
-   "symbol": "VZ",
-   "price": 47.16,
-   "avg_volume": 17910870,
-   "dollar_volume": 844676629
-  },
-  {
-   "symbol": "DHR",
-   "price": 229.09,
-   "avg_volume": 3629502,
-   "dollar_volume": 831482613
-  },
-  {
-   "symbol": "MELI",
-   "price": 1450.31,
-   "avg_volume": 560697,
-   "dollar_volume": 813184466
-  },
-  {
-   "symbol": "UNP",
-   "price": 290.83,
-   "avg_volume": 2754830,
-   "dollar_volume": 801187208
-  },
-  {
-   "symbol": "SPOT",
-   "price": 599.74,
-   "avg_volume": 1325203,
-   "dollar_volume": 794777247
-  },
-  {
-   "symbol": "ACN",
-   "price": 232.32,
-   "avg_volume": 3414103,
-   "dollar_volume": 793164408
-  },
-  {
-   "symbol": "ABT",
-   "price": 105.39,
-   "avg_volume": 7503603,
-   "dollar_volume": 790804720
-  },
-  {
-   "symbol": "SCHW",
-   "price": 93.91,
-   "avg_volume": 8418384,
-   "dollar_volume": 790570441
-  },
-  {
-   "symbol": "RVMD",
-   "price": 181.17,
-   "avg_volume": 4358863,
-   "dollar_volume": 789695209
-  },
-  {
-   "symbol": "ANF",
-   "price": 168.1,
-   "avg_volume": 4697649,
-   "dollar_volume": 789674796
-  },
-  {
-   "symbol": "BSX",
-   "price": 44.14,
-   "avg_volume": 17877702,
-   "dollar_volume": 789121766
-  },
-  {
-   "symbol": "AAL",
-   "price": 12.61,
-   "avg_volume": 62239386,
-   "dollar_volume": 784527460
-  },
-  {
-   "symbol": "CVS",
-   "price": 80.69,
-   "avg_volume": 9715506,
-   "dollar_volume": 783944179
-  },
-  {
-   "symbol": "VRTX",
-   "price": 563.92,
-   "avg_volume": 1364627,
-   "dollar_volume": 769540457
-  },
-  {
-   "symbol": "PSX",
-   "price": 236.95,
-   "avg_volume": 3206585,
-   "dollar_volume": 759800315
-  },
-  {
-   "symbol": "DASH",
-   "price": 160.13,
-   "avg_volume": 4740121,
-   "dollar_volume": 759035575
-  },
-  {
-   "symbol": "COP",
-   "price": 134.64,
-   "avg_volume": 5633031,
-   "dollar_volume": 758431293
-  },
-  {
-   "symbol": "IBM",
-   "price": 235.62,
-   "avg_volume": 3198244,
-   "dollar_volume": 753570251
-  },
-  {
-   "symbol": "BMY",
-   "price": 62.02,
-   "avg_volume": 12025666,
-   "dollar_volume": 745831805
-  },
-  {
-   "symbol": "BLK",
-   "price": 1146.03,
-   "avg_volume": 649494,
-   "dollar_volume": 744339608
-  },
-  {
-   "symbol": "CIEN",
-   "price": 239.27,
-   "avg_volume": 3101685,
-   "dollar_volume": 742140169
-  },
-  {
-   "symbol": "HPQ",
-   "price": 27.94,
-   "avg_volume": 26481847,
-   "dollar_volume": 739902805
-  },
-  {
-   "symbol": "NEM",
-   "price": 99.69,
-   "avg_volume": 7418403,
-   "dollar_volume": 739540595
-  },
-  {
-   "symbol": "COIN",
-   "price": 102.34,
-   "avg_volume": 7193892,
-   "dollar_volume": 736258876
-  },
-  {
-   "symbol": "F",
-   "price": 11.95,
-   "avg_volume": 61554262,
-   "dollar_volume": 735573430
-  },
-  {
-   "symbol": "PDD",
-   "price": 87.22,
-   "avg_volume": 8358020,
-   "dollar_volume": 728986504
-  },
-  {
-   "symbol": "ADSK",
-   "price": 255.7,
-   "avg_volume": 2839604,
-   "dollar_volume": 726086742
-  },
-  {
-   "symbol": "SHOP",
-   "price": 132.31,
-   "avg_volume": 5483955,
-   "dollar_volume": 725582086
-  },
-  {
-   "symbol": "AXP",
-   "price": 308.63,
-   "avg_volume": 2340884,
-   "dollar_volume": 722467028
-  },
-  {
-   "symbol": "LMT",
-   "price": 586.63,
-   "avg_volume": 1227995,
-   "dollar_volume": 720378706
-  },
-  {
-   "symbol": "HON",
-   "price": 224.82,
-   "avg_volume": 3185821,
-   "dollar_volume": 716236277
-  },
-  {
-   "symbol": "SNY",
-   "price": 51.9,
-   "avg_volume": 13796007,
-   "dollar_volume": 716012763
-  },
-  {
-   "symbol": "RKLB",
-   "price": 45.98,
-   "avg_volume": 15534166,
-   "dollar_volume": 714260952
-  },
-  {
-   "symbol": "HUM",
-   "price": 402.72,
-   "avg_volume": 1772116,
-   "dollar_volume": 713666555
-  },
-  {
-   "symbol": "WDAY",
-   "price": 179.23,
-   "avg_volume": 3940926,
-   "dollar_volume": 706332166
-  },
-  {
-   "symbol": "ADP",
-   "price": 310.79,
-   "avg_volume": 2268261,
-   "dollar_volume": 704952836
-  },
-  {
-   "symbol": "ROST",
-   "price": 226.18,
-   "avg_volume": 3105890,
-   "dollar_volume": 702490200
-  },
-  {
-   "symbol": "MPC",
-   "price": 355.16,
-   "avg_volume": 1974582,
-   "dollar_volume": 701292543
-  },
-  {
-   "symbol": "BBY",
-   "price": 99.62,
-   "avg_volume": 6997400,
-   "dollar_volume": 697080988
-  },
-  {
-   "symbol": "FTNT",
-   "price": 132.5,
-   "avg_volume": 5244087,
-   "dollar_volume": 694841527
-  },
-  {
-   "symbol": "VALE",
-   "price": 9.37,
-   "avg_volume": 73772844,
-   "dollar_volume": 691251548
-  },
-  {
-   "symbol": "NTRA",
-   "price": 298.83,
-   "avg_volume": 2311130,
-   "dollar_volume": 690634977
-  },
-  {
-   "symbol": "BMNR",
-   "price": 13.18,
-   "avg_volume": 51996822,
-   "dollar_volume": 685318113
-  },
-  {
-   "symbol": "CMCSA",
-   "price": 25.38,
-   "avg_volume": 26752369,
-   "dollar_volume": 678975125
-  },
-  {
-   "symbol": "LOW",
-   "price": 231.04,
-   "avg_volume": 2905044,
-   "dollar_volume": 671181365
-  },
-  {
-   "symbol": "MMM",
-   "price": 187.14,
-   "avg_volume": 3565316,
-   "dollar_volume": 667213236
-  },
-  {
-   "symbol": "AAOI",
-   "price": 38.4,
-   "avg_volume": 17219456,
-   "dollar_volume": 661227110
-  },
-  {
-   "symbol": "MCK",
-   "price": 1078.09,
-   "avg_volume": 608201,
-   "dollar_volume": 655695416
-  },
-  {
-   "symbol": "NEE",
-   "price": 84.58,
-   "avg_volume": 7734213,
-   "dollar_volume": 654159735
-  },
-  {
-   "symbol": "COF",
-   "price": 181.36,
-   "avg_volume": 3599063,
-   "dollar_volume": 652726065
-  },
-  {
-   "symbol": "CDNS",
-   "price": 296.6,
-   "avg_volume": 2180580,
-   "dollar_volume": 646760028
-  },
-  {
-   "symbol": "CMI",
-   "price": 414.83,
-   "avg_volume": 1548780,
-   "dollar_volume": 642480407
-  },
-  {
-   "symbol": "A",
-   "price": 183.52,
-   "avg_volume": 3500466,
-   "dollar_volume": 642405520
-  },
-  {
-   "symbol": "SPGI",
-   "price": 455.17,
-   "avg_volume": 1406865,
-   "dollar_volume": 640362742
-  },
-  {
-   "symbol": "BILL",
-   "price": 61.45,
-   "avg_volume": 10246330,
-   "dollar_volume": 629636978
-  },
-  {
-   "symbol": "VLO",
-   "price": 324.67,
-   "avg_volume": 1935526,
-   "dollar_volume": 628407226
-  },
-  {
-   "symbol": "KMB",
-   "price": 108.7,
-   "avg_volume": 5763681,
-   "dollar_volume": 626512124
-  },
-  {
-   "symbol": "JCI",
-   "price": 137.04,
-   "avg_volume": 4546705,
-   "dollar_volume": 623080453
-  },
-  {
-   "symbol": "WELL",
-   "price": 245.14,
-   "avg_volume": 2528431,
-   "dollar_volume": 619819575
-  },
-  {
-   "symbol": "SYK",
-   "price": 324.08,
-   "avg_volume": 1871117,
-   "dollar_volume": 606391597
-  },
-  {
-   "symbol": "URI",
-   "price": 1029.68,
-   "avg_volume": 585324,
-   "dollar_volume": 602696416
-  },
-  {
-   "symbol": "HLT",
-   "price": 364.32,
-   "avg_volume": 1652419,
-   "dollar_volume": 602009290
-  },
-  {
-   "symbol": "EBAY",
-   "price": 113.77,
-   "avg_volume": 5237991,
-   "dollar_volume": 595926236
-  },
-  {
-   "symbol": "MLM",
-   "price": 526.17,
-   "avg_volume": 1129768,
-   "dollar_volume": 594450028
-  },
-  {
-   "symbol": "NET",
-   "price": 287.29,
-   "avg_volume": 2048526,
-   "dollar_volume": 588521034
-  },
-  {
-   "symbol": "MO",
-   "price": 74.82,
-   "avg_volume": 7847622,
-   "dollar_volume": 587159078
-  },
-  {
-   "symbol": "WULF",
-   "price": 10.01,
-   "avg_volume": 58585431,
-   "dollar_volume": 586440164
-  },
-  {
-   "symbol": "SMTC",
-   "price": 86.46,
-   "avg_volume": 6714329,
-   "dollar_volume": 580520885
-  },
-  {
-   "symbol": "SOFI",
-   "price": 12.86,
-   "avg_volume": 44987984,
-   "dollar_volume": 578545474
-  },
-  {
-   "symbol": "IQV",
-   "price": 252.01,
-   "avg_volume": 2269195,
-   "dollar_volume": 571859831
-  },
-  {
-   "symbol": "UPS",
-   "price": 110.83,
-   "avg_volume": 5145670,
-   "dollar_volume": 570294606
-  },
-  {
-   "symbol": "CAH",
-   "price": 279.65,
-   "avg_volume": 2025534,
-   "dollar_volume": 566440583
-  },
-  {
-   "symbol": "AXON",
-   "price": 319.32,
-   "avg_volume": 1772273,
-   "dollar_volume": 565922214
-  },
-  {
-   "symbol": "ZM",
-   "price": 88.4,
-   "avg_volume": 6367488,
-   "dollar_volume": 562885939
-  },
-  {
-   "symbol": "HWM",
-   "price": 210.84,
-   "avg_volume": 2662457,
-   "dollar_volume": 561352433
-  },
-  {
-   "symbol": "CLS",
-   "price": 196.64,
-   "avg_volume": 2847887,
-   "dollar_volume": 560008499
-  },
-  {
-   "symbol": "HL",
-   "price": 10.9,
-   "avg_volume": 51350148,
-   "dollar_volume": 559716613
-  },
-  {
-   "symbol": "COR",
-   "price": 349.68,
-   "avg_volume": 1594116,
-   "dollar_volume": 557430482
-  },
-  {
-   "symbol": "MDLZ",
-   "price": 67.01,
-   "avg_volume": 8213909,
-   "dollar_volume": 550414042
-  },
-  {
-   "symbol": "FICO",
-   "price": 703.33,
-   "avg_volume": 780242,
-   "dollar_volume": 548767605
-  },
-  {
-   "symbol": "DVN",
-   "price": 41.33,
-   "avg_volume": 13206114,
-   "dollar_volume": 545808691
-  },
-  {
-   "symbol": "MSI",
-   "price": 530.08,
-   "avg_volume": 1024994,
-   "dollar_volume": 543328819
-  },
-  {
-   "symbol": "GWW",
-   "price": 1398.02,
-   "avg_volume": 388386,
-   "dollar_volume": 542971395
-  },
-  {
-   "symbol": "VST",
-   "price": 120.72,
-   "avg_volume": 4497066,
-   "dollar_volume": 542885807
-  },
-  {
-   "symbol": "KR",
-   "price": 70.12,
-   "avg_volume": 7591942,
-   "dollar_volume": 532346973
-  },
-  {
-   "symbol": "HCA",
-   "price": 481.77,
-   "avg_volume": 1097708,
-   "dollar_volume": 528842783
-  },
-  {
-   "symbol": "ELV",
-   "price": 391.17,
-   "avg_volume": 1346364,
-   "dollar_volume": 526657205
-  },
-  {
-   "symbol": "NU",
-   "price": 11.86,
-   "avg_volume": 44295232,
-   "dollar_volume": 525341451
-  },
-  {
-   "symbol": "CRCL",
-   "price": 47.72,
-   "avg_volume": 11008645,
-   "dollar_volume": 525332539
-  },
-  {
-   "symbol": "XEL",
-   "price": 80.81,
-   "avg_volume": 6499899,
-   "dollar_volume": 525289337
-  },
-  {
-   "symbol": "SHW",
-   "price": 352.56,
-   "avg_volume": 1484018,
-   "dollar_volume": 523205386
-  },
-  {
-   "symbol": "SO",
-   "price": 94.11,
-   "avg_volume": 5542363,
-   "dollar_volume": 521591781
-  },
-  {
-   "symbol": "MAR",
-   "price": 416.23,
-   "avg_volume": 1245803,
-   "dollar_volume": 518540582
-  },
-  {
-   "symbol": "STM",
-   "price": 39.7,
-   "avg_volume": 13044313,
-   "dollar_volume": 517859226
-  },
-  {
-   "symbol": "AKAM",
-   "price": 89.32,
-   "avg_volume": 5793634,
-   "dollar_volume": 517487388
-  },
-  {
-   "symbol": "FIX",
-   "price": 1096.56,
-   "avg_volume": 470946,
-   "dollar_volume": 516420545
-  },
-  {
-   "symbol": "CME",
-   "price": 309.25,
-   "avg_volume": 1661007,
-   "dollar_volume": 513666414
-  },
-  {
-   "symbol": "OXY",
-   "price": 53.38,
-   "avg_volume": 9620421,
-   "dollar_volume": 513538072
-  },
-  {
-   "symbol": "EQIX",
-   "price": 982.77,
-   "avg_volume": 522372,
-   "dollar_volume": 513371530
-  },
-  {
-   "symbol": "UAL",
-   "price": 107.8,
-   "avg_volume": 4757938,
-   "dollar_volume": 512905716
-  },
-  {
-   "symbol": "OKTA",
-   "price": 198.12,
-   "avg_volume": 2578126,
-   "dollar_volume": 510778323
-  },
-  {
-   "symbol": "CB",
-   "price": 375.37,
-   "avg_volume": 1359343,
-   "dollar_volume": 510256581
-  },
-  {
-   "symbol": "ORLY",
-   "price": 95.43,
-   "avg_volume": 5338640,
-   "dollar_volume": 509466415
-  },
-  {
-   "symbol": "CVNA",
-   "price": 65.96,
-   "avg_volume": 7689715,
-   "dollar_volume": 507213601
-  },
-  {
-   "symbol": "ENTG",
-   "price": 127.82,
-   "avg_volume": 3963270,
-   "dollar_volume": 506585171
-  },
-  {
-   "symbol": "ABNB",
-   "price": 173.39,
-   "avg_volume": 2919855,
-   "dollar_volume": 506273658
-  },
-  {
-   "symbol": "MNST",
-   "price": 42.17,
-   "avg_volume": 12004193,
-   "dollar_volume": 506216818
-  },
-  {
-   "symbol": "PYPL",
-   "price": 56.17,
-   "avg_volume": 8975443,
-   "dollar_volume": 504150633
-  },
-  {
-   "symbol": "PLD",
-   "price": 127.32,
-   "avg_volume": 3949521,
-   "dollar_volume": 502853013
-  },
-  {
-   "symbol": "KDP",
-   "price": 35.8,
-   "avg_volume": 13996370,
-   "dollar_volume": 501070045
-  },
-  {
-   "symbol": "CSX",
-   "price": 50.08,
-   "avg_volume": 9968497,
-   "dollar_volume": 499222329
-  },
-  {
-   "symbol": "PH",
-   "price": 906.24,
-   "avg_volume": 549440,
-   "dollar_volume": 497924505
-  },
-  {
-   "symbol": "NOK",
-   "price": 7.33,
-   "avg_volume": 67868957,
-   "dollar_volume": 497479454
-  },
-  {
-   "symbol": "BDX",
-   "price": 220.0,
-   "avg_volume": 2260347,
-   "dollar_volume": 497276340
-  },
-  {
-   "symbol": "ADM",
-   "price": 64.9,
-   "avg_volume": 7633262,
-   "dollar_volume": 495398703
-  },
-  {
-   "symbol": "TSEM",
-   "price": 123.47,
-   "avg_volume": 3992381,
-   "dollar_volume": 492939282
-  },
-  {
-   "symbol": "PGR",
-   "price": 235.68,
-   "avg_volume": 2065495,
-   "dollar_volume": 486795861
-  },
-  {
-   "symbol": "LYV",
-   "price": 183.63,
-   "avg_volume": 2650744,
-   "dollar_volume": 486756120
-  },
-  {
-   "symbol": "PINS",
-   "price": 18.5,
-   "avg_volume": 26298770,
-   "dollar_volume": 486527245
-  },
-  {
-   "symbol": "ASX",
-   "price": 29.33,
-   "avg_volume": 16528679,
-   "dollar_volume": 484786155
-  },
-  {
-   "symbol": "CMG",
-   "price": 37.05,
-   "avg_volume": 13045674,
-   "dollar_volume": 483342221
-  },
-  {
-   "symbol": "DDOG",
-   "price": 165.38,
-   "avg_volume": 2921469,
-   "dollar_volume": 483152543
-  },
-  {
-   "symbol": "CARR",
-   "price": 52.72,
-   "avg_volume": 9100111,
-   "dollar_volume": 479757851
-  },
-  {
-   "symbol": "DUK",
-   "price": 130.96,
-   "avg_volume": 3658002,
-   "dollar_volume": 479051941
-  },
-  {
-   "symbol": "RKT",
-   "price": 14.25,
-   "avg_volume": 33428238,
-   "dollar_volume": 476352391
-  },
-  {
-   "symbol": "SLF",
-   "price": 70.66,
-   "avg_volume": 6731654,
-   "dollar_volume": 475658671
-  },
-  {
-   "symbol": "RBLX",
-   "price": 53.49,
-   "avg_volume": 8891980,
-   "dollar_volume": 475632010
-  },
-  {
-   "symbol": "WMB",
-   "price": 66.0,
-   "avg_volume": 7170814,
-   "dollar_volume": 473273724
-  },
-  {
-   "symbol": "TSCO",
-   "price": 39.45,
-   "avg_volume": 11948499,
-   "dollar_volume": 471368285
-  },
-  {
-   "symbol": "ALNY",
-   "price": 164.61,
-   "avg_volume": 2860528,
-   "dollar_volume": 470871514
-  },
-  {
-   "symbol": "CI",
-   "price": 275.0,
-   "avg_volume": 1711471,
-   "dollar_volume": 470654525
-  },
-  {
-   "symbol": "BX",
-   "price": 119.35,
-   "avg_volume": 3932912,
-   "dollar_volume": 469393047
-  },
-  {
-   "symbol": "MRSH",
-   "price": 213.16,
-   "avg_volume": 2201280,
-   "dollar_volume": 469224844
-  },
-  {
-   "symbol": "VTR",
-   "price": 87.17,
-   "avg_volume": 5380886,
-   "dollar_volume": 469051832
-  },
-  {
-   "symbol": "SNPS",
-   "price": 414.82,
-   "avg_volume": 1129633,
-   "dollar_volume": 468594361
-  },
-  {
-   "symbol": "CTAS",
-   "price": 225.76,
-   "avg_volume": 2070747,
-   "dollar_volume": 467491842
-  },
-  {
-   "symbol": "ROIV",
-   "price": 42.34,
-   "avg_volume": 11025327,
-   "dollar_volume": 466812345
-  },
-  {
-   "symbol": "CDE",
-   "price": 11.19,
-   "avg_volume": 41582043,
-   "dollar_volume": 465303061
-  },
-  {
-   "symbol": "ETR",
-   "price": 105.95,
-   "avg_volume": 4363857,
-   "dollar_volume": 462350649
-  },
-  {
-   "symbol": "IDXX",
-   "price": 712.08,
-   "avg_volume": 648735,
-   "dollar_volume": 461951218
-  },
-  {
-   "symbol": "BSP",
-   "price": 42.86,
-   "avg_volume": 10736207,
-   "dollar_volume": 460153832
-  },
-  {
-   "symbol": "ICE",
-   "price": 174.89,
-   "avg_volume": 2622589,
-   "dollar_volume": 458664590
-  },
-  {
-   "symbol": "WM",
-   "price": 244.71,
-   "avg_volume": 1857862,
-   "dollar_volume": 454637410
-  },
-  {
-   "symbol": "KKR",
-   "price": 93.09,
-   "avg_volume": 4865200,
-   "dollar_volume": 452901468
-  },
-  {
-   "symbol": "FLEX",
-   "price": 66.44,
-   "avg_volume": 6768374,
-   "dollar_volume": 449690768
-  },
-  {
-   "symbol": "ECL",
-   "price": 307.14,
-   "avg_volume": 1450671,
-   "dollar_volume": 445559090
-  },
-  {
-   "symbol": "PBR",
-   "price": 15.67,
-   "avg_volume": 28244772,
-   "dollar_volume": 442595577
-  },
-  {
-   "symbol": "ARGX",
-   "price": 986.35,
-   "avg_volume": 448635,
-   "dollar_volume": 442511132
-  },
-  {
-   "symbol": "CL",
-   "price": 99.24,
-   "avg_volume": 4443518,
-   "dollar_volume": 440974726
-  },
-  {
-   "symbol": "MTSI",
-   "price": 200.2,
-   "avg_volume": 2200527,
-   "dollar_volume": 440545505
-  },
-  {
-   "symbol": "ROP",
-   "price": 476.48,
-   "avg_volume": 924223,
-   "dollar_volume": 440373775
-  },
-  {
-   "symbol": "BBIO",
-   "price": 85.87,
-   "avg_volume": 5121800,
-   "dollar_volume": 439808966
-  },
-  {
-   "symbol": "APLD",
-   "price": 12.22,
-   "avg_volume": 35922772,
-   "dollar_volume": 438976273
-  },
-  {
-   "symbol": "SLB",
-   "price": 46.99,
-   "avg_volume": 9326287,
-   "dollar_volume": 438242226
-  },
-  {
-   "symbol": "BMRN",
-   "price": 66.36,
-   "avg_volume": 6548172,
-   "dollar_volume": 434536693
-  },
-  {
-   "symbol": "EMR",
-   "price": 156.98,
-   "avg_volume": 2765460,
-   "dollar_volume": 434121910
-  },
-  {
-   "symbol": "HUT",
-   "price": 48.24,
-   "avg_volume": 8963721,
-   "dollar_volume": 432409901
-  },
-  {
-   "symbol": "KEYS",
-   "price": 272.22,
-   "avg_volume": 1574076,
-   "dollar_volume": 428494968
-  },
-  {
-   "symbol": "TT",
-   "price": 404.49,
-   "avg_volume": 1052401,
-   "dollar_volume": 425685680
-  },
-  {
-   "symbol": "ADT",
-   "price": 9.91,
-   "avg_volume": 42618131,
-   "dollar_volume": 422345678
-  },
-  {
-   "symbol": "CRH",
-   "price": 93.66,
-   "avg_volume": 4507959,
-   "dollar_volume": 422215439
-  },
-  {
-   "symbol": "AZO",
-   "price": 3355.69,
-   "avg_volume": 125365,
-   "dollar_volume": 420686076
-  },
-  {
-   "symbol": "IR",
-   "price": 82.93,
-   "avg_volume": 5012916,
-   "dollar_volume": 415721123
-  },
-  {
-   "symbol": "WAT",
-   "price": 462.17,
-   "avg_volume": 895803,
-   "dollar_volume": 414013272
-  },
-  {
-   "symbol": "BNY",
-   "price": 145.22,
-   "avg_volume": 2850284,
-   "dollar_volume": 413918242
-  },
-  {
-   "symbol": "TRV",
-   "price": 400.87,
-   "avg_volume": 1027578,
-   "dollar_volume": 411925192
-  },
-  {
-   "symbol": "DG",
-   "price": 138.65,
-   "avg_volume": 2964341,
-   "dollar_volume": 411005879
-  },
-  {
-   "symbol": "CPRT",
-   "price": 32.35,
-   "avg_volume": 12686017,
-   "dollar_volume": 410392649
-  },
-  {
-   "symbol": "CPNG",
-   "price": 16.01,
-   "avg_volume": 25614496,
-   "dollar_volume": 410088080
-  },
-  {
-   "symbol": "EL",
-   "price": 108.13,
-   "avg_volume": 3775826,
-   "dollar_volume": 408280065
-  },
-  {
-   "symbol": "EQT",
-   "price": 49.37,
-   "avg_volume": 8214548,
-   "dollar_volume": 405552234
-  },
-  {
-   "symbol": "TEAM",
-   "price": 140.81,
-   "avg_volume": 2879523,
-   "dollar_volume": 405465633
-  },
-  {
-   "symbol": "APO",
-   "price": 119.84,
-   "avg_volume": 3375619,
-   "dollar_volume": 404534180
-  },
-  {
-   "symbol": "AKAN",
-   "price": 5.2,
-   "avg_volume": 76837955,
-   "dollar_volume": 399557366
-  },
-  {
-   "symbol": "ECHO",
-   "price": 85.6,
-   "avg_volume": 4665399,
-   "dollar_volume": 399358154
-  },
-  {
-   "symbol": "VEEV",
-   "price": 273.62,
-   "avg_volume": 1452932,
-   "dollar_volume": 397551253
-  },
-  {
-   "symbol": "GM",
-   "price": 82.32,
-   "avg_volume": 4816161,
-   "dollar_volume": 396466373
-  },
-  {
-   "symbol": "IONQ",
-   "price": 22.4,
-   "avg_volume": 17671643,
-   "dollar_volume": 395844803
-  },
-  {
-   "symbol": "TEL",
-   "price": 208.71,
-   "avg_volume": 1887599,
-   "dollar_volume": 393960787
-  },
-  {
-   "symbol": "AJG",
-   "price": 286.82,
-   "avg_volume": 1372740,
-   "dollar_volume": 393729286
-  },
-  {
-   "symbol": "NTNX",
-   "price": 54.59,
-   "avg_volume": 7193174,
-   "dollar_volume": 392675368
-  },
-  {
-   "symbol": "MDLN",
-   "price": 39.71,
-   "avg_volume": 9864796,
-   "dollar_volume": 391731049
-  },
-  {
-   "symbol": "USB",
-   "price": 58.07,
-   "avg_volume": 6709497,
-   "dollar_volume": 389620490
-  },
-  {
-   "symbol": "IP",
-   "price": 30.62,
-   "avg_volume": 12621090,
-   "dollar_volume": 386457775
-  },
-  {
-   "symbol": "O",
-   "price": 59.55,
-   "avg_volume": 6466519,
-   "dollar_volume": 385081206
-  },
-  {
-   "symbol": "GPN",
-   "price": 94.28,
-   "avg_volume": 4078017,
-   "dollar_volume": 384475442
-  },
-  {
-   "symbol": "EW",
-   "price": 106.12,
-   "avg_volume": 3614733,
-   "dollar_volume": 383595465
-  },
-  {
-   "symbol": "XYZ",
-   "price": 74.15,
-   "avg_volume": 5172116,
-   "dollar_volume": 383512401
-  },
-  {
-   "symbol": "STZ",
-   "price": 137.33,
-   "avg_volume": 2780518,
-   "dollar_volume": 381848536
-  },
-  {
-   "symbol": "DHI",
-   "price": 152.17,
-   "avg_volume": 2500264,
-   "dollar_volume": 380465172
-  },
-  {
-   "symbol": "U",
-   "price": 48.37,
-   "avg_volume": 7828092,
-   "dollar_volume": 378644810
-  },
-  {
-   "symbol": "LNG",
-   "price": 296.01,
-   "avg_volume": 1274676,
-   "dollar_volume": 377316842
-  },
-  {
-   "symbol": "ZBH",
-   "price": 108.99,
-   "avg_volume": 3449533,
-   "dollar_volume": 375964601
-  },
-  {
-   "symbol": "NDAQ",
-   "price": 106.42,
-   "avg_volume": 3528451,
-   "dollar_volume": 375497755
-  },
-  {
-   "symbol": "FSLR",
-   "price": 148.0,
-   "avg_volume": 2536459,
-   "dollar_volume": 375395932
-  },
-  {
-   "symbol": "BIIB",
-   "price": 269.11,
-   "avg_volume": 1389261,
-   "dollar_volume": 373864027
-  },
-  {
-   "symbol": "NOC",
-   "price": 550.84,
-   "avg_volume": 678551,
-   "dollar_volume": 373773032
-  },
-  {
-   "symbol": "PCAR",
-   "price": 105.34,
-   "avg_volume": 3544231,
-   "dollar_volume": 373349293
-  },
-  {
-   "symbol": "AXTI",
-   "price": 31.58,
-   "avg_volume": 11771047,
-   "dollar_volume": 371729664
-  },
-  {
-   "symbol": "ED",
-   "price": 119.55,
-   "avg_volume": 3101536,
-   "dollar_volume": 370788628
-  },
-  {
-   "symbol": "NVO",
-   "price": 40.31,
-   "avg_volume": 9168111,
-   "dollar_volume": 369566554
-  },
-  {
-   "symbol": "B",
-   "price": 33.58,
-   "avg_volume": 10997461,
-   "dollar_volume": 369294740
-  },
-  {
-   "symbol": "SAP",
-   "price": 208.75,
-   "avg_volume": 1763929,
-   "dollar_volume": 368220178
-  },
-  {
-   "symbol": "DAL",
-   "price": 84.5,
-   "avg_volume": 4319754,
-   "dollar_volume": 365019213
-  },
-  {
-   "symbol": "KHC",
-   "price": 25.57,
-   "avg_volume": 14256930,
-   "dollar_volume": 364549700
-  },
-  {
-   "symbol": "CHTR",
-   "price": 135.87,
-   "avg_volume": 2678657,
-   "dollar_volume": 363949126
-  },
-  {
-   "symbol": "AON",
-   "price": 342.86,
-   "avg_volume": 1060448,
-   "dollar_volume": 363585201
-  },
-  {
-   "symbol": "WWD",
-   "price": 338.63,
-   "avg_volume": 1073353,
-   "dollar_volume": 363469526
-  },
-  {
-   "symbol": "ZTO",
-   "price": 19.25,
-   "avg_volume": 18861136,
-   "dollar_volume": 363076868
-  },
-  {
-   "symbol": "ASTS",
-   "price": 23.6,
-   "avg_volume": 15378323,
-   "dollar_volume": 362928422
-  },
-  {
-   "symbol": "RDDT",
-   "price": 90.34,
-   "avg_volume": 4008296,
-   "dollar_volume": 362109460
-  },
-  {
-   "symbol": "AMT",
-   "price": 182.83,
-   "avg_volume": 1976213,
-   "dollar_volume": 361311022
-  },
-  {
-   "symbol": "SRE",
-   "price": 78.76,
-   "avg_volume": 4575327,
-   "dollar_volume": 360352754
-  },
-  {
-   "symbol": "PATH",
-   "price": 11.98,
-   "avg_volume": 30046633,
-   "dollar_volume": 359958663
-  },
-  {
-   "symbol": "AEP",
-   "price": 127.3,
-   "avg_volume": 2824768,
-   "dollar_volume": 359592966
-  },
-  {
-   "symbol": "RSG",
-   "price": 252.15,
-   "avg_volume": 1420765,
-   "dollar_volume": 358245894
-  },
-  {
-   "symbol": "PFGC",
-   "price": 109.53,
-   "avg_volume": 3258858,
-   "dollar_volume": 356942716
-  },
-  {
-   "symbol": "P",
-   "price": 92.2,
-   "avg_volume": 3859049,
-   "dollar_volume": 355804317
-  },
-  {
-   "symbol": "NVR",
-   "price": 5868.8,
-   "avg_volume": 60376,
-   "dollar_volume": 354334668
-  },
-  {
-   "symbol": "SHEL",
-   "price": 93.42,
-   "avg_volume": 3787879,
-   "dollar_volume": 353863656
-  },
-  {
-   "symbol": "IBKR",
-   "price": 74.71,
-   "avg_volume": 4731423,
-   "dollar_volume": 353484612
-  },
-  {
-   "symbol": "CTSH",
-   "price": 60.98,
-   "avg_volume": 5795376,
-   "dollar_volume": 353402028
-  },
-  {
-   "symbol": "NSC",
-   "price": 318.24,
-   "avg_volume": 1107538,
-   "dollar_volume": 352462893
-  },
-  {
-   "symbol": "SJM",
-   "price": 130.85,
-   "avg_volume": 2688797,
-   "dollar_volume": 351829087
-  },
-  {
-   "symbol": "ROK",
-   "price": 381.83,
-   "avg_volume": 910127,
-   "dollar_volume": 347513792
+   "price": 109.59,
+   "avg_volume": 9970020,
+   "dollar_volume": 1092614491
+  },
+  {
+   "symbol": "NBIS",
+   "price": 101.71,
+   "avg_volume": 10733628,
+   "dollar_volume": 1091717303
   },
   {
    "symbol": "MDB",
-   "price": 308.5,
-   "avg_volume": 1125272,
-   "dollar_volume": 347146412
+   "price": 279.0,
+   "avg_volume": 3797076,
+   "dollar_volume": 1059384204
   },
   {
-   "symbol": "NRG",
-   "price": 90.9,
-   "avg_volume": 3818049,
-   "dollar_volume": 347060654
+   "symbol": "BRK.B",
+   "price": 573.19,
+   "avg_volume": 1844597,
+   "dollar_volume": 1057304554
   },
   {
-   "symbol": "MKSI",
-   "price": 191.32,
-   "avg_volume": 1812780,
-   "dollar_volume": 346821069
+   "symbol": "DELL",
+   "price": 351.21,
+   "avg_volume": 2920470,
+   "dollar_volume": 1025698268
   },
   {
-   "symbol": "VLTO",
-   "price": 119.04,
-   "avg_volume": 2894271,
-   "dollar_volume": 344534019
+   "symbol": "OKTA",
+   "price": 212.25,
+   "avg_volume": 4352115,
+   "dollar_volume": 923758169
   },
   {
-   "symbol": "NXT",
-   "price": 65.76,
-   "avg_volume": 5235637,
-   "dollar_volume": 344295489
+   "symbol": "COHR",
+   "price": 258.07,
+   "avg_volume": 3548779,
+   "dollar_volume": 915833396
   },
   {
-   "symbol": "TRGP",
-   "price": 283.17,
-   "avg_volume": 1211067,
-   "dollar_volume": 342937842
+   "symbol": "ASML",
+   "price": 1311.22,
+   "avg_volume": 687933,
+   "dollar_volume": 902031508
   },
   {
-   "symbol": "NUE",
-   "price": 248.01,
-   "avg_volume": 1381804,
-   "dollar_volume": 342701210
+   "symbol": "GEV",
+   "price": 806.49,
+   "avg_volume": 1094616,
+   "dollar_volume": 882796857
   },
   {
-   "symbol": "FITB",
-   "price": 51.12,
-   "avg_volume": 6675017,
-   "dollar_volume": 341226869
+   "symbol": "CRWD",
+   "price": 230.2,
+   "avg_volume": 3765941,
+   "dollar_volume": 866919618
   },
   {
-   "symbol": "EXC",
-   "price": 46.23,
-   "avg_volume": 7372229,
-   "dollar_volume": 340818146
+   "symbol": "SNOW",
+   "price": 296.57,
+   "avg_volume": 2909819,
+   "dollar_volume": 862965020
   },
   {
-   "symbol": "AZN",
-   "price": 183.2,
-   "avg_volume": 1857488,
-   "dollar_volume": 340291801
+   "symbol": "ALAB",
+   "price": 197.19,
+   "avg_volume": 4346436,
+   "dollar_volume": 857073714
   },
   {
-   "symbol": "CCL",
-   "price": 28.4,
-   "avg_volume": 11973891,
-   "dollar_volume": 340058504
-  },
-  {
-   "symbol": "SN",
-   "price": 228.93,
-   "avg_volume": 1481461,
-   "dollar_volume": 339150866
-  },
-  {
-   "symbol": "VIK",
-   "price": 100.87,
-   "avg_volume": 3352271,
-   "dollar_volume": 338143575
-  },
-  {
-   "symbol": "PBR.A",
-   "price": 13.73,
-   "avg_volume": 24576941,
-   "dollar_volume": 337441399
-  },
-  {
-   "symbol": "GH",
-   "price": 158.0,
-   "avg_volume": 2126212,
-   "dollar_volume": 335941496
-  },
-  {
-   "symbol": "GD",
-   "price": 351.55,
-   "avg_volume": 946808,
-   "dollar_volume": 332850352
-  },
-  {
-   "symbol": "DLR",
-   "price": 165.32,
-   "avg_volume": 2007156,
-   "dollar_volume": 331823029
-  },
-  {
-   "symbol": "AFRM",
-   "price": 59.44,
-   "avg_volume": 5573007,
-   "dollar_volume": 331259536
-  },
-  {
-   "symbol": "ASND",
-   "price": 274.59,
-   "avg_volume": 1198703,
-   "dollar_volume": 329151856
-  },
-  {
-   "symbol": "ALL",
-   "price": 270.39,
-   "avg_volume": 1216593,
-   "dollar_volume": 328954581
+   "symbol": "PANW",
+   "price": 397.25,
+   "avg_volume": 2121900,
+   "dollar_volume": 842924775
   },
   {
    "symbol": "SU",
-   "price": 63.83,
-   "avg_volume": 5144133,
-   "dollar_volume": 328350009
+   "price": 68.06,
+   "avg_volume": 11977787,
+   "dollar_volume": 815208183
   },
   {
-   "symbol": "TLN",
-   "price": 347.68,
-   "avg_volume": 942247,
-   "dollar_volume": 327600436
+   "symbol": "STX",
+   "price": 590.11,
+   "avg_volume": 1366401,
+   "dollar_volume": 806326894
   },
   {
-   "symbol": "TYL",
-   "price": 412.49,
-   "avg_volume": 793856,
-   "dollar_volume": 327457661
+   "symbol": "KO",
+   "price": 95.47,
+   "avg_volume": 8274184,
+   "dollar_volume": 789936346
   },
   {
-   "symbol": "LULU",
-   "price": 106.05,
-   "avg_volume": 3084770,
-   "dollar_volume": 327139858
+   "symbol": "ARGX",
+   "price": 1151.9,
+   "avg_volume": 682993,
+   "dollar_volume": 786739636
   },
   {
-   "symbol": "SWKS",
-   "price": 80.95,
-   "avg_volume": 4041177,
-   "dollar_volume": 327133278
+   "symbol": "RKT",
+   "price": 15.69,
+   "avg_volume": 49831372,
+   "dollar_volume": 781605069
   },
   {
-   "symbol": "CPAY",
-   "price": 447.91,
-   "avg_volume": 726196,
-   "dollar_volume": 325270450
+   "symbol": "NFLX",
+   "price": 60.38,
+   "avg_volume": 12595681,
+   "dollar_volume": 760464240
   },
   {
-   "symbol": "FANG",
-   "price": 176.1,
-   "avg_volume": 1845486,
-   "dollar_volume": 324990084
+   "symbol": "AMAT",
+   "price": 333.21,
+   "avg_volume": 2260926,
+   "dollar_volume": 753363152
   },
   {
-   "symbol": "SE",
-   "price": 64.97,
-   "avg_volume": 4990447,
-   "dollar_volume": 324229341
+   "symbol": "UNH",
+   "price": 357.7,
+   "avg_volume": 2035251,
+   "dollar_volume": 728009282
   },
   {
-   "symbol": "KMI",
-   "price": 31.08,
-   "avg_volume": 10396155,
-   "dollar_volume": 323112497
+   "symbol": "CBRS",
+   "price": 119.37,
+   "avg_volume": 6066773,
+   "dollar_volume": 724190693
   },
   {
-   "symbol": "DKNG",
-   "price": 16.11,
-   "avg_volume": 19992201,
-   "dollar_volume": 322074358
+   "symbol": "V",
+   "price": 431.92,
+   "avg_volume": 1647941,
+   "dollar_volume": 711778676
   },
   {
-   "symbol": "NTAP",
-   "price": 163.0,
-   "avg_volume": 1970883,
-   "dollar_volume": 321253929
+   "symbol": "GTLB",
+   "price": 52.22,
+   "avg_volume": 12833986,
+   "dollar_volume": 670126578
   },
   {
-   "symbol": "ILMN",
-   "price": 204.52,
-   "avg_volume": 1546523,
-   "dollar_volume": 316294883
+   "symbol": "LRCX",
+   "price": 199.73,
+   "avg_volume": 3301472,
+   "dollar_volume": 659403002
   },
   {
-   "symbol": "FISV",
-   "price": 58.62,
-   "avg_volume": 5392895,
-   "dollar_volume": 316131504
+   "symbol": "WMT",
+   "price": 128.12,
+   "avg_volume": 5011218,
+   "dollar_volume": 642037250
   },
   {
-   "symbol": "CNQ",
-   "price": 44.78,
-   "avg_volume": 7055097,
-   "dollar_volume": 315927243
+   "symbol": "UBER",
+   "price": 66.03,
+   "avg_volume": 9328680,
+   "dollar_volume": 615972740
   },
   {
-   "symbol": "BG",
-   "price": 84.06,
-   "avg_volume": 3756303,
-   "dollar_volume": 315754830
+   "symbol": "IREN",
+   "price": 16.17,
+   "avg_volume": 35950066,
+   "dollar_volume": 581312567
   },
   {
-   "symbol": "MCO",
-   "price": 485.4,
-   "avg_volume": 649435,
-   "dollar_volume": 315235749
+   "symbol": "REGN",
+   "price": 1007.16,
+   "avg_volume": 572292,
+   "dollar_volume": 576389610
   },
   {
-   "symbol": "TPR",
-   "price": 128.92,
-   "avg_volume": 2436068,
-   "dollar_volume": 314057886
+   "symbol": "MA",
+   "price": 673.73,
+   "avg_volume": 811987,
+   "dollar_volume": 547059189
   },
   {
-   "symbol": "HONA",
-   "price": 154.77,
-   "avg_volume": 2029059,
-   "dollar_volume": 314037461
+   "symbol": "PG",
+   "price": 173.9,
+   "avg_volume": 3088391,
+   "dollar_volume": 537071194
   },
   {
-   "symbol": "ITW",
-   "price": 283.75,
-   "avg_volume": 1101015,
-   "dollar_volume": 312413006
+   "symbol": "BAC",
+   "price": 48.93,
+   "avg_volume": 10725496,
+   "dollar_volume": 524798519
   },
   {
-   "symbol": "LEN",
-   "price": 85.0,
-   "avg_volume": 3669693,
-   "dollar_volume": 311923905
+   "symbol": "C",
+   "price": 119.44,
+   "avg_volume": 4308257,
+   "dollar_volume": 514578216
   },
   {
-   "symbol": "AEM",
-   "price": 156.46,
-   "avg_volume": 1984114,
-   "dollar_volume": 310434476
+   "symbol": "JPM",
+   "price": 326.11,
+   "avg_volume": 1564060,
+   "dollar_volume": 510055606
   },
   {
-   "symbol": "MTZ",
-   "price": 152.44,
-   "avg_volume": 2030478,
-   "dollar_volume": 309526066
+   "symbol": "MSTR",
+   "price": 84.72,
+   "avg_volume": 5947853,
+   "dollar_volume": 503931845
   },
   {
-   "symbol": "RPRX",
-   "price": 71.31,
-   "avg_volume": 4308830,
-   "dollar_volume": 307262667
+   "symbol": "HOOD",
+   "price": 75.32,
+   "avg_volume": 6672276,
+   "dollar_volume": 502555828
   },
   {
-   "symbol": "DY",
-   "price": 179.01,
-   "avg_volume": 1715700,
-   "dollar_volume": 307127457
+   "symbol": "WDC",
+   "price": 332.54,
+   "avg_volume": 1495286,
+   "dollar_volume": 497242406
   },
   {
-   "symbol": "AMBA",
-   "price": 44.47,
-   "avg_volume": 6881888,
-   "dollar_volume": 306037559
+   "symbol": "CAT",
+   "price": 594.53,
+   "avg_volume": 834656,
+   "dollar_volume": 496228031
   },
   {
-   "symbol": "GMAB",
-   "price": 56.57,
-   "avg_volume": 5403488,
-   "dollar_volume": 305675316
+   "symbol": "COST",
+   "price": 1089.39,
+   "avg_volume": 449676,
+   "dollar_volume": 489872537
+  },
+  {
+   "symbol": "CRM",
+   "price": 192.82,
+   "avg_volume": 2539912,
+   "dollar_volume": 489745831
+  },
+  {
+   "symbol": "XOM",
+   "price": 164.21,
+   "avg_volume": 2980235,
+   "dollar_volume": 489369488
+  },
+  {
+   "symbol": "APP",
+   "price": 425.05,
+   "avg_volume": 1145665,
+   "dollar_volume": 486959179
+  },
+  {
+   "symbol": "TECH",
+   "price": 72.99,
+   "avg_volume": 6610732,
+   "dollar_volume": 482517328
+  },
+  {
+   "symbol": "AMGN",
+   "price": 484.71,
+   "avg_volume": 959551,
+   "dollar_volume": 465103965
+  },
+  {
+   "symbol": "KLAC",
+   "price": 148.37,
+   "avg_volume": 3108692,
+   "dollar_volume": 461236632
+  },
+  {
+   "symbol": "ANET",
+   "price": 195.97,
+   "avg_volume": 2352792,
+   "dollar_volume": 461064884
+  },
+  {
+   "symbol": "GS",
+   "price": 849.88,
+   "avg_volume": 533903,
+   "dollar_volume": 453753481
+  },
+  {
+   "symbol": "INSM",
+   "price": 171.12,
+   "avg_volume": 2635970,
+   "dollar_volume": 451067186
+  },
+  {
+   "symbol": "JNJ",
+   "price": 270.42,
+   "avg_volume": 1665270,
+   "dollar_volume": 450325643
+  },
+  {
+   "symbol": "PWR",
+   "price": 680.84,
+   "avg_volume": 640086,
+   "dollar_volume": 435792951
+  },
+  {
+   "symbol": "TXN",
+   "price": 286.87,
+   "avg_volume": 1501043,
+   "dollar_volume": 430596700
+  },
+  {
+   "symbol": "CVX",
+   "price": 217.18,
+   "avg_volume": 1925165,
+   "dollar_volume": 418107334
+  },
+  {
+   "symbol": "BA",
+   "price": 174.36,
+   "avg_volume": 2383914,
+   "dollar_volume": 415659245
+  },
+  {
+   "symbol": "WFC",
+   "price": 82.8,
+   "avg_volume": 5012120,
+   "dollar_volume": 415003536
+  },
+  {
+   "symbol": "ADI",
+   "price": 360.51,
+   "avg_volume": 1144819,
+   "dollar_volume": 412718697
+  },
+  {
+   "symbol": "QCOM",
+   "price": 168.18,
+   "avg_volume": 2445730,
+   "dollar_volume": 411310642
+  },
+  {
+   "symbol": "CSCO",
+   "price": 101.43,
+   "avg_volume": 3970606,
+   "dollar_volume": 402738566
+  },
+  {
+   "symbol": "FCX",
+   "price": 52.89,
+   "avg_volume": 7561000,
+   "dollar_volume": 399901290
+  },
+  {
+   "symbol": "INTU",
+   "price": 273.28,
+   "avg_volume": 1433059,
+   "dollar_volume": 391632095
+  },
+  {
+   "symbol": "DIS",
+   "price": 130.29,
+   "avg_volume": 2926463,
+   "dollar_volume": 381303496
+  },
+  {
+   "symbol": "DDOG",
+   "price": 183.11,
+   "avg_volume": 2051277,
+   "dollar_volume": 375609331
+  },
+  {
+   "symbol": "NOW",
+   "price": 89.83,
+   "avg_volume": 4178331,
+   "dollar_volume": 375339473
+  },
+  {
+   "symbol": "TTWO",
+   "price": 241.52,
+   "avg_volume": 1552022,
+   "dollar_volume": 374844353
+  },
+  {
+   "symbol": "ABNB",
+   "price": 184.18,
+   "avg_volume": 1941646,
+   "dollar_volume": 357612360
+  },
+  {
+   "symbol": "MCD",
+   "price": 276.49,
+   "avg_volume": 1283797,
+   "dollar_volume": 354957032
+  },
+  {
+   "symbol": "NET",
+   "price": 325.37,
+   "avg_volume": 1067783,
+   "dollar_volume": 347424554
+  },
+  {
+   "symbol": "APH",
+   "price": 82.94,
+   "avg_volume": 4075617,
+   "dollar_volume": 338052052
+  },
+  {
+   "symbol": "RKLB",
+   "price": 58.15,
+   "avg_volume": 5785848,
+   "dollar_volume": 336464418
+  },
+  {
+   "symbol": "ARM",
+   "price": 175.08,
+   "avg_volume": 1913862,
+   "dollar_volume": 335078958
+  },
+  {
+   "symbol": "NEE",
+   "price": 87.58,
+   "avg_volume": 3780838,
+   "dollar_volume": 331125792
+  },
+  {
+   "symbol": "F",
+   "price": 11.78,
+   "avg_volume": 28017475,
+   "dollar_volume": 329905768
+  },
+  {
+   "symbol": "SMMT",
+   "price": 26.68,
+   "avg_volume": 12226728,
+   "dollar_volume": 326147969
   },
   {
    "symbol": "PCG",
-   "price": 14.22,
-   "avg_volume": 21433009,
-   "dollar_volume": 304777387
+   "price": 14.63,
+   "avg_volume": 22176739,
+   "dollar_volume": 324556575
   },
   {
-   "symbol": "RIVN",
-   "price": 11.35,
-   "avg_volume": 26571778,
-   "dollar_volume": 301589680
+   "symbol": "ABBV",
+   "price": 287.38,
+   "avg_volume": 1114252,
+   "dollar_volume": 320213739
   },
   {
-   "symbol": "TDG",
-   "price": 1129.32,
-   "avg_volume": 266286,
-   "dollar_volume": 300722105
+   "symbol": "M",
+   "price": 21.3,
+   "avg_volume": 14962943,
+   "dollar_volume": 318785500
+  },
+  {
+   "symbol": "VRT",
+   "price": 199.59,
+   "avg_volume": 1563495,
+   "dollar_volume": 312065784
+  },
+  {
+   "symbol": "JEM",
+   "price": 22.32,
+   "avg_volume": 13921447,
+   "dollar_volume": 310726697
+  },
+  {
+   "symbol": "TMO",
+   "price": 697.95,
+   "avg_volume": 443141,
+   "dollar_volume": 309288045
+  },
+  {
+   "symbol": "GILD",
+   "price": 175.22,
+   "avg_volume": 1763406,
+   "dollar_volume": 308992816
+  },
+  {
+   "symbol": "CVNA",
+   "price": 74.11,
+   "avg_volume": 4143138,
+   "dollar_volume": 307047957
+  },
+  {
+   "symbol": "LIN",
+   "price": 523.05,
+   "avg_volume": 569300,
+   "dollar_volume": 297772365
+  },
+  {
+   "symbol": "MRK",
+   "price": 144.47,
+   "avg_volume": 2043643,
+   "dollar_volume": 295245104
+  },
+  {
+   "symbol": "SMCI",
+   "price": 25.55,
+   "avg_volume": 11129822,
+   "dollar_volume": 284311302
+  },
+  {
+   "symbol": "AAL",
+   "price": 12.38,
+   "avg_volume": 22584744,
+   "dollar_volume": 279486207
+  },
+  {
+   "symbol": "NTAP",
+   "price": 167.27,
+   "avg_volume": 1636819,
+   "dollar_volume": 273790714
+  },
+  {
+   "symbol": "DASH",
+   "price": 175.25,
+   "avg_volume": 1512726,
+   "dollar_volume": 265112795
+  },
+  {
+   "symbol": "UNP",
+   "price": 304.18,
+   "avg_volume": 861367,
+   "dollar_volume": 262010614
+  },
+  {
+   "symbol": "GLW",
+   "price": 116.22,
+   "avg_volume": 2243052,
+   "dollar_volume": 260687503
+  },
+  {
+   "symbol": "CEG",
+   "price": 260.98,
+   "avg_volume": 993851,
+   "dollar_volume": 259375233
+  },
+  {
+   "symbol": "SHOP",
+   "price": 142.06,
+   "avg_volume": 1807555,
+   "dollar_volume": 256790301
+  },
+  {
+   "symbol": "COIN",
+   "price": 109.23,
+   "avg_volume": 2349834,
+   "dollar_volume": 256672367
+  },
+  {
+   "symbol": "TT",
+   "price": 423.58,
+   "avg_volume": 600171,
+   "dollar_volume": 254220432
+  },
+  {
+   "symbol": "SN",
+   "price": 250.62,
+   "avg_volume": 1011400,
+   "dollar_volume": 253477068
+  },
+  {
+   "symbol": "PFE",
+   "price": 28.75,
+   "avg_volume": 8811825,
+   "dollar_volume": 253339968
+  },
+  {
+   "symbol": "HD",
+   "price": 357.15,
+   "avg_volume": 706733,
+   "dollar_volume": 252413224
+  },
+  {
+   "symbol": "GE",
+   "price": 338.39,
+   "avg_volume": 745035,
+   "dollar_volume": 252112393
+  },
+  {
+   "symbol": "SBUX",
+   "price": 111.81,
+   "avg_volume": 2252015,
+   "dollar_volume": 251797797
+  },
+  {
+   "symbol": "T",
+   "price": 23.11,
+   "avg_volume": 10749701,
+   "dollar_volume": 248425590
+  },
+  {
+   "symbol": "IBM",
+   "price": 250.01,
+   "avg_volume": 987524,
+   "dollar_volume": 246890875
+  },
+  {
+   "symbol": "BABA",
+   "price": 87.93,
+   "avg_volume": 2794247,
+   "dollar_volume": 245698138
+  },
+  {
+   "symbol": "MPC",
+   "price": 379.96,
+   "avg_volume": 634023,
+   "dollar_volume": 240906549
+  },
+  {
+   "symbol": "NU",
+   "price": 12.66,
+   "avg_volume": 18931265,
+   "dollar_volume": 239764471
+  },
+  {
+   "symbol": "MS",
+   "price": 176.21,
+   "avg_volume": 1327519,
+   "dollar_volume": 233922122
+  },
+  {
+   "symbol": "ETN",
+   "price": 352.15,
+   "avg_volume": 662220,
+   "dollar_volume": 233202097
+  },
+  {
+   "symbol": "LNG",
+   "price": 328.06,
+   "avg_volume": 707057,
+   "dollar_volume": 231957119
+  },
+  {
+   "symbol": "SHEL",
+   "price": 99.45,
+   "avg_volume": 2331666,
+   "dollar_volume": 231884183
+  },
+  {
+   "symbol": "CVS",
+   "price": 82.93,
+   "avg_volume": 2780953,
+   "dollar_volume": 230635556
+  },
+  {
+   "symbol": "PDD",
+   "price": 88.27,
+   "avg_volume": 2596254,
+   "dollar_volume": 229158359
+  },
+  {
+   "symbol": "SCHW",
+   "price": 93.88,
+   "avg_volume": 2431346,
+   "dollar_volume": 228254762
+  },
+  {
+   "symbol": "VLO",
+   "price": 352.86,
+   "avg_volume": 641376,
+   "dollar_volume": 226315935
+  },
+  {
+   "symbol": "CAH",
+   "price": 264.72,
+   "avg_volume": 845706,
+   "dollar_volume": 223875292
+  },
+  {
+   "symbol": "PEP",
+   "price": 143.26,
+   "avg_volume": 1559793,
+   "dollar_volume": 223455945
+  },
+  {
+   "symbol": "ZS",
+   "price": 255.28,
+   "avg_volume": 872652,
+   "dollar_volume": 222770602
+  },
+  {
+   "symbol": "IONQ",
+   "price": 27.92,
+   "avg_volume": 7938546,
+   "dollar_volume": 221644204
+  },
+  {
+   "symbol": "AAOI",
+   "price": 41.57,
+   "avg_volume": 5295513,
+   "dollar_volume": 220134475
+  },
+  {
+   "symbol": "AXP",
+   "price": 321.32,
+   "avg_volume": 681140,
+   "dollar_volume": 218863904
+  },
+  {
+   "symbol": "HPE",
+   "price": 45.76,
+   "avg_volume": 4761439,
+   "dollar_volume": 217859641
+  },
+  {
+   "symbol": "SOFI",
+   "price": 13.89,
+   "avg_volume": 15630222,
+   "dollar_volume": 217088153
+  },
+  {
+   "symbol": "DHR",
+   "price": 229.71,
+   "avg_volume": 942292,
+   "dollar_volume": 216453895
+  },
+  {
+   "symbol": "COP",
+   "price": 141.99,
+   "avg_volume": 1520636,
+   "dollar_volume": 215915105
+  },
+  {
+   "symbol": "MPWR",
+   "price": 1381.26,
+   "avg_volume": 155709,
+   "dollar_volume": 215074613
+  },
+  {
+   "symbol": "PM",
+   "price": 185.16,
+   "avg_volume": 1159683,
+   "dollar_volume": 214721105
   },
   {
    "symbol": "RBRK",
-   "price": 110.63,
-   "avg_volume": 2703939,
-   "dollar_volume": 299136771
+   "price": 98.56,
+   "avg_volume": 2172280,
+   "dollar_volume": 214099916
   },
   {
-   "symbol": "DBX",
-   "price": 36.57,
-   "avg_volume": 8094470,
-   "dollar_volume": 296014767
+   "symbol": "UPS",
+   "price": 117.21,
+   "avg_volume": 1804249,
+   "dollar_volume": 211476025
   },
   {
-   "symbol": "FAST",
-   "price": 52.27,
-   "avg_volume": 5637194,
-   "dollar_volume": 294656130
+   "symbol": "HCA",
+   "price": 460.77,
+   "avg_volume": 458247,
+   "dollar_volume": 211148761
   },
   {
-   "symbol": "UMC",
-   "price": 13.4,
-   "avg_volume": 21940489,
-   "dollar_volume": 294002552
+   "symbol": "TJX",
+   "price": 135.93,
+   "avg_volume": 1545617,
+   "dollar_volume": 210087990
   },
   {
-   "symbol": "PTC",
-   "price": 196.0,
-   "avg_volume": 1499599,
-   "dollar_volume": 293921404
+   "symbol": "PSX",
+   "price": 252.85,
+   "avg_volume": 830254,
+   "dollar_volume": 209933875
   },
   {
-   "symbol": "BIP",
-   "price": 45.52,
-   "avg_volume": 6451830,
-   "dollar_volume": 293687301
+   "symbol": "MTZ",
+   "price": 191.72,
+   "avg_volume": 1088694,
+   "dollar_volume": 208724413
   },
   {
-   "symbol": "CHKP",
-   "price": 159.34,
-   "avg_volume": 1841558,
-   "dollar_volume": 293433851
+   "symbol": "VRTX",
+   "price": 533.29,
+   "avg_volume": 391266,
+   "dollar_volume": 208658245
   },
   {
-   "symbol": "DXCM",
-   "price": 84.64,
-   "avg_volume": 3458439,
-   "dollar_volume": 292722276
+   "symbol": "VZ",
+   "price": 47.55,
+   "avg_volume": 4371767,
+   "dollar_volume": 207855662
   },
   {
-   "symbol": "KSS",
-   "price": 25.33,
-   "avg_volume": 11531246,
-   "dollar_volume": 292086461
+   "symbol": "PGR",
+   "price": 230.09,
+   "avg_volume": 892476,
+   "dollar_volume": 205349802
   },
   {
-   "symbol": "TPL",
-   "price": 251.4,
-   "avg_volume": 1161330,
-   "dollar_volume": 291958362
+   "symbol": "SO",
+   "price": 95.9,
+   "avg_volume": 2117161,
+   "dollar_volume": 203035739
   },
   {
-   "symbol": "ODFL",
-   "price": 169.57,
-   "avg_volume": 1716994,
-   "dollar_volume": 291150672
+   "symbol": "ADBE",
+   "price": 221.72,
+   "avg_volume": 905761,
+   "dollar_volume": 200825328
   },
   {
-   "symbol": "LHX",
-   "price": 258.08,
-   "avg_volume": 1125498,
-   "dollar_volume": 290468523
+   "symbol": "WULF",
+   "price": 13.32,
+   "avg_volume": 15030802,
+   "dollar_volume": 200225313
   },
   {
-   "symbol": "AME",
-   "price": 227.48,
-   "avg_volume": 1275254,
-   "dollar_volume": 290094779
+   "symbol": "NEM",
+   "price": 107.68,
+   "avg_volume": 1845141,
+   "dollar_volume": 198684782
   },
   {
-   "symbol": "LYB",
-   "price": 55.62,
-   "avg_volume": 5195743,
-   "dollar_volume": 288987225
+   "symbol": "PINS",
+   "price": 21.77,
+   "avg_volume": 9042961,
+   "dollar_volume": 196865260
   },
   {
-   "symbol": "VMC",
-   "price": 284.62,
-   "avg_volume": 1014429,
-   "dollar_volume": 288726781
+   "symbol": "ISRG",
+   "price": 416.72,
+   "avg_volume": 471074,
+   "dollar_volume": 196305957
   },
   {
-   "symbol": "JD",
-   "price": 25.73,
-   "avg_volume": 11221168,
-   "dollar_volume": 288720652
+   "symbol": "NKE",
+   "price": 35.69,
+   "avg_volume": 5493360,
+   "dollar_volume": 196058018
   },
   {
-   "symbol": "FOXA",
-   "price": 65.22,
-   "avg_volume": 4425718,
-   "dollar_volume": 288645327
+   "symbol": "CCL",
+   "price": 29.25,
+   "avg_volume": 6693571,
+   "dollar_volume": 195753483
   },
   {
-   "symbol": "RIOT",
-   "price": 16.34,
-   "avg_volume": 17653585,
-   "dollar_volume": 288459578
+   "symbol": "ABT",
+   "price": 107.34,
+   "avg_volume": 1804406,
+   "dollar_volume": 193684940
   },
   {
-   "symbol": "RMD",
-   "price": 243.44,
-   "avg_volume": 1182742,
-   "dollar_volume": 287926712
+   "symbol": "ACN",
+   "price": 232.54,
+   "avg_volume": 829598,
+   "dollar_volume": 192914718
   },
   {
-   "symbol": "IBN",
-   "price": 35.9,
-   "avg_volume": 8007232,
-   "dollar_volume": 287459628
+   "symbol": "BMNR",
+   "price": 14.23,
+   "avg_volume": 13538330,
+   "dollar_volume": 192718127
   },
   {
-   "symbol": "CBRE",
-   "price": 133.48,
-   "avg_volume": 2151950,
-   "dollar_volume": 287242286
+   "symbol": "MCHP",
+   "price": 62.16,
+   "avg_volume": 3067940,
+   "dollar_volume": 190703150
   },
   {
-   "symbol": "HAS",
-   "price": 112.24,
-   "avg_volume": 2550418,
-   "dollar_volume": 286258916
+   "symbol": "SPOT",
+   "price": 633.85,
+   "avg_volume": 299817,
+   "dollar_volume": 190039005
   },
   {
-   "symbol": "SITM",
-   "price": 378.29,
-   "avg_volume": 751498,
-   "dollar_volume": 284284178
+   "symbol": "DE",
+   "price": 647.27,
+   "avg_volume": 293545,
+   "dollar_volume": 190002872
   },
   {
-   "symbol": "PNC",
-   "price": 218.62,
-   "avg_volume": 1298571,
-   "dollar_volume": 283893592
+   "symbol": "ASTS",
+   "price": 29.53,
+   "avg_volume": 6431432,
+   "dollar_volume": 189920186
   },
   {
-   "symbol": "TEX",
-   "price": 58.49,
-   "avg_volume": 4843555,
-   "dollar_volume": 283299531
+   "symbol": "BKNG",
+   "price": 151.39,
+   "avg_volume": 1254380,
+   "dollar_volume": 189900588
   },
   {
-   "symbol": "WST",
-   "price": 388.75,
-   "avg_volume": 726765,
-   "dollar_volume": 282529893
+   "symbol": "ADT",
+   "price": 9.94,
+   "avg_volume": 19045759,
+   "dollar_volume": 189219615
   },
   {
-   "symbol": "HDB",
-   "price": 27.56,
-   "avg_volume": 10221210,
-   "dollar_volume": 281696547
+   "symbol": "CIEN",
+   "price": 292.18,
+   "avg_volume": 644940,
+   "dollar_volume": 188438569
   },
   {
-   "symbol": "AWK",
-   "price": 150.4,
-   "avg_volume": 1853101,
-   "dollar_volume": 278706390
+   "symbol": "TER",
+   "price": 243.92,
+   "avg_volume": 771958,
+   "dollar_volume": 188295995
   },
   {
-   "symbol": "TEM",
-   "price": 54.83,
-   "avg_volume": 5065053,
-   "dollar_volume": 277716855
+   "symbol": "NXPI",
+   "price": 266.33,
+   "avg_volume": 699842,
+   "dollar_volume": 186388919
   },
   {
-   "symbol": "EXE",
-   "price": 82.05,
-   "avg_volume": 3331118,
-   "dollar_volume": 273318231
+   "symbol": "MCK",
+   "price": 1055.14,
+   "avg_volume": 174870,
+   "dollar_volume": 184512331
   },
   {
-   "symbol": "ONTO",
-   "price": 173.48,
-   "avg_volume": 1573033,
-   "dollar_volume": 272889764
+   "symbol": "PYPL",
+   "price": 60.36,
+   "avg_volume": 3052230,
+   "dollar_volume": 184232602
   },
   {
-   "symbol": "CIFR",
-   "price": 5.52,
-   "avg_volume": 49037136,
-   "dollar_volume": 270684990
+   "symbol": "HONA",
+   "price": 172.01,
+   "avg_volume": 1066690,
+   "dollar_volume": 183486680
   },
   {
-   "symbol": "DGX",
-   "price": 265.61,
-   "avg_volume": 1018692,
-   "dollar_volume": 270574782
+   "symbol": "NCLH",
+   "price": 19.4,
+   "avg_volume": 9425644,
+   "dollar_volume": 182857493
   },
   {
-   "symbol": "BKR",
-   "price": 45.89,
-   "avg_volume": 5876176,
-   "dollar_volume": 269657716
+   "symbol": "SYK",
+   "price": 317.49,
+   "avg_volume": 574389,
+   "dollar_volume": 182362763
   },
   {
-   "symbol": "WSM",
-   "price": 213.87,
-   "avg_volume": 1259711,
-   "dollar_volume": 269414391
+   "symbol": "AZN",
+   "price": 187.4,
+   "avg_volume": 965442,
+   "dollar_volume": 180923830
   },
   {
-   "symbol": "PKG",
-   "price": 240.99,
-   "avg_volume": 1115407,
-   "dollar_volume": 268801932
+   "symbol": "BLK",
+   "price": 1175.15,
+   "avg_volume": 153698,
+   "dollar_volume": 180617743
   },
   {
-   "symbol": "BP",
-   "price": 42.77,
-   "avg_volume": 6284394,
-   "dollar_volume": 268783531
+   "symbol": "SLB",
+   "price": 49.3,
+   "avg_volume": 3648506,
+   "dollar_volume": 179853103
   },
   {
-   "symbol": "FDX",
-   "price": 308.29,
-   "avg_volume": 871112,
-   "dollar_volume": 268555118
+   "symbol": "MELI",
+   "price": 1540.82,
+   "avg_volume": 115735,
+   "dollar_volume": 178326224
+  },
+  {
+   "symbol": "DG",
+   "price": 131.34,
+   "avg_volume": 1339482,
+   "dollar_volume": 175920868
+  },
+  {
+   "symbol": "CRCL",
+   "price": 50.58,
+   "avg_volume": 3454423,
+   "dollar_volume": 174724715
+  },
+  {
+   "symbol": "SAP",
+   "price": 204.73,
+   "avg_volume": 851774,
+   "dollar_volume": 174383691
+  },
+  {
+   "symbol": "ELV",
+   "price": 380.92,
+   "avg_volume": 457357,
+   "dollar_volume": 174214141
+  },
+  {
+   "symbol": "SPGI",
+   "price": 468.38,
+   "avg_volume": 370937,
+   "dollar_volume": 173739472
+  },
+  {
+   "symbol": "TECK",
+   "price": 56.62,
+   "avg_volume": 3068271,
+   "dollar_volume": 173725504
+  },
+  {
+   "symbol": "NOK",
+   "price": 7.92,
+   "avg_volume": 21800659,
+   "dollar_volume": 172770222
+  },
+  {
+   "symbol": "WAT",
+   "price": 482.87,
+   "avg_volume": 357207,
+   "dollar_volume": 172484544
+  },
+  {
+   "symbol": "COF",
+   "price": 184.84,
+   "avg_volume": 922053,
+   "dollar_volume": 170432276
+  },
+  {
+   "symbol": "WELL",
+   "price": 244.84,
+   "avg_volume": 687066,
+   "dollar_volume": 168221239
+  },
+  {
+   "symbol": "XEL",
+   "price": 82.08,
+   "avg_volume": 2047400,
+   "dollar_volume": 168060829
+  },
+  {
+   "symbol": "PATH",
+   "price": 11.96,
+   "avg_volume": 13966226,
+   "dollar_volume": 166966231
+  },
+  {
+   "symbol": "MDT",
+   "price": 94.12,
+   "avg_volume": 1770835,
+   "dollar_volume": 166670990
+  },
+  {
+   "symbol": "CDE",
+   "price": 12.58,
+   "avg_volume": 13124327,
+   "dollar_volume": 165064660
+  },
+  {
+   "symbol": "DNTH",
+   "price": 91.85,
+   "avg_volume": 1792026,
+   "dollar_volume": 164597588
+  },
+  {
+   "symbol": "COR",
+   "price": 353.53,
+   "avg_volume": 464165,
+   "dollar_volume": 164097644
+  },
+  {
+   "symbol": "FIX",
+   "price": 1244.24,
+   "avg_volume": 131412,
+   "dollar_volume": 163508066
+  },
+  {
+   "symbol": "NVS",
+   "price": 153.6,
+   "avg_volume": 1061364,
+   "dollar_volume": 163025510
+  },
+  {
+   "symbol": "XYZ",
+   "price": 81.65,
+   "avg_volume": 1991410,
+   "dollar_volume": 162598626
+  },
+  {
+   "symbol": "MSCI",
+   "price": 663.5,
+   "avg_volume": 244299,
+   "dollar_volume": 162091165
+  },
+  {
+   "symbol": "CMCSA",
+   "price": 25.53,
+   "avg_volume": 6321408,
+   "dollar_volume": 161385546
+  },
+  {
+   "symbol": "KHC",
+   "price": 25.43,
+   "avg_volume": 6250232,
+   "dollar_volume": 158974650
   },
   {
    "symbol": "CBOE",
-   "price": 362.52,
-   "avg_volume": 739240,
-   "dollar_volume": 267989284
+   "price": 373.01,
+   "avg_volume": 421599,
+   "dollar_volume": 157260642
   },
   {
-   "symbol": "WCN",
-   "price": 183.89,
-   "avg_volume": 1452342,
-   "dollar_volume": 267071170
+   "symbol": "APLD",
+   "price": 15.44,
+   "avg_volume": 10184990,
+   "dollar_volume": 157256245
   },
   {
-   "symbol": "ABVX",
-   "price": 77.61,
-   "avg_volume": 3435292,
-   "dollar_volume": 266613012
+   "symbol": "IBN",
+   "price": 37.06,
+   "avg_volume": 4219886,
+   "dollar_volume": 156410074
   },
   {
-   "symbol": "IEX",
-   "price": 225.77,
-   "avg_volume": 1179663,
-   "dollar_volume": 266332515
+   "symbol": "EL",
+   "price": 117.93,
+   "avg_volume": 1323311,
+   "dollar_volume": 156056742
   },
   {
-   "symbol": "BHP",
-   "price": 69.61,
-   "avg_volume": 3816958,
-   "dollar_volume": 265698446
+   "symbol": "EQIX",
+   "price": 1019.62,
+   "avg_volume": 152157,
+   "dollar_volume": 155142320
   },
   {
-   "symbol": "JBL",
-   "price": 226.69,
-   "avg_volume": 1171539,
-   "dollar_volume": 265576175
+   "symbol": "BSX",
+   "price": 44.19,
+   "avg_volume": 3503995,
+   "dollar_volume": 154841539
   },
   {
-   "symbol": "TFC",
-   "price": 47.48,
-   "avg_volume": 5589550,
-   "dollar_volume": 265391833
+   "symbol": "SCCO",
+   "price": 150.72,
+   "avg_volume": 1020398,
+   "dollar_volume": 153794386
   },
   {
-   "symbol": "PODD",
-   "price": 140.63,
-   "avg_volume": 1885457,
-   "dollar_volume": 265151817
+   "symbol": "HL",
+   "price": 12.47,
+   "avg_volume": 12292124,
+   "dollar_volume": 153331954
   },
   {
-   "symbol": "SYY",
-   "price": 80.22,
-   "avg_volume": 3299881,
-   "dollar_volume": 264716453
+   "symbol": "WMB",
+   "price": 72.53,
+   "avg_volume": 2111174,
+   "dollar_volume": 153123450
   },
   {
-   "symbol": "TGTX",
-   "price": 70.13,
-   "avg_volume": 3767814,
-   "dollar_volume": 264236795
+   "symbol": "LFTO",
+   "price": 26.86,
+   "avg_volume": 5697286,
+   "dollar_volume": 153000615
   },
   {
-   "symbol": "MDGL",
-   "price": 429.8,
-   "avg_volume": 613275,
-   "dollar_volume": 263585595
+   "symbol": "RCL",
+   "price": 330.78,
+   "avg_volume": 458553,
+   "dollar_volume": 151680161
   },
   {
-   "symbol": "MTD",
-   "price": 1704.0,
-   "avg_volume": 154070,
-   "dollar_volume": 262535280
+   "symbol": "LMT",
+   "price": 606.8,
+   "avg_volume": 249044,
+   "dollar_volume": 151121144
+  },
+  {
+   "symbol": "NTRA",
+   "price": 325.36,
+   "avg_volume": 461704,
+   "dollar_volume": 150220013
+  },
+  {
+   "symbol": "BMY",
+   "price": 63.23,
+   "avg_volume": 2373477,
+   "dollar_volume": 150074950
+  },
+  {
+   "symbol": "ROIV",
+   "price": 46.2,
+   "avg_volume": 3244574,
+   "dollar_volume": 149915541
+  },
+  {
+   "symbol": "TSEM",
+   "price": 139.4,
+   "avg_volume": 1072263,
+   "dollar_volume": 149468100
+  },
+  {
+   "symbol": "MRSH",
+   "price": 213.6,
+   "avg_volume": 699027,
+   "dollar_volume": 149312167
+  },
+  {
+   "symbol": "LYV",
+   "price": 189.59,
+   "avg_volume": 775019,
+   "dollar_volume": 146931977
+  },
+  {
+   "symbol": "HUT",
+   "price": 67.93,
+   "avg_volume": 2161938,
+   "dollar_volume": 146860448
+  },
+  {
+   "symbol": "RTX",
+   "price": 202.78,
+   "avg_volume": 721612,
+   "dollar_volume": 146332089
+  },
+  {
+   "symbol": "ORLY",
+   "price": 93.23,
+   "avg_volume": 1564092,
+   "dollar_volume": 145828117
+  },
+  {
+   "symbol": "HUM",
+   "price": 427.08,
+   "avg_volume": 341159,
+   "dollar_volume": 145702185
+  },
+  {
+   "symbol": "CLS",
+   "price": 227.49,
+   "avg_volume": 640180,
+   "dollar_volume": 145634548
+  },
+  {
+   "symbol": "TGT",
+   "price": 172.47,
+   "avg_volume": 839734,
+   "dollar_volume": 144828922
+  },
+  {
+   "symbol": "EMR",
+   "price": 169.31,
+   "avg_volume": 852147,
+   "dollar_volume": 144277008
+  },
+  {
+   "symbol": "EBAY",
+   "price": 110.45,
+   "avg_volume": 1300656,
+   "dollar_volume": 143657455
+  },
+  {
+   "symbol": "WST",
+   "price": 374.49,
+   "avg_volume": 382407,
+   "dollar_volume": 143207597
+  },
+  {
+   "symbol": "FTNT",
+   "price": 144.54,
+   "avg_volume": 988001,
+   "dollar_volume": 142805664
+  },
+  {
+   "symbol": "ILMN",
+   "price": 217.15,
+   "avg_volume": 656585,
+   "dollar_volume": 142574149
+  },
+  {
+   "symbol": "TEVA",
+   "price": 40.12,
+   "avg_volume": 3548220,
+   "dollar_volume": 142354586
+  },
+  {
+   "symbol": "BOX",
+   "price": 49.51,
+   "avg_volume": 2861240,
+   "dollar_volume": 141645686
+  },
+  {
+   "symbol": "MP",
+   "price": 40.9,
+   "avg_volume": 3419794,
+   "dollar_volume": 139852475
+  },
+  {
+   "symbol": "SNPS",
+   "price": 424.81,
+   "avg_volume": 324345,
+   "dollar_volume": 137783377
+  },
+  {
+   "symbol": "TIGO",
+   "price": 84.57,
+   "avg_volume": 1626410,
+   "dollar_volume": 137545493
+  },
+  {
+   "symbol": "CPRT",
+   "price": 29.96,
+   "avg_volume": 4552098,
+   "dollar_volume": 136380856
+  },
+  {
+   "symbol": "AXTI",
+   "price": 37.22,
+   "avg_volume": 3638590,
+   "dollar_volume": 135428319
+  },
+  {
+   "symbol": "NSC",
+   "price": 334.96,
+   "avg_volume": 401523,
+   "dollar_volume": 134494144
+  },
+  {
+   "symbol": "LOW",
+   "price": 236.84,
+   "avg_volume": 566336,
+   "dollar_volume": 134128186
+  },
+  {
+   "symbol": "DVN",
+   "price": 45.33,
+   "avg_volume": 2956857,
+   "dollar_volume": 134019543
+  },
+  {
+   "symbol": "ADSK",
+   "price": 253.62,
+   "avg_volume": 527446,
+   "dollar_volume": 133768217
+  },
+  {
+   "symbol": "COO",
+   "price": 59.5,
+   "avg_volume": 2245798,
+   "dollar_volume": 133624981
+  },
+  {
+   "symbol": "KMI",
+   "price": 33.6,
+   "avg_volume": 3963672,
+   "dollar_volume": 133199197
+  },
+  {
+   "symbol": "AZO",
+   "price": 3198.96,
+   "avg_volume": 41576,
+   "dollar_volume": 133000044
+  },
+  {
+   "symbol": "SE",
+   "price": 69.75,
+   "avg_volume": 1905971,
+   "dollar_volume": 132941477
+  },
+  {
+   "symbol": "RIOT",
+   "price": 20.52,
+   "avg_volume": 6447390,
+   "dollar_volume": 132268205
+  },
+  {
+   "symbol": "CIFR",
+   "price": 7.01,
+   "avg_volume": 18859019,
+   "dollar_volume": 132201723
+  },
+  {
+   "symbol": "AKAM",
+   "price": 94.31,
+   "avg_volume": 1401226,
+   "dollar_volume": 132156630
+  },
+  {
+   "symbol": "CSX",
+   "price": 52.66,
+   "avg_volume": 2500638,
+   "dollar_volume": 131683597
+  },
+  {
+   "symbol": "KNTK",
+   "price": 60.04,
+   "avg_volume": 2184547,
+   "dollar_volume": 131164570
+  },
+  {
+   "symbol": "VST",
+   "price": 134.04,
+   "avg_volume": 978237,
+   "dollar_volume": 131122887
+  },
+  {
+   "symbol": "CTAS",
+   "price": 226.29,
+   "avg_volume": 578622,
+   "dollar_volume": 130939265
+  },
+  {
+   "symbol": "ON",
+   "price": 70.43,
+   "avg_volume": 1842540,
+   "dollar_volume": 129770092
+  },
+  {
+   "symbol": "URI",
+   "price": 1109.79,
+   "avg_volume": 116111,
+   "dollar_volume": 128858826
+  },
+  {
+   "symbol": "USAR",
+   "price": 8.22,
+   "avg_volume": 15609682,
+   "dollar_volume": 128389634
+  },
+  {
+   "symbol": "SHW",
+   "price": 359.42,
+   "avg_volume": 356736,
+   "dollar_volume": 128216269
+  },
+  {
+   "symbol": "BX",
+   "price": 123.36,
+   "avg_volume": 1035829,
+   "dollar_volume": 127774686
+  },
+  {
+   "symbol": "NVO",
+   "price": 41.16,
+   "avg_volume": 3104280,
+   "dollar_volume": 127756643
+  },
+  {
+   "symbol": "OXY",
+   "price": 56.56,
+   "avg_volume": 2252392,
+   "dollar_volume": 127395291
+  },
+  {
+   "symbol": "TEAM",
+   "price": 146.27,
+   "avg_volume": 870273,
+   "dollar_volume": 127294831
+  },
+  {
+   "symbol": "B",
+   "price": 36.35,
+   "avg_volume": 3474407,
+   "dollar_volume": 126294694
+  },
+  {
+   "symbol": "STRL",
+   "price": 320.94,
+   "avg_volume": 393465,
+   "dollar_volume": 126276689
+  },
+  {
+   "symbol": "ICE",
+   "price": 180.88,
+   "avg_volume": 697565,
+   "dollar_volume": 126175557
+  },
+  {
+   "symbol": "CDNS",
+   "price": 305.05,
+   "avg_volume": 412671,
+   "dollar_volume": 125885288
+  },
+  {
+   "symbol": "ROST",
+   "price": 210.5,
+   "avg_volume": 596692,
+   "dollar_volume": 125603666
+  },
+  {
+   "symbol": "STM",
+   "price": 42.52,
+   "avg_volume": 2946798,
+   "dollar_volume": 125297850
+  },
+  {
+   "symbol": "RIVN",
+   "price": 12.44,
+   "avg_volume": 10066956,
+   "dollar_volume": 125182597
+  },
+  {
+   "symbol": "U",
+   "price": 52.57,
+   "avg_volume": 2376650,
+   "dollar_volume": 124940490
   },
   {
    "symbol": "ULTA",
-   "price": 641.0,
-   "avg_volume": 408617,
-   "dollar_volume": 261923497
+   "price": 651.86,
+   "avg_volume": 190856,
+   "dollar_volume": 124410437
   },
   {
-   "symbol": "SPG",
-   "price": 229.83,
-   "avg_volume": 1135832,
-   "dollar_volume": 261048268
+   "symbol": "VIK",
+   "price": 101.09,
+   "avg_volume": 1223803,
+   "dollar_volume": 123714245
   },
   {
-   "symbol": "UTHR",
-   "price": 585.25,
-   "avg_volume": 445022,
-   "dollar_volume": 260449125
+   "symbol": "MO",
+   "price": 77.1,
+   "avg_volume": 1601118,
+   "dollar_volume": 123446197
   },
   {
-   "symbol": "HAL",
-   "price": 30.9,
-   "avg_volume": 8402588,
-   "dollar_volume": 259639969
+   "symbol": "PLD",
+   "price": 128.2,
+   "avg_volume": 961702,
+   "dollar_volume": 123290196
+  },
+  {
+   "symbol": "FER",
+   "price": 62.7,
+   "avg_volume": 1960894,
+   "dollar_volume": 122938249
+  },
+  {
+   "symbol": "SIG",
+   "price": 105.03,
+   "avg_volume": 1165301,
+   "dollar_volume": 122391564
+  },
+  {
+   "symbol": "PPL",
+   "price": 35.69,
+   "avg_volume": 3409415,
+   "dollar_volume": 121664974
+  },
+  {
+   "symbol": "TSCO",
+   "price": 37.99,
+   "avg_volume": 3200409,
+   "dollar_volume": 121599539
+  },
+  {
+   "symbol": "DD",
+   "price": 156.93,
+   "avg_volume": 770588,
+   "dollar_volume": 120928374
+  },
+  {
+   "symbol": "CI",
+   "price": 269.7,
+   "avg_volume": 447979,
+   "dollar_volume": 120819936
+  },
+  {
+   "symbol": "CHTR",
+   "price": 153.45,
+   "avg_volume": 787235,
+   "dollar_volume": 120801210
+  },
+  {
+   "symbol": "CMI",
+   "price": 455.69,
+   "avg_volume": 264686,
+   "dollar_volume": 120614763
+  },
+  {
+   "symbol": "TEM",
+   "price": 63.05,
+   "avg_volume": 1884061,
+   "dollar_volume": 118790046
+  },
+  {
+   "symbol": "HDB",
+   "price": 28.52,
+   "avg_volume": 4152952,
+   "dollar_volume": 118462955
+  },
+  {
+   "symbol": "NI",
+   "price": 45.16,
+   "avg_volume": 2619960,
+   "dollar_volume": 118304293
+  },
+  {
+   "symbol": "TMUS",
+   "price": 171.89,
+   "avg_volume": 687651,
+   "dollar_volume": 118200330
+  },
+  {
+   "symbol": "SUNB",
+   "price": 81.88,
+   "avg_volume": 1439026,
+   "dollar_volume": 117827448
+  },
+  {
+   "symbol": "CME",
+   "price": 323.3,
+   "avg_volume": 364284,
+   "dollar_volume": 117773017
+  },
+  {
+   "symbol": "TRV",
+   "price": 405.47,
+   "avg_volume": 289890,
+   "dollar_volume": 117541698
+  },
+  {
+   "symbol": "IQV",
+   "price": 265.37,
+   "avg_volume": 441378,
+   "dollar_volume": 117128479
+  },
+  {
+   "symbol": "PRAX",
+   "price": 408.49,
+   "avg_volume": 286548,
+   "dollar_volume": 117050559
+  },
+  {
+   "symbol": "LSCC",
+   "price": 120.03,
+   "avg_volume": 973402,
+   "dollar_volume": 116837442
+  },
+  {
+   "symbol": "KR",
+   "price": 66.88,
+   "avg_volume": 1744515,
+   "dollar_volume": 116664440
+  },
+  {
+   "symbol": "AFRM",
+   "price": 67.57,
+   "avg_volume": 1725864,
+   "dollar_volume": 116616630
+  },
+  {
+   "symbol": "PH",
+   "price": 954.78,
+   "avg_volume": 121736,
+   "dollar_volume": 116231098
+  },
+  {
+   "symbol": "FIVE",
+   "price": 204.86,
+   "avg_volume": 564188,
+   "dollar_volume": 115579553
+  },
+  {
+   "symbol": "CL",
+   "price": 98.27,
+   "avg_volume": 1175407,
+   "dollar_volume": 115507245
+  },
+  {
+   "symbol": "ITW",
+   "price": 286.88,
+   "avg_volume": 398040,
+   "dollar_volume": 114189715
+  },
+  {
+   "symbol": "MMM",
+   "price": 191.22,
+   "avg_volume": 595350,
+   "dollar_volume": 113842827
+  },
+  {
+   "symbol": "ADP",
+   "price": 316.31,
+   "avg_volume": 356642,
+   "dollar_volume": 112809431
+  },
+  {
+   "symbol": "ORKA",
+   "price": 107.5,
+   "avg_volume": 1038133,
+   "dollar_volume": 111599297
+  },
+  {
+   "symbol": "KMB",
+   "price": 108.34,
+   "avg_volume": 1026428,
+   "dollar_volume": 111203209
+  },
+  {
+   "symbol": "CHYM",
+   "price": 34.98,
+   "avg_volume": 3122638,
+   "dollar_volume": 109245490
+  },
+  {
+   "symbol": "TOST",
+   "price": 35.63,
+   "avg_volume": 3061316,
+   "dollar_volume": 109068566
+  },
+  {
+   "symbol": "JCI",
+   "price": 143.06,
+   "avg_volume": 761289,
+   "dollar_volume": 108906197
+  },
+  {
+   "symbol": "CMG",
+   "price": 38.49,
+   "avg_volume": 2812402,
+   "dollar_volume": 108249352
+  },
+  {
+   "symbol": "CSGP",
+   "price": 32.87,
+   "avg_volume": 3287857,
+   "dollar_volume": 108055420
+  },
+  {
+   "symbol": "BP",
+   "price": 45.17,
+   "avg_volume": 2391291,
+   "dollar_volume": 108014614
+  },
+  {
+   "symbol": "ICLR",
+   "price": 211.56,
+   "avg_volume": 508197,
+   "dollar_volume": 107511616
+  },
+  {
+   "symbol": "ENTG",
+   "price": 154.0,
+   "avg_volume": 697352,
+   "dollar_volume": 107392208
   },
   {
    "symbol": "GIS",
-   "price": 35.59,
-   "avg_volume": 7284936,
-   "dollar_volume": 259270872
+   "price": 34.31,
+   "avg_volume": 3129615,
+   "dollar_volume": 107377090
   },
   {
-   "symbol": "YUM",
-   "price": 166.33,
-   "avg_volume": 1553712,
-   "dollar_volume": 258428916
+   "symbol": "RIG",
+   "price": 5.16,
+   "avg_volume": 20811111,
+   "dollar_volume": 107281277
   },
   {
-   "symbol": "CGON",
-   "price": 87.5,
-   "avg_volume": 2953367,
-   "dollar_volume": 258419612
+   "symbol": "FSLR",
+   "price": 154.1,
+   "avg_volume": 694867,
+   "dollar_volume": 107079004
   },
   {
-   "symbol": "ETSY",
-   "price": 79.7,
-   "avg_volume": 3225456,
-   "dollar_volume": 257068843
+   "symbol": "CB",
+   "price": 376.63,
+   "avg_volume": 281415,
+   "dollar_volume": 105990738
   },
   {
-   "symbol": "KEY",
-   "price": 19.97,
-   "avg_volume": 12838135,
-   "dollar_volume": 256377555
+   "symbol": "MDLN",
+   "price": 39.37,
+   "avg_volume": 2684406,
+   "dollar_volume": 105685064
   },
   {
-   "symbol": "WEC",
-   "price": 118.12,
-   "avg_volume": 2166527,
-   "dollar_volume": 255910169
+   "symbol": "DUK",
+   "price": 131.67,
+   "avg_volume": 802005,
+   "dollar_volume": 105599998
   },
   {
-   "symbol": "AMTM",
-   "price": 24.8,
-   "avg_volume": 10302559,
-   "dollar_volume": 255503463
+   "symbol": "KEYS",
+   "price": 299.24,
+   "avg_volume": 352893,
+   "dollar_volume": 105599701
   },
   {
-   "symbol": "ONON",
-   "price": 31.48,
-   "avg_volume": 8099489,
-   "dollar_volume": 254971913
+   "symbol": "AEM",
+   "price": 171.57,
+   "avg_volume": 614649,
+   "dollar_volume": 105455328
   },
   {
-   "symbol": "FTI",
-   "price": 58.57,
-   "avg_volume": 4347902,
-   "dollar_volume": 254656620
+   "symbol": "ALNY",
+   "price": 168.83,
+   "avg_volume": 622541,
+   "dollar_volume": 105103597
   },
   {
-   "symbol": "VMRK",
-   "price": 64.64,
-   "avg_volume": 3930510,
-   "dollar_volume": 254068166
+   "symbol": "MSI",
+   "price": 552.82,
+   "avg_volume": 189962,
+   "dollar_volume": 105013843
   },
   {
-   "symbol": "APD",
-   "price": 308.58,
-   "avg_volume": 822863,
-   "dollar_volume": 253919064
+   "symbol": "NUE",
+   "price": 257.39,
+   "avg_volume": 407982,
+   "dollar_volume": 105010486
+  },
+  {
+   "symbol": "ZTS",
+   "price": 78.83,
+   "avg_volume": 1327344,
+   "dollar_volume": 104634527
+  },
+  {
+   "symbol": "MAR",
+   "price": 424.19,
+   "avg_volume": 246655,
+   "dollar_volume": 104629817
+  },
+  {
+   "symbol": "KDP",
+   "price": 35.21,
+   "avg_volume": 2970875,
+   "dollar_volume": 104604508
+  },
+  {
+   "symbol": "AEP",
+   "price": 130.01,
+   "avg_volume": 803014,
+   "dollar_volume": 104403865
+  },
+  {
+   "symbol": "RIO",
+   "price": 78.45,
+   "avg_volume": 1327216,
+   "dollar_volume": 104120095
+  },
+  {
+   "symbol": "HPQ",
+   "price": 30.86,
+   "avg_volume": 3357041,
+   "dollar_volume": 103615070
+  },
+  {
+   "symbol": "WCN",
+   "price": 183.36,
+   "avg_volume": 564329,
+   "dollar_volume": 103475365
+  },
+  {
+   "symbol": "RBLX",
+   "price": 57.43,
+   "avg_volume": 1795498,
+   "dollar_volume": 103115450
+  },
+  {
+   "symbol": "ETR",
+   "price": 110.42,
+   "avg_volume": 928072,
+   "dollar_volume": 102482350
+  },
+  {
+   "symbol": "EOG",
+   "price": 155.54,
+   "avg_volume": 657594,
+   "dollar_volume": 102282170
+  },
+  {
+   "symbol": "MNST",
+   "price": 43.52,
+   "avg_volume": 2343446,
+   "dollar_volume": 101986769
+  },
+  {
+   "symbol": "ASX",
+   "price": 33.91,
+   "avg_volume": 3006540,
+   "dollar_volume": 101966804
+  },
+  {
+   "symbol": "MARA",
+   "price": 6.36,
+   "avg_volume": 16022588,
+   "dollar_volume": 101823546
+  },
+  {
+   "symbol": "GM",
+   "price": 84.29,
+   "avg_volume": 1207986,
+   "dollar_volume": 101821139
+  },
+  {
+   "symbol": "TLN",
+   "price": 388.34,
+   "avg_volume": 262012,
+   "dollar_volume": 101749740
+  },
+  {
+   "symbol": "WDAY",
+   "price": 175.72,
+   "avg_volume": 576515,
+   "dollar_volume": 101305215
+  },
+  {
+   "symbol": "GFI",
+   "price": 35.84,
+   "avg_volume": 2825629,
+   "dollar_volume": 101270543
+  },
+  {
+   "symbol": "AXON",
+   "price": 343.52,
+   "avg_volume": 293607,
+   "dollar_volume": 100860463
+  },
+  {
+   "symbol": "IBKR",
+   "price": 77.25,
+   "avg_volume": 1299977,
+   "dollar_volume": 100423223
+  },
+  {
+   "symbol": "TCOM",
+   "price": 41.32,
+   "avg_volume": 2426816,
+   "dollar_volume": 100276037
+  },
+  {
+   "symbol": "CAG",
+   "price": 14.81,
+   "avg_volume": 6758455,
+   "dollar_volume": 100126510
+  },
+  {
+   "symbol": "APO",
+   "price": 124.23,
+   "avg_volume": 799122,
+   "dollar_volume": 99274926
+  },
+  {
+   "symbol": "HLT",
+   "price": 370.9,
+   "avg_volume": 266616,
+   "dollar_volume": 98887874
+  },
+  {
+   "symbol": "FOXA",
+   "price": 68.12,
+   "avg_volume": 1450056,
+   "dollar_volume": 98777814
+  },
+  {
+   "symbol": "VALE",
+   "price": 10.26,
+   "avg_volume": 9624840,
+   "dollar_volume": 98750858
+  },
+  {
+   "symbol": "RDDT",
+   "price": 97.35,
+   "avg_volume": 1011760,
+   "dollar_volume": 98494836
+  },
+  {
+   "symbol": "MTSI",
+   "price": 231.0,
+   "avg_volume": 425678,
+   "dollar_volume": 98331618
+  },
+  {
+   "symbol": "FANG",
+   "price": 189.44,
+   "avg_volume": 518770,
+   "dollar_volume": 98273194
+  },
+  {
+   "symbol": "FAST",
+   "price": 53.39,
+   "avg_volume": 1839262,
+   "dollar_volume": 98198198
+  },
+  {
+   "symbol": "RPRX",
+   "price": 72.09,
+   "avg_volume": 1361466,
+   "dollar_volume": 98148083
+  },
+  {
+   "symbol": "NVT",
+   "price": 117.14,
+   "avg_volume": 837848,
+   "dollar_volume": 98141325
+  },
+  {
+   "symbol": "FN",
+   "price": 345.84,
+   "avg_volume": 283202,
+   "dollar_volume": 97942579
+  },
+  {
+   "symbol": "BTI",
+   "price": 60.65,
+   "avg_volume": 1605163,
+   "dollar_volume": 97353135
+  },
+  {
+   "symbol": "MLM",
+   "price": 540.22,
+   "avg_volume": 179754,
+   "dollar_volume": 97106705
+  },
+  {
+   "symbol": "HON",
+   "price": 233.52,
+   "avg_volume": 410746,
+   "dollar_volume": 95917405
+  },
+  {
+   "symbol": "CCJ",
+   "price": 67.47,
+   "avg_volume": 1419674,
+   "dollar_volume": 95778306
+  },
+  {
+   "symbol": "KKR",
+   "price": 96.91,
+   "avg_volume": 988317,
+   "dollar_volume": 95777800
+  },
+  {
+   "symbol": "RVMD",
+   "price": 182.97,
+   "avg_volume": 523258,
+   "dollar_volume": 95737899
+  },
+  {
+   "symbol": "ASND",
+   "price": 278.0,
+   "avg_volume": 340957,
+   "dollar_volume": 94787750
+  },
+  {
+   "symbol": "NWL",
+   "price": 7.08,
+   "avg_volume": 13283704,
+   "dollar_volume": 94048624
+  },
+  {
+   "symbol": "Q",
+   "price": 118.94,
+   "avg_volume": 785267,
+   "dollar_volume": 93403583
+  },
+  {
+   "symbol": "DAL",
+   "price": 82.8,
+   "avg_volume": 1127130,
+   "dollar_volume": 93326364
+  },
+  {
+   "symbol": "IR",
+   "price": 88.62,
+   "avg_volume": 1051695,
+   "dollar_volume": 93201210
+  },
+  {
+   "symbol": "MDLZ",
+   "price": 67.22,
+   "avg_volume": 1384753,
+   "dollar_volume": 93090020
+  },
+  {
+   "symbol": "LEN",
+   "price": 79.86,
+   "avg_volume": 1164135,
+   "dollar_volume": 92967821
+  },
+  {
+   "symbol": "CRL",
+   "price": 362.73,
+   "avg_volume": 253272,
+   "dollar_volume": 91869352
+  },
+  {
+   "symbol": "CELH",
+   "price": 33.91,
+   "avg_volume": 2696340,
+   "dollar_volume": 91446371
+  },
+  {
+   "symbol": "ECL",
+   "price": 311.3,
+   "avg_volume": 293735,
+   "dollar_volume": 91438236
+  },
+  {
+   "symbol": "HLN",
+   "price": 9.53,
+   "avg_volume": 9536513,
+   "dollar_volume": 90835286
+  },
+  {
+   "symbol": "NDAQ",
+   "price": 112.92,
+   "avg_volume": 804105,
+   "dollar_volume": 90803557
+  },
+  {
+   "symbol": "USB",
+   "price": 58.74,
+   "avg_volume": 1539140,
+   "dollar_volume": 90409083
+  },
+  {
+   "symbol": "TRGP",
+   "price": 309.3,
+   "avg_volume": 287633,
+   "dollar_volume": 88964886
+  },
+  {
+   "symbol": "PBR",
+   "price": 16.95,
+   "avg_volume": 5242299,
+   "dollar_volume": 88830756
+  },
+  {
+   "symbol": "SNAP",
+   "price": 5.84,
+   "avg_volume": 15092749,
+   "dollar_volume": 88156746
+  },
+  {
+   "symbol": "CARR",
+   "price": 54.62,
+   "avg_volume": 1612566,
+   "dollar_volume": 88078354
+  },
+  {
+   "symbol": "UAL",
+   "price": 107.0,
+   "avg_volume": 820996,
+   "dollar_volume": 87846572
+  },
+  {
+   "symbol": "HWM",
+   "price": 228.74,
+   "avg_volume": 381150,
+   "dollar_volume": 87184251
+  },
+  {
+   "symbol": "P",
+   "price": 109.94,
+   "avg_volume": 792932,
+   "dollar_volume": 87170979
+  },
+  {
+   "symbol": "DOW",
+   "price": 29.7,
+   "avg_volume": 2913698,
+   "dollar_volume": 86551399
+  },
+  {
+   "symbol": "CNP",
+   "price": 41.35,
+   "avg_volume": 2090393,
+   "dollar_volume": 86448202
+  },
+  {
+   "symbol": "BN",
+   "price": 42.66,
+   "avg_volume": 2023333,
+   "dollar_volume": 86315385
+  },
+  {
+   "symbol": "BILL",
+   "price": 62.0,
+   "avg_volume": 1392054,
+   "dollar_volume": 86307348
+  },
+  {
+   "symbol": "HAS",
+   "price": 113.33,
+   "avg_volume": 756920,
+   "dollar_volume": 85781743
+  },
+  {
+   "symbol": "CPAY",
+   "price": 460.93,
+   "avg_volume": 185062,
+   "dollar_volume": 85300627
+  },
+  {
+   "symbol": "GEHC",
+   "price": 84.68,
+   "avg_volume": 1004528,
+   "dollar_volume": 85063431
+  },
+  {
+   "symbol": "EXPE",
+   "price": 255.04,
+   "avg_volume": 332521,
+   "dollar_volume": 84807818
   },
   {
    "symbol": "CNC",
    "price": 64.35,
-   "avg_volume": 3936855,
-   "dollar_volume": 253336619
+   "avg_volume": 1314151,
+   "dollar_volume": 84565616
   },
   {
-   "symbol": "STT",
-   "price": 160.85,
-   "avg_volume": 1563343,
-   "dollar_volume": 251463721
+   "symbol": "VEEV",
+   "price": 271.28,
+   "avg_volume": 311266,
+   "dollar_volume": 84440240
   },
   {
-   "symbol": "URBN",
-   "price": 85.58,
-   "avg_volume": 2936089,
-   "dollar_volume": 251270496
+   "symbol": "GDDY",
+   "price": 103.4,
+   "avg_volume": 810359,
+   "dollar_volume": 83791120
   },
   {
-   "symbol": "NBIX",
-   "price": 163.47,
-   "avg_volume": 1528334,
-   "dollar_volume": 249836758
+   "symbol": "OWL",
+   "price": 9.69,
+   "avg_volume": 8620316,
+   "dollar_volume": 83530862
   },
   {
-   "symbol": "D",
-   "price": 67.29,
-   "avg_volume": 3706070,
-   "dollar_volume": 249381450
+   "symbol": "GSK",
+   "price": 50.44,
+   "avg_volume": 1645780,
+   "dollar_volume": 83013143
   },
   {
-   "symbol": "DECK",
-   "price": 84.29,
-   "avg_volume": 2951547,
-   "dollar_volume": 248785896
+   "symbol": "GD",
+   "price": 372.68,
+   "avg_volume": 222147,
+   "dollar_volume": 82789743
   },
   {
-   "symbol": "QXO",
-   "price": 11.02,
-   "avg_volume": 22554430,
-   "dollar_volume": 248549818
+   "symbol": "PCOR",
+   "price": 80.25,
+   "avg_volume": 1031331,
+   "dollar_volume": 82764312
   },
   {
-   "symbol": "SYNA",
-   "price": 116.77,
-   "avg_volume": 2126639,
-   "dollar_volume": 248327636
+   "symbol": "CRH",
+   "price": 94.79,
+   "avg_volume": 872431,
+   "dollar_volume": 82697734
   },
   {
-   "symbol": "EXPD",
-   "price": 197.81,
-   "avg_volume": 1252071,
-   "dollar_volume": 247672164
+   "symbol": "BRK.A",
+   "price": 859840.5,
+   "avg_volume": 96,
+   "dollar_volume": 82544688
   },
   {
-   "symbol": "MMED",
-   "price": 19.07,
-   "avg_volume": 12987358,
-   "dollar_volume": 247668917
+   "symbol": "HRL",
+   "price": 22.04,
+   "avg_volume": 3719730,
+   "dollar_volume": 81982849
   },
   {
-   "symbol": "DINO",
-   "price": 86.32,
-   "avg_volume": 2865426,
-   "dollar_volume": 247343572
+   "symbol": "NTSK",
+   "price": 27.45,
+   "avg_volume": 2984853,
+   "dollar_volume": 81934214
   },
   {
-   "symbol": "GAP",
-   "price": 22.64,
-   "avg_volume": 10923207,
-   "dollar_volume": 247301406
+   "symbol": "FITB",
+   "price": 51.0,
+   "avg_volume": 1581879,
+   "dollar_volume": 80675829
   },
   {
-   "symbol": "HBAN",
-   "price": 14.78,
-   "avg_volume": 16710161,
-   "dollar_volume": 246976179
+   "symbol": "TEL",
+   "price": 220.12,
+   "avg_volume": 364953,
+   "dollar_volume": 80331629
   },
   {
-   "symbol": "DAR",
-   "price": 47.06,
-   "avg_volume": 5245818,
-   "dollar_volume": 246868195
-  },
-  {
-   "symbol": "AS",
-   "price": 30.14,
-   "avg_volume": 8188682,
-   "dollar_volume": 246806875
-  },
-  {
-   "symbol": "CRL",
-   "price": 336.13,
-   "avg_volume": 733556,
-   "dollar_volume": 246570178
-  },
-  {
-   "symbol": "RIO",
-   "price": 73.19,
-   "avg_volume": 3366278,
-   "dollar_volume": 246377886
-  },
-  {
-   "symbol": "RF",
-   "price": 27.51,
-   "avg_volume": 8940133,
-   "dollar_volume": 245943058
-  },
-  {
-   "symbol": "VRSN",
-   "price": 317.25,
-   "avg_volume": 773265,
-   "dollar_volume": 245318321
-  },
-  {
-   "symbol": "UL",
-   "price": 65.23,
-   "avg_volume": 3746018,
-   "dollar_volume": 244352754
-  },
-  {
-   "symbol": "MARA",
-   "price": 5.41,
-   "avg_volume": 45091126,
-   "dollar_volume": 243942991
-  },
-  {
-   "symbol": "HUBS",
-   "price": 205.29,
-   "avg_volume": 1186152,
-   "dollar_volume": 243505144
-  },
-  {
-   "symbol": "PAYX",
-   "price": 115.08,
-   "avg_volume": 2110595,
-   "dollar_volume": 242887272
-  },
-  {
-   "symbol": "APA",
-   "price": 44.91,
-   "avg_volume": 5403800,
-   "dollar_volume": 242684657
-  },
-  {
-   "symbol": "ZTS",
-   "price": 81.47,
-   "avg_volume": 2977251,
-   "dollar_volume": 242556638
-  },
-  {
-   "symbol": "BR",
-   "price": 184.74,
-   "avg_volume": 1308197,
-   "dollar_volume": 241676313
-  },
-  {
-   "symbol": "FERG",
-   "price": 252.24,
-   "avg_volume": 957192,
-   "dollar_volume": 241442110
-  },
-  {
-   "symbol": "VYLR",
-   "price": 68.57,
-   "avg_volume": 3513485,
-   "dollar_volume": 240919666
-  },
-  {
-   "symbol": "ATI",
-   "price": 169.04,
-   "avg_volume": 1414971,
-   "dollar_volume": 239186697
-  },
-  {
-   "symbol": "TOST",
-   "price": 33.69,
-   "avg_volume": 7085061,
-   "dollar_volume": 238695705
-  },
-  {
-   "symbol": "XYL",
-   "price": 95.18,
-   "avg_volume": 2494610,
-   "dollar_volume": 237436979
-  },
-  {
-   "symbol": "COGT",
-   "price": 33.01,
-   "avg_volume": 7106000,
-   "dollar_volume": 234569060
-  },
-  {
-   "symbol": "HSY",
-   "price": 176.56,
-   "avg_volume": 1325499,
-   "dollar_volume": 234030103
-  },
-  {
-   "symbol": "EFX",
-   "price": 182.67,
-   "avg_volume": 1280956,
-   "dollar_volume": 233992232
-  },
-  {
-   "symbol": "CLX",
-   "price": 106.82,
-   "avg_volume": 2174432,
-   "dollar_volume": 232272826
-  },
-  {
-   "symbol": "FROG",
-   "price": 104.57,
-   "avg_volume": 2215516,
-   "dollar_volume": 231676508
-  },
-  {
-   "symbol": "TEVA",
-   "price": 40.1,
-   "avg_volume": 5776395,
-   "dollar_volume": 231633439
-  },
-  {
-   "symbol": "TTD",
-   "price": 14.07,
-   "avg_volume": 16450779,
-   "dollar_volume": 231462460
-  },
-  {
-   "symbol": "NCLH",
-   "price": 17.1,
-   "avg_volume": 13522157,
-   "dollar_volume": 231228884
-  },
-  {
-   "symbol": "STLD",
-   "price": 215.23,
-   "avg_volume": 1072967,
-   "dollar_volume": 230934687
-  },
-  {
-   "symbol": "RYTM",
-   "price": 119.13,
-   "avg_volume": 1936740,
-   "dollar_volume": 230723836
-  },
-  {
-   "symbol": "FN",
-   "price": 290.12,
-   "avg_volume": 791169,
-   "dollar_volume": 229533950
-  },
-  {
-   "symbol": "EXPE",
-   "price": 239.26,
-   "avg_volume": 958726,
-   "dollar_volume": 229384782
-  },
-  {
-   "symbol": "PRAX",
-   "price": 344.49,
-   "avg_volume": 664561,
-   "dollar_volume": 228934618
-  },
-  {
-   "symbol": "NVS",
-   "price": 154.41,
-   "avg_volume": 1481079,
-   "dollar_volume": 228693408
-  },
-  {
-   "symbol": "PSA",
-   "price": 331.92,
-   "avg_volume": 685758,
-   "dollar_volume": 227616795
-  },
-  {
-   "symbol": "TTMI",
-   "price": 59.42,
-   "avg_volume": 3824237,
-   "dollar_volume": 227236162
-  },
-  {
-   "symbol": "OTIS",
-   "price": 78.3,
-   "avg_volume": 2886917,
-   "dollar_volume": 226045601
-  },
-  {
-   "symbol": "ESTC",
-   "price": 82.03,
-   "avg_volume": 2752792,
-   "dollar_volume": 225811527
-  },
-  {
-   "symbol": "DOCN",
-   "price": 74.01,
-   "avg_volume": 3050315,
-   "dollar_volume": 225753813
-  },
-  {
-   "symbol": "TROW",
-   "price": 103.09,
-   "avg_volume": 2179161,
-   "dollar_volume": 224649707
-  },
-  {
-   "symbol": "WCC",
-   "price": 289.47,
-   "avg_volume": 772905,
-   "dollar_volume": 223732810
-  },
-  {
-   "symbol": "CP",
-   "price": 92.82,
-   "avg_volume": 2408630,
-   "dollar_volume": 223569036
-  },
-  {
-   "symbol": "KNX",
-   "price": 61.52,
-   "avg_volume": 3623437,
-   "dollar_volume": 222913844
-  },
-  {
-   "symbol": "Q",
-   "price": 109.4,
-   "avg_volume": 2032657,
-   "dollar_volume": 222372675
-  },
-  {
-   "symbol": "MSCI",
-   "price": 633.92,
-   "avg_volume": 348641,
-   "dollar_volume": 221010502
-  },
-  {
-   "symbol": "TWLO",
-   "price": 180.61,
-   "avg_volume": 1214774,
-   "dollar_volume": 219400332
-  },
-  {
-   "symbol": "MP",
-   "price": 35.91,
-   "avg_volume": 6098454,
-   "dollar_volume": 218995483
-  },
-  {
-   "symbol": "ARES",
-   "price": 132.23,
-   "avg_volume": 1653677,
-   "dollar_volume": 218665709
-  },
-  {
-   "symbol": "MET",
-   "price": 99.21,
-   "avg_volume": 2203779,
-   "dollar_volume": 218636914
-  },
-  {
-   "symbol": "JBHT",
-   "price": 223.47,
-   "avg_volume": 977429,
-   "dollar_volume": 218426058
-  },
-  {
-   "symbol": "CFG",
-   "price": 61.17,
-   "avg_volume": 3570038,
-   "dollar_volume": 218379224
-  },
-  {
-   "symbol": "CMS",
-   "price": 71.01,
-   "avg_volume": 3044219,
-   "dollar_volume": 216169991
-  },
-  {
-   "symbol": "RACE",
-   "price": 397.82,
-   "avg_volume": 543103,
-   "dollar_volume": 216057235
-  },
-  {
-   "symbol": "SW",
-   "price": 39.95,
-   "avg_volume": 5403463,
-   "dollar_volume": 215868346
-  },
-  {
-   "symbol": "SCCO",
-   "price": 136.85,
-   "avg_volume": 1572535,
-   "dollar_volume": 215201414
-  },
-  {
-   "symbol": "DRI",
-   "price": 240.2,
-   "avg_volume": 893224,
-   "dollar_volume": 214552404
-  },
-  {
-   "symbol": "IFF",
-   "price": 85.32,
-   "avg_volume": 2514653,
-   "dollar_volume": 214550193
-  },
-  {
-   "symbol": "SSNC",
-   "price": 78.08,
-   "avg_volume": 2730681,
-   "dollar_volume": 213211572
-  },
-  {
-   "symbol": "SWK",
-   "price": 109.25,
-   "avg_volume": 1950157,
-   "dollar_volume": 213054652
-  },
-  {
-   "symbol": "ES",
-   "price": 72.66,
-   "avg_volume": 2931658,
-   "dollar_volume": 213014270
-  },
-  {
-   "symbol": "CASY",
-   "price": 687.02,
-   "avg_volume": 309952,
-   "dollar_volume": 212943223
-  },
-  {
-   "symbol": "DT",
-   "price": 46.88,
-   "avg_volume": 4537934,
-   "dollar_volume": 212738345
-  },
-  {
-   "symbol": "CNH",
-   "price": 11.0,
-   "avg_volume": 19318980,
-   "dollar_volume": 212508780
-  },
-  {
-   "symbol": "WTW",
-   "price": 346.76,
-   "avg_volume": 611332,
-   "dollar_volume": 211985484
-  },
-  {
-   "symbol": "ALC",
-   "price": 76.63,
-   "avg_volume": 2765277,
-   "dollar_volume": 211903176
-  },
-  {
-   "symbol": "OLLI",
-   "price": 94.33,
-   "avg_volume": 2243730,
-   "dollar_volume": 211651050
-  },
-  {
-   "symbol": "CTRE",
-   "price": 38.35,
-   "avg_volume": 5518000,
-   "dollar_volume": 211615300
-  },
-  {
-   "symbol": "TECH",
-   "price": 72.81,
-   "avg_volume": 2901513,
-   "dollar_volume": 211259161
-  },
-  {
-   "symbol": "FE",
-   "price": 47.36,
-   "avg_volume": 4455163,
-   "dollar_volume": 210996519
-  },
-  {
-   "symbol": "AIG",
-   "price": 81.24,
-   "avg_volume": 2596324,
-   "dollar_volume": 210925361
-  },
-  {
-   "symbol": "S",
-   "price": 24.0,
-   "avg_volume": 8763415,
-   "dollar_volume": 210321960
-  },
-  {
-   "symbol": "NVT",
-   "price": 104.58,
-   "avg_volume": 2010216,
-   "dollar_volume": 210228389
-  },
-  {
-   "symbol": "TSN",
-   "price": 63.42,
-   "avg_volume": 3307610,
-   "dollar_volume": 209768626
-  },
-  {
-   "symbol": "PAYC",
-   "price": 242.86,
-   "avg_volume": 863386,
-   "dollar_volume": 209681923
-  },
-  {
-   "symbol": "PHM",
-   "price": 130.23,
-   "avg_volume": 1608133,
-   "dollar_volume": 209427160
-  },
-  {
-   "symbol": "CCJ",
-   "price": 59.79,
-   "avg_volume": 3455226,
-   "dollar_volume": 206587962
-  },
-  {
-   "symbol": "XPO",
-   "price": 172.26,
-   "avg_volume": 1185850,
-   "dollar_volume": 204274521
-  },
-  {
-   "symbol": "MANH",
-   "price": 249.66,
-   "avg_volume": 816316,
-   "dollar_volume": 203801452
-  },
-  {
-   "symbol": "ATO",
-   "price": 171.73,
-   "avg_volume": 1184937,
-   "dollar_volume": 203489231
-  },
-  {
-   "symbol": "USFD",
-   "price": 110.55,
-   "avg_volume": 1834926,
-   "dollar_volume": 202851069
-  },
-  {
-   "symbol": "CF",
-   "price": 116.74,
-   "avg_volume": 1733393,
-   "dollar_volume": 202356298
-  },
-  {
-   "symbol": "BJ",
-   "price": 104.08,
-   "avg_volume": 1943371,
-   "dollar_volume": 202266053
-  },
-  {
-   "symbol": "GKOS",
-   "price": 256.98,
-   "avg_volume": 786803,
-   "dollar_volume": 202192634
-  },
-  {
-   "symbol": "CDW",
-   "price": 164.16,
-   "avg_volume": 1230825,
-   "dollar_volume": 202052232
-  },
-  {
-   "symbol": "GEN",
-   "price": 29.95,
-   "avg_volume": 6725087,
-   "dollar_volume": 201416355
-  },
-  {
-   "symbol": "CTVA",
-   "price": 8.16,
-   "avg_volume": 24666238,
-   "dollar_volume": 201276502
-  },
-  {
-   "symbol": "AFL",
-   "price": 125.78,
-   "avg_volume": 1595505,
-   "dollar_volume": 200682618
-  },
-  {
-   "symbol": "AU",
-   "price": 76.26,
-   "avg_volume": 2630705,
-   "dollar_volume": 200617563
-  },
-  {
-   "symbol": "PPL",
-   "price": 35.16,
-   "avg_volume": 5695566,
-   "dollar_volume": 200256100
-  },
-  {
-   "symbol": "LUV",
-   "price": 45.79,
-   "avg_volume": 4356997,
-   "dollar_volume": 199506892
-  },
-  {
-   "symbol": "SYF",
-   "price": 67.91,
-   "avg_volume": 2907954,
-   "dollar_volume": 197479156
-  },
-  {
-   "symbol": "JHX",
-   "price": 28.24,
-   "avg_volume": 6981121,
-   "dollar_volume": 197146857
-  },
-  {
-   "symbol": "ORKA",
-   "price": 104.63,
-   "avg_volume": 1874190,
-   "dollar_volume": 196096499
-  },
-  {
-   "symbol": "GNRC",
-   "price": 198.36,
-   "avg_volume": 983697,
-   "dollar_volume": 195126136
-  },
-  {
-   "symbol": "J",
-   "price": 151.98,
-   "avg_volume": 1280924,
-   "dollar_volume": 194674829
-  },
-  {
-   "symbol": "PR",
-   "price": 21.0,
-   "avg_volume": 9255763,
-   "dollar_volume": 194371023
-  },
-  {
-   "symbol": "GEHC",
-   "price": 82.52,
-   "avg_volume": 2354533,
-   "dollar_volume": 194296063
-  },
-  {
-   "symbol": "AMP",
-   "price": 497.8,
-   "avg_volume": 390212,
-   "dollar_volume": 194247533
-  },
-  {
-   "symbol": "LH",
-   "price": 376.11,
-   "avg_volume": 515680,
-   "dollar_volume": 193952404
-  },
-  {
-   "symbol": "SEZL",
-   "price": 145.81,
-   "avg_volume": 1330163,
-   "dollar_volume": 193951067
-  },
-  {
-   "symbol": "EQNR",
-   "price": 38.88,
-   "avg_volume": 4980877,
-   "dollar_volume": 193656497
-  },
-  {
-   "symbol": "HST",
-   "price": 24.86,
-   "avg_volume": 7764155,
-   "dollar_volume": 193016893
+   "symbol": "NOC",
+   "price": 565.16,
+   "avg_volume": 142116,
+   "dollar_volume": 80318278
   },
   {
    "symbol": "MOD",
-   "price": 131.13,
-   "avg_volume": 1464487,
-   "dollar_volume": 192038180
+   "price": 142.79,
+   "avg_volume": 560459,
+   "dollar_volume": 80030742
   },
   {
-   "symbol": "KMX",
-   "price": 52.63,
-   "avg_volume": 3646053,
-   "dollar_volume": 191891769
-  },
-  {
-   "symbol": "HEI",
-   "price": 334.4,
-   "avg_volume": 573087,
-   "dollar_volume": 191640292
-  },
-  {
-   "symbol": "OMC",
-   "price": 89.23,
-   "avg_volume": 2145429,
-   "dollar_volume": 191436629
-  },
-  {
-   "symbol": "LSCC",
-   "price": 100.37,
-   "avg_volume": 1906822,
-   "dollar_volume": 191387724
+   "symbol": "D",
+   "price": 70.03,
+   "avg_volume": 1141284,
+   "dollar_volume": 79924118
   },
   {
    "symbol": "ET",
-   "price": 18.68,
-   "avg_volume": 10206631,
-   "dollar_volume": 190659867
+   "price": 19.84,
+   "avg_volume": 4020234,
+   "dollar_volume": 79741341
   },
   {
-   "symbol": "FIVE",
-   "price": 225.42,
-   "avg_volume": 845567,
-   "dollar_volume": 190607713
+   "symbol": "PCVX",
+   "price": 48.99,
+   "avg_volume": 1625408,
+   "dollar_volume": 79636864
   },
   {
-   "symbol": "MKC",
-   "price": 49.03,
-   "avg_volume": 3881315,
-   "dollar_volume": 190300874
+   "symbol": "SWKS",
+   "price": 78.24,
+   "avg_volume": 1017294,
+   "dollar_volume": 79596134
   },
   {
-   "symbol": "EME",
-   "price": 631.98,
-   "avg_volume": 299789,
-   "dollar_volume": 189460652
+   "symbol": "EQT",
+   "price": 52.83,
+   "avg_volume": 1502294,
+   "dollar_volume": 79358680
+  },
+  {
+   "symbol": "O",
+   "price": 59.38,
+   "avg_volume": 1326060,
+   "dollar_volume": 78741442
+  },
+  {
+   "symbol": "CLF",
+   "price": 11.89,
+   "avg_volume": 6572513,
+   "dollar_volume": 78147179
+  },
+  {
+   "symbol": "ROK",
+   "price": 403.45,
+   "avg_volume": 193401,
+   "dollar_volume": 78028600
+  },
+  {
+   "symbol": "AON",
+   "price": 341.47,
+   "avg_volume": 228406,
+   "dollar_volume": 77993796
+  },
+  {
+   "symbol": "LII",
+   "price": 347.69,
+   "avg_volume": 223924,
+   "dollar_volume": 77856135
+  },
+  {
+   "symbol": "BB",
+   "price": 10.29,
+   "avg_volume": 7559713,
+   "dollar_volume": 77827245
+  },
+  {
+   "symbol": "TTD",
+   "price": 15.0,
+   "avg_volume": 5182274,
+   "dollar_volume": 77734110
+  },
+  {
+   "symbol": "S",
+   "price": 25.54,
+   "avg_volume": 3039233,
+   "dollar_volume": 77606814
+  },
+  {
+   "symbol": "TWLO",
+   "price": 192.09,
+   "avg_volume": 403461,
+   "dollar_volume": 77498806
+  },
+  {
+   "symbol": "MKSI",
+   "price": 211.3,
+   "avg_volume": 365698,
+   "dollar_volume": 77271987
+  },
+  {
+   "symbol": "FROG",
+   "price": 113.36,
+   "avg_volume": 680257,
+   "dollar_volume": 77113933
+  },
+  {
+   "symbol": "TFC",
+   "price": 47.59,
+   "avg_volume": 1620377,
+   "dollar_volume": 77105639
+  },
+  {
+   "symbol": "EXC",
+   "price": 46.25,
+   "avg_volume": 1659053,
+   "dollar_volume": 76731201
+  },
+  {
+   "symbol": "KYMR",
+   "price": 175.05,
+   "avg_volume": 438219,
+   "dollar_volume": 76710235
+  },
+  {
+   "symbol": "A",
+   "price": 185.22,
+   "avg_volume": 412852,
+   "dollar_volume": 76468447
+  },
+  {
+   "symbol": "ALL",
+   "price": 264.94,
+   "avg_volume": 288076,
+   "dollar_volume": 76322855
+  },
+  {
+   "symbol": "EW",
+   "price": 105.31,
+   "avg_volume": 721677,
+   "dollar_volume": 75999804
+  },
+  {
+   "symbol": "WSM",
+   "price": 196.88,
+   "avg_volume": 384122,
+   "dollar_volume": 75624018
+  },
+  {
+   "symbol": "HAL",
+   "price": 32.58,
+   "avg_volume": 2309670,
+   "dollar_volume": 75249048
+  },
+  {
+   "symbol": "ANF",
+   "price": 186.1,
+   "avg_volume": 403153,
+   "dollar_volume": 75028789
+  },
+  {
+   "symbol": "SNY",
+   "price": 54.7,
+   "avg_volume": 1365615,
+   "dollar_volume": 74692312
+  },
+  {
+   "symbol": "CP",
+   "price": 96.19,
+   "avg_volume": 776048,
+   "dollar_volume": 74648057
+  },
+  {
+   "symbol": "BIIB",
+   "price": 258.03,
+   "avg_volume": 288599,
+   "dollar_volume": 74467199
+  },
+  {
+   "symbol": "OMH",
+   "price": 5.02,
+   "avg_volume": 14828805,
+   "dollar_volume": 74440601
+  },
+  {
+   "symbol": "JD",
+   "price": 25.66,
+   "avg_volume": 2880035,
+   "dollar_volume": 73916098
+  },
+  {
+   "symbol": "EQNR",
+   "price": 40.93,
+   "avg_volume": 1804786,
+   "dollar_volume": 73869890
+  },
+  {
+   "symbol": "SEZL",
+   "price": 153.07,
+   "avg_volume": 481529,
+   "dollar_volume": 73707644
+  },
+  {
+   "symbol": "GPN",
+   "price": 96.73,
+   "avg_volume": 760876,
+   "dollar_volume": 73599535
+  },
+  {
+   "symbol": "GNRC",
+   "price": 231.04,
+   "avg_volume": 317630,
+   "dollar_volume": 73385235
+  },
+  {
+   "symbol": "VMC",
+   "price": 285.88,
+   "avg_volume": 256663,
+   "dollar_volume": 73373535
+  },
+  {
+   "symbol": "NLY",
+   "price": 17.71,
+   "avg_volume": 4137544,
+   "dollar_volume": 73296591
+  },
+  {
+   "symbol": "DLR",
+   "price": 170.34,
+   "avg_volume": 430057,
+   "dollar_volume": 73253759
+  },
+  {
+   "symbol": "STLD",
+   "price": 220.92,
+   "avg_volume": 330969,
+   "dollar_volume": 73117671
+  },
+  {
+   "symbol": "WWD",
+   "price": 366.14,
+   "avg_volume": 199514,
+   "dollar_volume": 73051053
+  },
+  {
+   "symbol": "CHRW",
+   "price": 145.6,
+   "avg_volume": 499593,
+   "dollar_volume": 72741240
+  },
+  {
+   "symbol": "UL",
+   "price": 65.79,
+   "avg_volume": 1099229,
+   "dollar_volume": 72318275
+  },
+  {
+   "symbol": "AME",
+   "price": 242.44,
+   "avg_volume": 297897,
+   "dollar_volume": 72223638
+  },
+  {
+   "symbol": "PAAS",
+   "price": 34.71,
+   "avg_volume": 2079067,
+   "dollar_volume": 72164415
+  },
+  {
+   "symbol": "NVR",
+   "price": 5702.0,
+   "avg_volume": 12637,
+   "dollar_volume": 72056174
+  },
+  {
+   "symbol": "WM",
+   "price": 244.97,
+   "avg_volume": 293904,
+   "dollar_volume": 71996193
+  },
+  {
+   "symbol": "MEDP",
+   "price": 625.33,
+   "avg_volume": 114634,
+   "dollar_volume": 71683506
+  },
+  {
+   "symbol": "VSXY",
+   "price": 96.01,
+   "avg_volume": 746549,
+   "dollar_volume": 71676169
   },
   {
    "symbol": "INFY",
-   "price": 12.49,
-   "avg_volume": 15162746,
-   "dollar_volume": 189382697
+   "price": 12.75,
+   "avg_volume": 5603932,
+   "dollar_volume": 71450133
   },
   {
-   "symbol": "RVTY",
-   "price": 153.17,
-   "avg_volume": 1226446,
-   "dollar_volume": 187854733
+   "symbol": "VRSN",
+   "price": 335.34,
+   "avg_volume": 212321,
+   "dollar_volume": 71199724
   },
   {
-   "symbol": "DOW",
-   "price": 28.95,
-   "avg_volume": 6480570,
-   "dollar_volume": 187612501
+   "symbol": "BNY",
+   "price": 151.76,
+   "avg_volume": 468939,
+   "dollar_volume": 71166182
   },
   {
-   "symbol": "DD",
-   "price": 150.71,
-   "avg_volume": 1242688,
-   "dollar_volume": 187285508
+   "symbol": "AGI",
+   "price": 28.06,
+   "avg_volume": 2533552,
+   "dollar_volume": 71091469
   },
   {
-   "symbol": "THC",
-   "price": 275.09,
-   "avg_volume": 680359,
-   "dollar_volume": 187159957
+   "symbol": "PNC",
+   "price": 220.42,
+   "avg_volume": 321960,
+   "dollar_volume": 70966423
   },
   {
-   "symbol": "SYRE",
-   "price": 103.13,
-   "avg_volume": 1809287,
-   "dollar_volume": 186591768
+   "symbol": "AWK",
+   "price": 153.18,
+   "avg_volume": 462342,
+   "dollar_volume": 70821547
   },
   {
-   "symbol": "HALO",
-   "price": 94.99,
-   "avg_volume": 1964122,
-   "dollar_volume": 186571948
+   "symbol": "AJG",
+   "price": 286.85,
+   "avg_volume": 246488,
+   "dollar_volume": 70703850
   },
   {
-   "symbol": "ICLR",
-   "price": 198.27,
-   "avg_volume": 939801,
-   "dollar_volume": 186334344
+   "symbol": "NBIX",
+   "price": 173.66,
+   "avg_volume": 404075,
+   "dollar_volume": 70173684
   },
   {
-   "symbol": "CRS",
-   "price": 259.65,
-   "avg_volume": 716665,
-   "dollar_volume": 186082067
+   "symbol": "LULU",
+   "price": 104.57,
+   "avg_volume": 669513,
+   "dollar_volume": 70010974
   },
   {
-   "symbol": "RL",
-   "price": 397.39,
-   "avg_volume": 468071,
-   "dollar_volume": 186006734
+   "symbol": "APD",
+   "price": 318.69,
+   "avg_volume": 219362,
+   "dollar_volume": 69908475
   },
   {
-   "symbol": "CSGP",
-   "price": 32.64,
-   "avg_volume": 5692670,
-   "dollar_volume": 185808748
+   "symbol": "GH",
+   "price": 167.91,
+   "avg_volume": 415248,
+   "dollar_volume": 69724291
   },
   {
-   "symbol": "TWST",
-   "price": 108.88,
-   "avg_volume": 1700421,
-   "dollar_volume": 185141838
+   "symbol": "ATI",
+   "price": 195.86,
+   "avg_volume": 355107,
+   "dollar_volume": 69551257
+  },
+  {
+   "symbol": "HBAN",
+   "price": 14.72,
+   "avg_volume": 4696256,
+   "dollar_volume": 69128888
+  },
+  {
+   "symbol": "IP",
+   "price": 31.59,
+   "avg_volume": 2187361,
+   "dollar_volume": 69098733
+  },
+  {
+   "symbol": "APA",
+   "price": 48.4,
+   "avg_volume": 1426720,
+   "dollar_volume": 69053248
+  },
+  {
+   "symbol": "NRG",
+   "price": 102.55,
+   "avg_volume": 672458,
+   "dollar_volume": 68957205
+  },
+  {
+   "symbol": "GWW",
+   "price": 1450.28,
+   "avg_volume": 47407,
+   "dollar_volume": 68753186
+  },
+  {
+   "symbol": "LHX",
+   "price": 268.03,
+   "avg_volume": 255990,
+   "dollar_volume": 68612999
+  },
+  {
+   "symbol": "BDX",
+   "price": 215.43,
+   "avg_volume": 318217,
+   "dollar_volume": 68553488
+  },
+  {
+   "symbol": "FDX",
+   "price": 324.73,
+   "avg_volume": 211081,
+   "dollar_volume": 68543277
+  },
+  {
+   "symbol": "UTHR",
+   "price": 551.48,
+   "avg_volume": 124048,
+   "dollar_volume": 68409991
+  },
+  {
+   "symbol": "CNQ",
+   "price": 48.42,
+   "avg_volume": 1405461,
+   "dollar_volume": 68052421
+  },
+  {
+   "symbol": "DKS",
+   "price": 147.36,
+   "avg_volume": 460699,
+   "dollar_volume": 67888604
+  },
+  {
+   "symbol": "BCS",
+   "price": 21.64,
+   "avg_volume": 3130944,
+   "dollar_volume": 67769282
+  },
+  {
+   "symbol": "FLEX",
+   "price": 78.75,
+   "avg_volume": 857849,
+   "dollar_volume": 67555608
+  },
+  {
+   "symbol": "BNS",
+   "price": 83.46,
+   "avg_volume": 808669,
+   "dollar_volume": 67491514
+  },
+  {
+   "symbol": "FWONK",
+   "price": 108.54,
+   "avg_volume": 621524,
+   "dollar_volume": 67460214
+  },
+  {
+   "symbol": "DT",
+   "price": 48.51,
+   "avg_volume": 1385570,
+   "dollar_volume": 67214000
   },
   {
    "symbol": "QSR",
-   "price": 75.57,
-   "avg_volume": 2447346,
-   "dollar_volume": 184945937
+   "price": 77.7,
+   "avg_volume": 861771,
+   "dollar_volume": 66963915
   },
   {
-   "symbol": "CAG",
-   "price": 15.08,
-   "avg_volume": 12254563,
-   "dollar_volume": 184798810
+   "symbol": "GMAB",
+   "price": 58.97,
+   "avg_volume": 1135013,
+   "dollar_volume": 66931716
+  },
+  {
+   "symbol": "LH",
+   "price": 378.38,
+   "avg_volume": 176621,
+   "dollar_volume": 66829853
+  },
+  {
+   "symbol": "BHP",
+   "price": 74.6,
+   "avg_volume": 894267,
+   "dollar_volume": 66712318
+  },
+  {
+   "symbol": "LFST",
+   "price": 14.16,
+   "avg_volume": 4706629,
+   "dollar_volume": 66669399
+  },
+  {
+   "symbol": "FNV",
+   "price": 257.3,
+   "avg_volume": 259004,
+   "dollar_volume": 66641729
+  },
+  {
+   "symbol": "ARE",
+   "price": 40.02,
+   "avg_volume": 1658945,
+   "dollar_volume": 66390978
+  },
+  {
+   "symbol": "RF",
+   "price": 27.27,
+   "avg_volume": 2433482,
+   "dollar_volume": 66373221
+  },
+  {
+   "symbol": "ROP",
+   "price": 491.68,
+   "avg_volume": 134566,
+   "dollar_volume": 66163410
+  },
+  {
+   "symbol": "IOT",
+   "price": 41.33,
+   "avg_volume": 1596637,
+   "dollar_volume": 65989007
+  },
+  {
+   "symbol": "LVS",
+   "price": 37.13,
+   "avg_volume": 1765398,
+   "dollar_volume": 65549227
+  },
+  {
+   "symbol": "SRE",
+   "price": 81.22,
+   "avg_volume": 801138,
+   "dollar_volume": 65064422
+  },
+  {
+   "symbol": "ITUB",
+   "price": 7.46,
+   "avg_volume": 8716118,
+   "dollar_volume": 64978659
+  },
+  {
+   "symbol": "WPM",
+   "price": 131.12,
+   "avg_volume": 494124,
+   "dollar_volume": 64789538
+  },
+  {
+   "symbol": "FISV",
+   "price": 57.67,
+   "avg_volume": 1120301,
+   "dollar_volume": 64607758
+  },
+  {
+   "symbol": "PCAR",
+   "price": 111.72,
+   "avg_volume": 576917,
+   "dollar_volume": 64450282
+  },
+  {
+   "symbol": "PR",
+   "price": 22.89,
+   "avg_volume": 2806963,
+   "dollar_volume": 64265417
+  },
+  {
+   "symbol": "AA",
+   "price": 37.16,
+   "avg_volume": 1724819,
+   "dollar_volume": 64094274
+  },
+  {
+   "symbol": "FTAI",
+   "price": 179.0,
+   "avg_volume": 356434,
+   "dollar_volume": 63801686
+  },
+  {
+   "symbol": "VMRK",
+   "price": 64.75,
+   "avg_volume": 984641,
+   "dollar_volume": 63755504
+  },
+  {
+   "symbol": "RSG",
+   "price": 250.06,
+   "avg_volume": 254004,
+   "dollar_volume": 63514970
+  },
+  {
+   "symbol": "FICO",
+   "price": 696.01,
+   "avg_volume": 91091,
+   "dollar_volume": 63400246
+  },
+  {
+   "symbol": "BURL",
+   "price": 234.99,
+   "avg_volume": 268880,
+   "dollar_volume": 63184111
+  },
+  {
+   "symbol": "TPR",
+   "price": 132.16,
+   "avg_volume": 475739,
+   "dollar_volume": 62873666
+  },
+  {
+   "symbol": "MET",
+   "price": 101.1,
+   "avg_volume": 619252,
+   "dollar_volume": 62606377
+  },
+  {
+   "symbol": "LYFT",
+   "price": 17.25,
+   "avg_volume": 3620940,
+   "dollar_volume": 62479319
+  },
+  {
+   "symbol": "HSBC",
+   "price": 84.1,
+   "avg_volume": 742723,
+   "dollar_volume": 62463004
+  },
+  {
+   "symbol": "GKOS",
+   "price": 272.23,
+   "avg_volume": 228505,
+   "dollar_volume": 62205916
+  },
+  {
+   "symbol": "BBY",
+   "price": 104.08,
+   "avg_volume": 593503,
+   "dollar_volume": 61774759
+  },
+  {
+   "symbol": "KEY",
+   "price": 20.02,
+   "avg_volume": 3079631,
+   "dollar_volume": 61666531
+  },
+  {
+   "symbol": "HUBB",
+   "price": 448.57,
+   "avg_volume": 137003,
+   "dollar_volume": 61455435
+  },
+  {
+   "symbol": "AG",
+   "price": 12.21,
+   "avg_volume": 5030483,
+   "dollar_volume": 61422197
+  },
+  {
+   "symbol": "CLSK",
+   "price": 5.64,
+   "avg_volume": 10871469,
+   "dollar_volume": 61336828
+  },
+  {
+   "symbol": "SW",
+   "price": 41.3,
+   "avg_volume": 1481132,
+   "dollar_volume": 61163345
+  },
+  {
+   "symbol": "SEI",
+   "price": 73.66,
+   "avg_volume": 819488,
+   "dollar_volume": 60363486
+  },
+  {
+   "symbol": "PAYC",
+   "price": 246.65,
+   "avg_volume": 244565,
+   "dollar_volume": 60321957
+  },
+  {
+   "symbol": "TDG",
+   "price": 1206.25,
+   "avg_volume": 49926,
+   "dollar_volume": 60223237
+  },
+  {
+   "symbol": "HALO",
+   "price": 96.91,
+   "avg_volume": 619143,
+   "dollar_volume": 60001148
+  },
+  {
+   "symbol": "TGTX",
+   "price": 70.84,
+   "avg_volume": 845949,
+   "dollar_volume": 59927027
+  },
+  {
+   "symbol": "JBS",
+   "price": 12.79,
+   "avg_volume": 4682873,
+   "dollar_volume": 59870531
+  },
+  {
+   "symbol": "ODFL",
+   "price": 184.97,
+   "avg_volume": 323446,
+   "dollar_volume": 59827806
+  },
+  {
+   "symbol": "SYF",
+   "price": 68.23,
+   "avg_volume": 876382,
+   "dollar_volume": 59795543
+  },
+  {
+   "symbol": "RGTI",
+   "price": 9.79,
+   "avg_volume": 6079940,
+   "dollar_volume": 59553012
+  },
+  {
+   "symbol": "BSP",
+   "price": 42.22,
+   "avg_volume": 1406243,
+   "dollar_volume": 59371579
+  },
+  {
+   "symbol": "ENB",
+   "price": 48.76,
+   "avg_volume": 1216752,
+   "dollar_volume": 59328827
+  },
+  {
+   "symbol": "AMT",
+   "price": 182.62,
+   "avg_volume": 324214,
+   "dollar_volume": 59206339
+  },
+  {
+   "symbol": "ERIC",
+   "price": 10.29,
+   "avg_volume": 5725999,
+   "dollar_volume": 58920529
+  },
+  {
+   "symbol": "FERG",
+   "price": 259.48,
+   "avg_volume": 225179,
+   "dollar_volume": 58428321
+  },
+  {
+   "symbol": "ELF",
+   "price": 121.77,
+   "avg_volume": 478028,
+   "dollar_volume": 58209469
+  },
+  {
+   "symbol": "CFG",
+   "price": 61.78,
+   "avg_volume": 941517,
+   "dollar_volume": 58171627
+  },
+  {
+   "symbol": "BAM",
+   "price": 54.72,
+   "avg_volume": 1059331,
+   "dollar_volume": 57966592
+  },
+  {
+   "symbol": "CHWY",
+   "price": 19.7,
+   "avg_volume": 2914718,
+   "dollar_volume": 57419944
+  },
+  {
+   "symbol": "GEN",
+   "price": 31.09,
+   "avg_volume": 1844517,
+   "dollar_volume": 57346033
+  },
+  {
+   "symbol": "RACE",
+   "price": 400.84,
+   "avg_volume": 142942,
+   "dollar_volume": 57296871
+  },
+  {
+   "symbol": "NXT",
+   "price": 76.75,
+   "avg_volume": 746064,
+   "dollar_volume": 57256681
+  },
+  {
+   "symbol": "SYNA",
+   "price": 116.8,
+   "avg_volume": 489675,
+   "dollar_volume": 57194040
+  },
+  {
+   "symbol": "ESS",
+   "price": 272.5,
+   "avg_volume": 209874,
+   "dollar_volume": 57189615
+  },
+  {
+   "symbol": "OKE",
+   "price": 91.74,
+   "avg_volume": 621304,
+   "dollar_volume": 56998428
+  },
+  {
+   "symbol": "AEE",
+   "price": 114.73,
+   "avg_volume": 495967,
+   "dollar_volume": 56902293
+  },
+  {
+   "symbol": "LIND",
+   "price": 40.37,
+   "avg_volume": 1409606,
+   "dollar_volume": 56898746
+  },
+  {
+   "symbol": "ALB",
+   "price": 84.63,
+   "avg_volume": 669083,
+   "dollar_volume": 56624494
+  },
+  {
+   "symbol": "ECHO",
+   "price": 94.25,
+   "avg_volume": 596224,
+   "dollar_volume": 56191130
+  },
+  {
+   "symbol": "AIG",
+   "price": 81.41,
+   "avg_volume": 688747,
+   "dollar_volume": 56067449
+  },
+  {
+   "symbol": "DOCU",
+   "price": 79.71,
+   "avg_volume": 702822,
+   "dollar_volume": 56021941
+  },
+  {
+   "symbol": "HIMS",
+   "price": 15.01,
+   "avg_volume": 3731086,
+   "dollar_volume": 55984945
+  },
+  {
+   "symbol": "SMTC",
+   "price": 105.44,
+   "avg_volume": 527027,
+   "dollar_volume": 55569726
+  },
+  {
+   "symbol": "CHRD",
+   "price": 132.97,
+   "avg_volume": 417806,
+   "dollar_volume": 55555663
+  },
+  {
+   "symbol": "PODD",
+   "price": 137.44,
+   "avg_volume": 403723,
+   "dollar_volume": 55487689
+  },
+  {
+   "symbol": "ZM",
+   "price": 90.69,
+   "avg_volume": 611495,
+   "dollar_volume": 55456481
+  },
+  {
+   "symbol": "ELAN",
+   "price": 26.84,
+   "avg_volume": 2065936,
+   "dollar_volume": 55439392
+  },
+  {
+   "symbol": "SITM",
+   "price": 449.73,
+   "avg_volume": 123205,
+   "dollar_volume": 55408984
+  },
+  {
+   "symbol": "MTD",
+   "price": 1709.9,
+   "avg_volume": 32196,
+   "dollar_volume": 55051940
+  },
+  {
+   "symbol": "AGNC",
+   "price": 7.93,
+   "avg_volume": 6921790,
+   "dollar_volume": 54903638
+  },
+  {
+   "symbol": "AU",
+   "price": 78.84,
+   "avg_volume": 695254,
+   "dollar_volume": 54813825
+  },
+  {
+   "symbol": "BIDU",
+   "price": 65.4,
+   "avg_volume": 837462,
+   "dollar_volume": 54770014
+  },
+  {
+   "symbol": "YUM",
+   "price": 165.72,
+   "avg_volume": 330487,
+   "dollar_volume": 54768305
+  },
+  {
+   "symbol": "BJ",
+   "price": 100.75,
+   "avg_volume": 543495,
+   "dollar_volume": 54754403
+  },
+  {
+   "symbol": "VMI",
+   "price": 436.86,
+   "avg_volume": 124589,
+   "dollar_volume": 54427950
+  },
+  {
+   "symbol": "PTC",
+   "price": 196.53,
+   "avg_volume": 276888,
+   "dollar_volume": 54418183
+  },
+  {
+   "symbol": "MKTX",
+   "price": 165.64,
+   "avg_volume": 328145,
+   "dollar_volume": 54353937
+  },
+  {
+   "symbol": "OKLO",
+   "price": 22.76,
+   "avg_volume": 2381733,
+   "dollar_volume": 54208243
+  },
+  {
+   "symbol": "SBAC",
+   "price": 176.56,
+   "avg_volume": 306914,
+   "dollar_volume": 54188735
+  },
+  {
+   "symbol": "MCO",
+   "price": 486.68,
+   "avg_volume": 110956,
+   "dollar_volume": 54000066
+  },
+  {
+   "symbol": "ARES",
+   "price": 137.69,
+   "avg_volume": 391033,
+   "dollar_volume": 53839378
+  },
+  {
+   "symbol": "ASAN",
+   "price": 9.8,
+   "avg_volume": 5485438,
+   "dollar_volume": 53784719
+  },
+  {
+   "symbol": "HSY",
+   "price": 179.17,
+   "avg_volume": 299785,
+   "dollar_volume": 53712478
+  },
+  {
+   "symbol": "SLS",
+   "price": 16.51,
+   "avg_volume": 3253215,
+   "dollar_volume": 53710579
+  },
+  {
+   "symbol": "RVTY",
+   "price": 157.26,
+   "avg_volume": 340307,
+   "dollar_volume": 53518380
+  },
+  {
+   "symbol": "QBTS",
+   "price": 8.82,
+   "avg_volume": 6063868,
+   "dollar_volume": 53513635
+  },
+  {
+   "symbol": "NTRS",
+   "price": 172.71,
+   "avg_volume": 309843,
+   "dollar_volume": 53512984
+  },
+  {
+   "symbol": "DOV",
+   "price": 212.11,
+   "avg_volume": 251396,
+   "dollar_volume": 53323605
+  },
+  {
+   "symbol": "CG",
+   "price": 41.16,
+   "avg_volume": 1290233,
+   "dollar_volume": 53105990
+  },
+  {
+   "symbol": "ONTO",
+   "price": 193.9,
+   "avg_volume": 273763,
+   "dollar_volume": 53082645
+  },
+  {
+   "symbol": "PSA",
+   "price": 332.93,
+   "avg_volume": 158915,
+   "dollar_volume": 52907570
+  },
+  {
+   "symbol": "GAP",
+   "price": 22.68,
+   "avg_volume": 2331776,
+   "dollar_volume": 52884679
+  },
+  {
+   "symbol": "DHI",
+   "price": 148.04,
+   "avg_volume": 356539,
+   "dollar_volume": 52782033
+  },
+  {
+   "symbol": "CNH",
+   "price": 12.05,
+   "avg_volume": 4377841,
+   "dollar_volume": 52774873
+  },
+  {
+   "symbol": "IDXX",
+   "price": 722.23,
+   "avg_volume": 73054,
+   "dollar_volume": 52761790
+  },
+  {
+   "symbol": "VICR",
+   "price": 150.02,
+   "avg_volume": 350588,
+   "dollar_volume": 52595211
+  },
+  {
+   "symbol": "VIAV",
+   "price": 31.48,
+   "avg_volume": 1666220,
+   "dollar_volume": 52452605
+  },
+  {
+   "symbol": "EME",
+   "price": 688.68,
+   "avg_volume": 76097,
+   "dollar_volume": 52406862
+  },
+  {
+   "symbol": "SANM",
+   "price": 163.03,
+   "avg_volume": 319318,
+   "dollar_volume": 52060010
+  },
+  {
+   "symbol": "DEO",
+   "price": 104.03,
+   "avg_volume": 499526,
+   "dollar_volume": 51965689
+  },
+  {
+   "symbol": "DLTR",
+   "price": 144.41,
+   "avg_volume": 359337,
+   "dollar_volume": 51890059
+  },
+  {
+   "symbol": "FHN",
+   "price": 22.0,
+   "avg_volume": 2357152,
+   "dollar_volume": 51845558
+  },
+  {
+   "symbol": "EXE",
+   "price": 88.24,
+   "avg_volume": 587191,
+   "dollar_volume": 51813733
+  },
+  {
+   "symbol": "ZBH",
+   "price": 105.78,
+   "avg_volume": 488014,
+   "dollar_volume": 51624560
+  },
+  {
+   "symbol": "YUMC",
+   "price": 51.9,
+   "avg_volume": 993057,
+   "dollar_volume": 51539658
+  },
+  {
+   "symbol": "DXCM",
+   "price": 86.0,
+   "avg_volume": 598635,
+   "dollar_volume": 51482610
+  },
+  {
+   "symbol": "JBHT",
+   "price": 239.79,
+   "avg_volume": 214488,
+   "dollar_volume": 51432077
+  },
+  {
+   "symbol": "INCY",
+   "price": 118.42,
+   "avg_volume": 434006,
+   "dollar_volume": 51394990
+  },
+  {
+   "symbol": "VTRS",
+   "price": 20.02,
+   "avg_volume": 2563621,
+   "dollar_volume": 51336510
+  },
+  {
+   "symbol": "BKR",
+   "price": 49.48,
+   "avg_volume": 1035584,
+   "dollar_volume": 51240696
+  },
+  {
+   "symbol": "FCEL",
+   "price": 10.71,
+   "avg_volume": 4785208,
+   "dollar_volume": 51225651
+  },
+  {
+   "symbol": "HUBS",
+   "price": 202.29,
+   "avg_volume": 252225,
+   "dollar_volume": 51022595
+  },
+  {
+   "symbol": "KGC",
+   "price": 19.74,
+   "avg_volume": 2577727,
+   "dollar_volume": 50884330
+  },
+  {
+   "symbol": "ONC",
+   "price": 438.23,
+   "avg_volume": 114676,
+   "dollar_volume": 50254463
+  },
+  {
+   "symbol": "WING",
+   "price": 162.48,
+   "avg_volume": 308826,
+   "dollar_volume": 50178048
+  },
+  {
+   "symbol": "SKM",
+   "price": 28.3,
+   "avg_volume": 1767512,
+   "dollar_volume": 50020589
   }
  ]
 }
