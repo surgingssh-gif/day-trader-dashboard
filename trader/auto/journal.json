@@ -8095,6 +8095,103 @@
    "source": "watchlist",
    "rule": "mid-1R",
    "status": "no_trigger"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "AAPL",
+   "source": "watchlist",
+   "rule": "mid-1R",
+   "status": "no_trigger"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "AMD",
+   "source": "watchlist",
+   "rule": "mid-1R",
+   "entry": 432.81,
+   "stop": 423.3,
+   "target": 442.32,
+   "risk": 9.51,
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "or_high": 431.3,
+   "or_low": 415.31,
+   "outcome": "stop",
+   "exit": 423.3,
+   "exit_time": "11:45 AM",
+   "R": -1.004,
+   "R_gross": -1.0,
+   "cost_R": 0.004,
+   "status": "triggered",
+   "tm": {
+    "p_target": 0.3694,
+    "p_stop": 0.5137,
+    "p_neither": 0.1169,
+    "p_green": 0.4295,
+    "avg_R": -0.142,
+    "seed": 19,
+    "pool": 57,
+    "verdict": "Leans toward the stop: target first 36.9 % vs stop first 51.4 %.",
+    "history": {
+     "triggered": 33,
+     "target": 9,
+     "stop": 13,
+     "close": 11,
+     "avg_R": -0.045
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "NVDA",
+   "source": "watchlist",
+   "rule": "mid-1R",
+   "status": "no_trigger"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "SPY",
+   "source": "watchlist",
+   "rule": "mid-1R",
+   "entry": 711.14,
+   "stop": 708.84,
+   "target": 713.44,
+   "risk": 2.3,
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "or_high": 710.93,
+   "or_low": 706.75,
+   "outcome": "stop",
+   "exit": 708.84,
+   "exit_time": "10:50 AM",
+   "R": -1.017,
+   "R_gross": -1.0,
+   "cost_R": 0.017,
+   "status": "triggered",
+   "tm": {
+    "p_target": 0.4245,
+    "p_stop": 0.5724,
+    "p_neither": 0.0031,
+    "p_green": 0.4255,
+    "avg_R": -0.148,
+    "seed": 19,
+    "pool": 57,
+    "verdict": "Leans toward the stop: target first 42.4 % vs stop first 57.2 %.",
+    "history": {
+     "triggered": 39,
+     "target": 18,
+     "stop": 17,
+     "close": 4,
+     "avg_R": 0.046
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "TSLA",
+   "source": "watchlist",
+   "rule": "mid-1R",
+   "status": "no_trigger"
   }
  ],
  "days": [
@@ -8135,9 +8232,10 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-14"
  ],
- "updated": "2026-12-12T11:19:59Z",
+ "updated": "2026-12-15T15:34:30Z",
  "versions": {
   "live-watchlist": {
    "spec": {
@@ -8995,6 +9093,22 @@
      "outcome": "target",
      "entry_time": "9:50 AM",
      "exit_time": "9:55 AM"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "AMD",
+     "R": -1.004,
+     "outcome": "stop",
+     "entry_time": "9:50 AM",
+     "exit_time": "11:45 AM"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "SPY",
+     "R": -1.017,
+     "outcome": "stop",
+     "entry_time": "9:50 AM",
+     "exit_time": "10:50 AM"
     }
    ],
    "days": [
@@ -9035,7 +9149,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "label": "Live rule (watchlist only)",
    "since": "2026-11-03",
@@ -9897,6 +10012,22 @@
      "outcome": "stop",
      "entry_time": "9:50 AM",
      "exit_time": "10:00 AM"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "AMD",
+     "R": -1.004,
+     "outcome": "stop",
+     "entry_time": "9:50 AM",
+     "exit_time": "11:45 AM"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "SPY",
+     "R": -1.017,
+     "outcome": "stop",
+     "entry_time": "9:50 AM",
+     "exit_time": "10:50 AM"
     }
    ],
    "days": [
@@ -9937,7 +10068,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "label": "2R target",
    "since": "2026-11-03",
@@ -10271,7 +10403,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "label": "Only breakouts after 10:30",
    "since": "2026-11-03",
@@ -10624,6 +10757,14 @@
      "outcome": "flat",
      "entry_time": "10:35 AM",
      "exit_time": "3:55 PM"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "SPY",
+     "R": -1.017,
+     "outcome": "stop",
+     "entry_time": "9:50 AM",
+     "exit_time": "10:50 AM"
     }
    ],
    "days": [
@@ -10664,7 +10805,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "label": "AAPL + SPY only, 2R target",
    "since": "2026-11-03",
