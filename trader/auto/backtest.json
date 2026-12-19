@@ -1,5 +1,5 @@
 {
- "created": "2026-12-13T05:49:41Z",
+ "created": "2026-12-19T18:59:46Z",
  "variants": [
   {
    "id": "mid-1R",
@@ -28,237 +28,237 @@
  ],
  "symbols": {
   "AAPL": {
-   "sessions": 86,
+   "sessions": 91,
    "from": "2026-08-11",
-   "to": "2026-12-11",
+   "to": "2026-12-18",
    "variants": {
     "mid-1R": {
-     "sessions": 86,
-     "fired": 37,
-     "target": 16,
-     "stop": 13,
+     "sessions": 91,
+     "fired": 40,
+     "target": 18,
+     "stop": 14,
      "flat": 8,
-     "win_rate": 0.5676,
-     "avg_R": 0.082,
-     "total_R": 3.03
+     "win_rate": 0.575,
+     "avg_R": 0.099,
+     "total_R": 3.97
     },
     "mid-2R": {
-     "sessions": 86,
-     "fired": 37,
-     "target": 7,
-     "stop": 13,
-     "flat": 17,
-     "win_rate": 0.5676,
-     "avg_R": 0.221,
-     "total_R": 8.18
+     "sessions": 91,
+     "fired": 40,
+     "target": 8,
+     "stop": 14,
+     "flat": 18,
+     "win_rate": 0.575,
+     "avg_R": 0.26,
+     "total_R": 10.38
     },
     "low-1R": {
-     "sessions": 86,
-     "fired": 37,
-     "target": 10,
+     "sessions": 91,
+     "fired": 40,
+     "target": 11,
      "stop": 3,
-     "flat": 24,
-     "win_rate": 0.6216,
-     "avg_R": 0.181,
-     "total_R": 6.7
+     "flat": 26,
+     "win_rate": 0.625,
+     "avg_R": 0.207,
+     "total_R": 8.3
     },
     "low-2R": {
-     "sessions": 86,
-     "fired": 37,
+     "sessions": 91,
+     "fired": 40,
      "target": 0,
      "stop": 4,
-     "flat": 33,
-     "win_rate": 0.5676,
-     "avg_R": 0.112,
-     "total_R": 4.16
+     "flat": 36,
+     "win_rate": 0.575,
+     "avg_R": 0.126,
+     "total_R": 5.06
     }
    }
   },
   "TSLA": {
-   "sessions": 86,
+   "sessions": 91,
    "from": "2026-08-11",
-   "to": "2026-12-11",
+   "to": "2026-12-18",
    "variants": {
     "mid-1R": {
-     "sessions": 86,
-     "fired": 49,
+     "sessions": 91,
+     "fired": 51,
      "target": 18,
-     "stop": 21,
-     "flat": 10,
-     "win_rate": 0.4694,
-     "avg_R": -0.085,
-     "total_R": -4.14
+     "stop": 22,
+     "flat": 11,
+     "win_rate": 0.4706,
+     "avg_R": -0.101,
+     "total_R": -5.13
     },
     "mid-2R": {
-     "sessions": 86,
-     "fired": 49,
+     "sessions": 91,
+     "fired": 51,
      "target": 6,
-     "stop": 23,
-     "flat": 20,
-     "win_rate": 0.4286,
-     "avg_R": -0.064,
-     "total_R": -3.14
+     "stop": 24,
+     "flat": 21,
+     "win_rate": 0.4314,
+     "avg_R": -0.081,
+     "total_R": -4.12
     },
     "low-1R": {
-     "sessions": 86,
-     "fired": 49,
+     "sessions": 91,
+     "fired": 51,
      "target": 8,
      "stop": 8,
-     "flat": 33,
-     "win_rate": 0.5306,
-     "avg_R": -0.004,
-     "total_R": -0.21
+     "flat": 35,
+     "win_rate": 0.5294,
+     "avg_R": -0.01,
+     "total_R": -0.53
     },
     "low-2R": {
-     "sessions": 86,
-     "fired": 49,
+     "sessions": 91,
+     "fired": 51,
      "target": 0,
      "stop": 9,
-     "flat": 40,
-     "win_rate": 0.5102,
-     "avg_R": -0.069,
-     "total_R": -3.39
+     "flat": 42,
+     "win_rate": 0.5098,
+     "avg_R": -0.073,
+     "total_R": -3.71
     }
    }
   },
   "NVDA": {
-   "sessions": 86,
+   "sessions": 91,
    "from": "2026-08-11",
-   "to": "2026-12-11",
+   "to": "2026-12-18",
    "variants": {
     "mid-1R": {
-     "sessions": 86,
-     "fired": 41,
-     "target": 15,
-     "stop": 16,
+     "sessions": 91,
+     "fired": 43,
+     "target": 16,
+     "stop": 17,
      "flat": 10,
-     "win_rate": 0.4634,
-     "avg_R": -0.06,
-     "total_R": -2.47
+     "win_rate": 0.4651,
+     "avg_R": -0.059,
+     "total_R": -2.52
     },
     "mid-2R": {
-     "sessions": 86,
-     "fired": 41,
+     "sessions": 91,
+     "fired": 43,
      "target": 3,
-     "stop": 18,
-     "flat": 20,
-     "win_rate": 0.3902,
-     "avg_R": -0.187,
-     "total_R": -7.66
+     "stop": 19,
+     "flat": 21,
+     "win_rate": 0.3953,
+     "avg_R": -0.161,
+     "total_R": -6.9
     },
     "low-1R": {
-     "sessions": 86,
-     "fired": 41,
-     "target": 4,
+     "sessions": 91,
+     "fired": 43,
+     "target": 6,
      "stop": 12,
      "flat": 25,
-     "win_rate": 0.4634,
-     "avg_R": -0.128,
-     "total_R": -5.26
+     "win_rate": 0.4884,
+     "avg_R": -0.076,
+     "total_R": -3.29
     },
     "low-2R": {
-     "sessions": 86,
-     "fired": 41,
+     "sessions": 91,
+     "fired": 43,
      "target": 1,
      "stop": 13,
-     "flat": 27,
-     "win_rate": 0.439,
-     "avg_R": -0.168,
-     "total_R": -6.87
+     "flat": 29,
+     "win_rate": 0.4651,
+     "avg_R": -0.114,
+     "total_R": -4.92
     }
    }
   },
   "AMD": {
-   "sessions": 86,
+   "sessions": 91,
    "from": "2026-08-11",
-   "to": "2026-12-11",
+   "to": "2026-12-18",
    "variants": {
     "mid-1R": {
-     "sessions": 86,
-     "fired": 52,
-     "target": 15,
-     "stop": 23,
-     "flat": 14,
-     "win_rate": 0.4615,
-     "avg_R": -0.091,
-     "total_R": -4.72
+     "sessions": 91,
+     "fired": 57,
+     "target": 18,
+     "stop": 24,
+     "flat": 15,
+     "win_rate": 0.4912,
+     "avg_R": -0.047,
+     "total_R": -2.7
     },
     "mid-2R": {
-     "sessions": 86,
-     "fired": 52,
-     "target": 6,
-     "stop": 24,
-     "flat": 22,
-     "win_rate": 0.4231,
-     "avg_R": -0.019,
-     "total_R": -0.98
+     "sessions": 91,
+     "fired": 57,
+     "target": 8,
+     "stop": 25,
+     "flat": 24,
+     "win_rate": 0.4561,
+     "avg_R": 0.045,
+     "total_R": 2.56
     },
     "low-1R": {
-     "sessions": 86,
-     "fired": 52,
-     "target": 9,
-     "stop": 14,
-     "flat": 29,
-     "win_rate": 0.4423,
-     "avg_R": -0.107,
-     "total_R": -5.57
+     "sessions": 91,
+     "fired": 57,
+     "target": 11,
+     "stop": 15,
+     "flat": 31,
+     "win_rate": 0.4737,
+     "avg_R": -0.075,
+     "total_R": -4.25
     },
     "low-2R": {
-     "sessions": 86,
-     "fired": 52,
+     "sessions": 91,
+     "fired": 57,
      "target": 1,
-     "stop": 14,
-     "flat": 37,
-     "win_rate": 0.4423,
-     "avg_R": -0.127,
-     "total_R": -6.61
+     "stop": 15,
+     "flat": 41,
+     "win_rate": 0.4737,
+     "avg_R": -0.086,
+     "total_R": -4.93
     }
    }
   },
   "SPY": {
-   "sessions": 86,
+   "sessions": 91,
    "from": "2026-08-11",
-   "to": "2026-12-11",
+   "to": "2026-12-18",
    "variants": {
     "mid-1R": {
-     "sessions": 86,
-     "fired": 55,
-     "target": 28,
-     "stop": 26,
+     "sessions": 91,
+     "fired": 59,
+     "target": 31,
+     "stop": 27,
      "flat": 1,
-     "win_rate": 0.5273,
-     "avg_R": 0.008,
-     "total_R": 0.43
+     "win_rate": 0.5424,
+     "avg_R": 0.04,
+     "total_R": 2.35
     },
     "mid-2R": {
-     "sessions": 86,
-     "fired": 55,
-     "target": 19,
-     "stop": 32,
+     "sessions": 91,
+     "fired": 59,
+     "target": 22,
+     "stop": 33,
      "flat": 4,
-     "win_rate": 0.4,
-     "avg_R": 0.084,
-     "total_R": 4.62
+     "win_rate": 0.4237,
+     "avg_R": 0.162,
+     "total_R": 9.54
     },
     "low-1R": {
-     "sessions": 86,
-     "fired": 55,
-     "target": 26,
-     "stop": 20,
+     "sessions": 91,
+     "fired": 59,
+     "target": 29,
+     "stop": 21,
      "flat": 9,
-     "win_rate": 0.5273,
-     "avg_R": 0.054,
-     "total_R": 2.98
+     "win_rate": 0.5424,
+     "avg_R": 0.084,
+     "total_R": 4.93
     },
     "low-2R": {
-     "sessions": 86,
-     "fired": 55,
-     "target": 7,
-     "stop": 25,
-     "flat": 23,
-     "win_rate": 0.3818,
-     "avg_R": -0.094,
-     "total_R": -5.17
+     "sessions": 91,
+     "fired": 59,
+     "target": 9,
+     "stop": 26,
+     "flat": 24,
+     "win_rate": 0.4068,
+     "avg_R": -0.013,
+     "total_R": -0.79
     }
    }
   }
@@ -598,6 +598,33 @@
    "entry_time": "3:10 PM"
   },
   {
+   "date": "2026-12-16",
+   "symbol": "AAPL",
+   "variant": "mid-1R",
+   "outcome": "stop",
+   "R": -1.023,
+   "entry": 326.68,
+   "entry_time": "10:10 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AAPL",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.968,
+   "entry": 327.38,
+   "entry_time": "10:05 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AAPL",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.989,
+   "entry": 333.27,
+   "entry_time": "10:20 AM"
+  },
+  {
    "date": "2026-08-13",
    "symbol": "AAPL",
    "variant": "mid-2R",
@@ -929,6 +956,33 @@
    "R": 0.103,
    "entry": 352.96,
    "entry_time": "3:10 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "AAPL",
+   "variant": "mid-2R",
+   "outcome": "stop",
+   "R": -1.023,
+   "entry": 326.68,
+   "entry_time": "10:10 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AAPL",
+   "variant": "mid-2R",
+   "outcome": "target",
+   "R": 1.968,
+   "entry": 327.38,
+   "entry_time": "10:05 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AAPL",
+   "variant": "mid-2R",
+   "outcome": "flat",
+   "R": 1.259,
+   "entry": 333.27,
+   "entry_time": "10:20 AM"
   },
   {
    "date": "2026-08-13",
@@ -1264,6 +1318,33 @@
    "entry_time": "3:10 PM"
   },
   {
+   "date": "2026-12-16",
+   "symbol": "AAPL",
+   "variant": "low-1R",
+   "outcome": "flat",
+   "R": -0.06,
+   "entry": 326.68,
+   "entry_time": "10:10 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AAPL",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.983,
+   "entry": 327.38,
+   "entry_time": "10:05 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AAPL",
+   "variant": "low-1R",
+   "outcome": "flat",
+   "R": 0.671,
+   "entry": 333.27,
+   "entry_time": "10:20 AM"
+  },
+  {
    "date": "2026-08-13",
    "symbol": "AAPL",
    "variant": "low-2R",
@@ -1595,6 +1676,33 @@
    "R": 0.052,
    "entry": 352.96,
    "entry_time": "3:10 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "AAPL",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": -0.06,
+   "entry": 326.68,
+   "entry_time": "10:10 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AAPL",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 0.289,
+   "entry": 327.38,
+   "entry_time": "10:05 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AAPL",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 0.671,
+   "entry": 333.27,
+   "entry_time": "10:20 AM"
   },
   {
    "date": "2026-08-11",
@@ -2035,6 +2143,24 @@
    "outcome": "stop",
    "R": -1.008,
    "entry": 357.75,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "TSLA",
+   "variant": "mid-1R",
+   "outcome": "stop",
+   "R": -1.009,
+   "entry": 377.83,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "TSLA",
+   "variant": "mid-1R",
+   "outcome": "flat",
+   "R": 0.027,
+   "entry": 391.29,
    "entry_time": "9:50 AM"
   },
   {
@@ -2479,6 +2605,24 @@
    "entry_time": "9:50 AM"
   },
   {
+   "date": "2026-12-17",
+   "symbol": "TSLA",
+   "variant": "mid-2R",
+   "outcome": "stop",
+   "R": -1.009,
+   "entry": 377.83,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "TSLA",
+   "variant": "mid-2R",
+   "outcome": "flat",
+   "R": 0.027,
+   "entry": 391.29,
+   "entry_time": "9:50 AM"
+  },
+  {
    "date": "2026-08-11",
    "symbol": "TSLA",
    "variant": "low-1R",
@@ -2917,6 +3061,24 @@
    "outcome": "stop",
    "R": -1.004,
    "entry": 357.75,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "TSLA",
+   "variant": "low-1R",
+   "outcome": "flat",
+   "R": -0.335,
+   "entry": 377.83,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "TSLA",
+   "variant": "low-1R",
+   "outcome": "flat",
+   "R": 0.017,
+   "entry": 391.29,
    "entry_time": "9:50 AM"
   },
   {
@@ -3361,6 +3523,24 @@
    "entry_time": "9:50 AM"
   },
   {
+   "date": "2026-12-17",
+   "symbol": "TSLA",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": -0.335,
+   "entry": 377.83,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "TSLA",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 0.017,
+   "entry": 391.29,
+   "entry_time": "9:50 AM"
+  },
+  {
    "date": "2026-08-12",
    "symbol": "NVDA",
    "variant": "mid-1R",
@@ -3728,6 +3908,24 @@
    "R": 0.966,
    "entry": 126.6,
    "entry_time": "11:20 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "NVDA",
+   "variant": "mid-1R",
+   "outcome": "stop",
+   "R": -1.024,
+   "entry": 134.57,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "NVDA",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.972,
+   "entry": 137.91,
+   "entry_time": "11:35 AM"
   },
   {
    "date": "2026-08-12",
@@ -4099,6 +4297,24 @@
    "entry_time": "11:20 AM"
   },
   {
+   "date": "2026-12-17",
+   "symbol": "NVDA",
+   "variant": "mid-2R",
+   "outcome": "stop",
+   "R": -1.024,
+   "entry": 134.57,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "NVDA",
+   "variant": "mid-2R",
+   "outcome": "flat",
+   "R": 1.775,
+   "entry": 137.91,
+   "entry_time": "11:35 AM"
+  },
+  {
    "date": "2026-08-12",
    "symbol": "NVDA",
    "variant": "low-1R",
@@ -4468,6 +4684,24 @@
    "entry_time": "11:20 AM"
   },
   {
+   "date": "2026-12-17",
+   "symbol": "NVDA",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.987,
+   "entry": 134.57,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "NVDA",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.985,
+   "entry": 137.91,
+   "entry_time": "11:35 AM"
+  },
+  {
    "date": "2026-08-12",
    "symbol": "NVDA",
    "variant": "low-2R",
@@ -4835,6 +5069,24 @@
    "R": 0.525,
    "entry": 126.6,
    "entry_time": "11:20 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "NVDA",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 0.991,
+   "entry": 134.57,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "NVDA",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 0.966,
+   "entry": 137.91,
+   "entry_time": "11:35 AM"
   },
   {
    "date": "2026-08-12",
@@ -5303,6 +5555,51 @@
    "R": 0.99,
    "entry": 409.98,
    "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "AMD",
+   "variant": "mid-1R",
+   "outcome": "stop",
+   "R": -1.004,
+   "entry": 432.81,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AMD",
+   "variant": "mid-1R",
+   "outcome": "flat",
+   "R": 0.042,
+   "entry": 422.5,
+   "entry_time": "1:05 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "AMD",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.993,
+   "entry": 446.11,
+   "entry_time": "1:40 PM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AMD",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.994,
+   "entry": 485.43,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AMD",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.994,
+   "entry": 508.62,
+   "entry_time": "11:50 AM"
   },
   {
    "date": "2026-08-12",
@@ -5773,6 +6070,51 @@
    "entry_time": "9:50 AM"
   },
   {
+   "date": "2026-12-14",
+   "symbol": "AMD",
+   "variant": "mid-2R",
+   "outcome": "stop",
+   "R": -1.004,
+   "entry": 432.81,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AMD",
+   "variant": "mid-2R",
+   "outcome": "flat",
+   "R": 0.042,
+   "entry": 422.5,
+   "entry_time": "1:05 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "AMD",
+   "variant": "mid-2R",
+   "outcome": "target",
+   "R": 1.993,
+   "entry": 446.11,
+   "entry_time": "1:40 PM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AMD",
+   "variant": "mid-2R",
+   "outcome": "target",
+   "R": 1.994,
+   "entry": 485.43,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AMD",
+   "variant": "mid-2R",
+   "outcome": "flat",
+   "R": 0.509,
+   "entry": 508.62,
+   "entry_time": "11:50 AM"
+  },
+  {
    "date": "2026-08-12",
    "symbol": "AMD",
    "variant": "low-1R",
@@ -6241,6 +6583,51 @@
    "entry_time": "9:50 AM"
   },
   {
+   "date": "2026-12-14",
+   "symbol": "AMD",
+   "variant": "low-1R",
+   "outcome": "stop",
+   "R": -1.002,
+   "entry": 432.81,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AMD",
+   "variant": "low-1R",
+   "outcome": "flat",
+   "R": 0.024,
+   "entry": 422.5,
+   "entry_time": "1:05 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "AMD",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.996,
+   "entry": 446.11,
+   "entry_time": "1:40 PM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AMD",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.997,
+   "entry": 485.43,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AMD",
+   "variant": "low-1R",
+   "outcome": "flat",
+   "R": 0.307,
+   "entry": 508.62,
+   "entry_time": "11:50 AM"
+  },
+  {
    "date": "2026-08-12",
    "symbol": "AMD",
    "variant": "low-2R",
@@ -6707,6 +7094,51 @@
    "R": 1.227,
    "entry": 409.98,
    "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "AMD",
+   "variant": "low-2R",
+   "outcome": "stop",
+   "R": -1.002,
+   "entry": 432.81,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AMD",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 0.024,
+   "entry": 422.5,
+   "entry_time": "1:05 PM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "AMD",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 1.106,
+   "entry": 446.11,
+   "entry_time": "1:40 PM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AMD",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 1.252,
+   "entry": 485.43,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "AMD",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 0.307,
+   "entry": 508.62,
+   "entry_time": "11:50 AM"
   },
   {
    "date": "2026-08-13",
@@ -7204,6 +7636,42 @@
    "entry_time": "10:35 AM"
   },
   {
+   "date": "2026-12-14",
+   "symbol": "SPY",
+   "variant": "mid-1R",
+   "outcome": "stop",
+   "R": -1.017,
+   "entry": 711.14,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "SPY",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.965,
+   "entry": 692.74,
+   "entry_time": "11:50 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SPY",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.988,
+   "entry": 710.0,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "SPY",
+   "variant": "mid-1R",
+   "outcome": "target",
+   "R": 0.982,
+   "entry": 718.66,
+   "entry_time": "9:50 AM"
+  },
+  {
    "date": "2026-08-13",
    "symbol": "SPY",
    "variant": "mid-2R",
@@ -7697,6 +8165,42 @@
    "R": -0.46,
    "entry": 706.77,
    "entry_time": "10:35 AM"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "SPY",
+   "variant": "mid-2R",
+   "outcome": "stop",
+   "R": -1.017,
+   "entry": 711.14,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "SPY",
+   "variant": "mid-2R",
+   "outcome": "target",
+   "R": 1.965,
+   "entry": 692.74,
+   "entry_time": "11:50 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SPY",
+   "variant": "mid-2R",
+   "outcome": "target",
+   "R": 1.988,
+   "entry": 710.0,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "SPY",
+   "variant": "mid-2R",
+   "outcome": "target",
+   "R": 1.982,
+   "entry": 718.66,
+   "entry_time": "9:50 AM"
   },
   {
    "date": "2026-08-13",
@@ -8194,6 +8698,42 @@
    "entry_time": "10:35 AM"
   },
   {
+   "date": "2026-12-14",
+   "symbol": "SPY",
+   "variant": "low-1R",
+   "outcome": "stop",
+   "R": -1.009,
+   "entry": 711.14,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "SPY",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.979,
+   "entry": 692.74,
+   "entry_time": "11:50 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SPY",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.992,
+   "entry": 710.0,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "SPY",
+   "variant": "low-1R",
+   "outcome": "target",
+   "R": 0.99,
+   "entry": 718.66,
+   "entry_time": "9:50 AM"
+  },
+  {
    "date": "2026-08-13",
    "symbol": "SPY",
    "variant": "low-2R",
@@ -8687,56 +9227,92 @@
    "R": -0.262,
    "entry": 706.77,
    "entry_time": "10:35 AM"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "SPY",
+   "variant": "low-2R",
+   "outcome": "stop",
+   "R": -1.009,
+   "entry": 711.14,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "SPY",
+   "variant": "low-2R",
+   "outcome": "target",
+   "R": 1.979,
+   "entry": 692.74,
+   "entry_time": "11:50 AM"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SPY",
+   "variant": "low-2R",
+   "outcome": "flat",
+   "R": 1.42,
+   "entry": 710.0,
+   "entry_time": "9:50 AM"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "SPY",
+   "variant": "low-2R",
+   "outcome": "target",
+   "R": 1.99,
+   "entry": 718.66,
+   "entry_time": "9:50 AM"
   }
  ],
  "overall": {
   "mid-1R": {
-   "sessions": 430,
-   "fired": 234,
-   "target": 92,
-   "stop": 99,
-   "flat": 43,
-   "win_rate": 0.4957,
-   "avg_R": -0.034,
-   "total_R": -7.87
+   "sessions": 455,
+   "fired": 250,
+   "target": 101,
+   "stop": 104,
+   "flat": 45,
+   "win_rate": 0.508,
+   "avg_R": -0.016,
+   "total_R": -4.03
   },
   "mid-2R": {
-   "sessions": 430,
-   "fired": 234,
-   "target": 41,
-   "stop": 110,
-   "flat": 83,
-   "win_rate": 0.4359,
-   "avg_R": 0.004,
-   "total_R": 1.03
+   "sessions": 455,
+   "fired": 250,
+   "target": 47,
+   "stop": 115,
+   "flat": 88,
+   "win_rate": 0.452,
+   "avg_R": 0.046,
+   "total_R": 11.45
   },
   "low-1R": {
-   "sessions": 430,
-   "fired": 234,
-   "target": 57,
-   "stop": 57,
-   "flat": 120,
-   "win_rate": 0.5128,
-   "avg_R": -0.006,
-   "total_R": -1.35
+   "sessions": 455,
+   "fired": 250,
+   "target": 65,
+   "stop": 59,
+   "flat": 126,
+   "win_rate": 0.528,
+   "avg_R": 0.021,
+   "total_R": 5.17
   },
   "low-2R": {
-   "sessions": 430,
-   "fired": 234,
-   "target": 9,
-   "stop": 65,
-   "flat": 160,
-   "win_rate": 0.4615,
-   "avg_R": -0.076,
-   "total_R": -17.89
+   "sessions": 455,
+   "fired": 250,
+   "target": 11,
+   "stop": 67,
+   "flat": 172,
+   "win_rate": 0.48,
+   "avg_R": -0.037,
+   "total_R": -9.29
   }
  },
  "scanner_picks_seen": [
   "AAL",
-  "AAOI",
-  "AAON",
+  "ABBV",
   "ABNB",
   "ABT",
+  "ACGL",
   "ACM",
   "ACN",
   "ADBE",
@@ -8746,50 +9322,43 @@
   "AEE",
   "AEM",
   "AEP",
-  "AFRM",
   "AG",
   "AJG",
   "AKAM",
   "ALAB",
   "ALL",
   "ALNY",
-  "AMAT",
   "AMBA",
   "AMGN",
   "AMP",
-  "ANET",
+  "AMZN",
   "ANT",
+  "APH",
   "APLD",
   "APO",
   "ARMK",
   "ATI",
-  "AVGO",
   "B",
-  "BA",
   "BABA",
   "BAC",
+  "BIIB",
   "BKNG",
-  "BKR",
   "BLK",
   "CASY",
   "CAT",
-  "CB",
   "CBOE",
   "CCI",
   "CEG",
-  "CL",
   "CMG",
+  "CNC",
   "COP",
-  "CRWD",
   "CTAS",
   "CVX",
   "DASH",
   "DE",
   "DIS",
-  "DUK",
   "ENB",
   "EXPE",
-  "FANG",
   "FERG"
  ]
 }
